@@ -1,227 +1,223 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Blumenau,Água Verde,apartamento,venda,5645.2,4636.4,7428.6,157,6.72,novembro/2026
-Blumenau,Água Verde,apartamento,aluguel,31.6,25.7,38.8,89,6.72,novembro/2026
-Blumenau,Asilo,apartamento,venda,4965.8,4714.3,5972.8,13,,novembro/2026
-Blumenau,Badenfurt,apartamento,venda,5096.2,4412.5,5789.3,51,6.97,novembro/2026
-Blumenau,Badenfurt,apartamento,aluguel,29.6,26.5,37.7,20,6.97,novembro/2026
-Blumenau,Boa Vista,apartamento,venda,6280.1,5377.4,8136.2,30,8.43,novembro/2026
-Blumenau,Boa Vista,apartamento,aluguel,44.1,33.8,55.0,21,8.43,novembro/2026
-Blumenau,Bom Retiro,apartamento,venda,7038.8,5557.2,11162.5,54,7.14,novembro/2026
-Blumenau,Bom Retiro,apartamento,aluguel,41.9,25.5,50.7,11,7.14,novembro/2026
-Blumenau,Centro,apartamento,venda,8402.1,5998.4,11438.4,304,6.16,novembro/2026
-Blumenau,Centro,apartamento,aluguel,43.1,31.8,58.8,106,6.16,novembro/2026
-Blumenau,Escola Agrícola,apartamento,venda,6800.0,5396.2,8019.0,199,6.21,novembro/2026
-Blumenau,Escola Agrícola,apartamento,aluguel,35.2,27.5,42.3,66,6.21,novembro/2026
-Blumenau,Fidélis,apartamento,venda,6999.6,5630.6,8495.5,27,4.89,novembro/2026
-Blumenau,Fidélis,apartamento,aluguel,28.5,23.9,28.8,5,4.89,novembro/2026
-Blumenau,Fortaleza,apartamento,venda,6426.5,5217.4,7790.3,158,6.7,novembro/2026
-Blumenau,Fortaleza,apartamento,aluguel,35.9,29.5,42.4,46,6.7,novembro/2026
-Blumenau,Fortaleza Alta,apartamento,venda,5516.0,4802.7,6530.9,28,6.85,novembro/2026
-Blumenau,Fortaleza Alta,apartamento,aluguel,31.5,25.7,37.8,45,6.85,novembro/2026
-Blumenau,Garcia,apartamento,venda,5204.1,3956.9,6912.6,151,6.92,novembro/2026
-Blumenau,Garcia,apartamento,aluguel,30.0,23.0,42.7,37,6.92,novembro/2026
-Blumenau,Itoupava Central,apartamento,venda,5559.0,4354.5,6951.5,183,5.59,novembro/2026
-Blumenau,Itoupava Central,apartamento,aluguel,25.9,21.4,31.7,48,5.59,novembro/2026
-Blumenau,Itoupava Norte,apartamento,venda,6162.8,4782.6,7647.1,153,6.08,novembro/2026
-Blumenau,Itoupava Norte,apartamento,aluguel,31.2,26.8,40.7,46,6.08,novembro/2026
-Blumenau,Itoupava Seca,apartamento,venda,7926.8,6073.3,9873.0,351,6.4,novembro/2026
-Blumenau,Itoupava Seca,apartamento,aluguel,42.3,32.9,55.1,116,6.4,novembro/2026
-Blumenau,Itoupavazinha,apartamento,venda,5328.1,4164.2,5963.1,47,6.15,novembro/2026
-Blumenau,Itoupavazinha,apartamento,aluguel,27.3,23.1,30.8,22,6.15,novembro/2026
-Blumenau,Jardim Blumenau,apartamento,venda,9958.5,7612.9,12823.5,245,4.57,novembro/2026
-Blumenau,Jardim Blumenau,apartamento,aluguel,37.9,28.8,47.6,49,4.57,novembro/2026
-Blumenau,Nova Esperança,apartamento,venda,5490.2,3974.4,5673.1,9,8.09,novembro/2026
-Blumenau,Nova Esperança,apartamento,aluguel,37.0,24.2,38.2,7,8.09,novembro/2026
-Blumenau,Passo Manso,apartamento,venda,4976.2,4127.0,5779.8,57,6.97,novembro/2026
-Blumenau,Passo Manso,apartamento,aluguel,28.9,24.5,36.9,28,6.97,novembro/2026
-Blumenau,Ponta Aguda,apartamento,venda,7766.9,5980.9,10961.3,178,5.67,novembro/2026
-Blumenau,Ponta Aguda,apartamento,aluguel,36.7,29.4,42.4,55,5.67,novembro/2026
-Blumenau,Progresso,apartamento,venda,4904.8,3957.8,5486.8,15,6.04,novembro/2026
-Blumenau,Progresso,apartamento,aluguel,24.7,23.4,30.8,8,6.04,novembro/2026
-Blumenau,Ribeirão Fresco,apartamento,venda,5926.2,4977.3,6494.7,28,6.64,novembro/2026
-Blumenau,Ribeirão Fresco,apartamento,aluguel,32.8,28.8,36.4,18,6.64,novembro/2026
-Blumenau,Salto,apartamento,venda,6521.0,5361.7,7828.2,30,6.18,novembro/2026
-Blumenau,Salto,apartamento,aluguel,33.6,27.8,37.8,12,6.18,novembro/2026
-Blumenau,Salto do Norte,apartamento,venda,5483.7,4759.6,6102.0,57,6.94,novembro/2026
-Blumenau,Salto do Norte,apartamento,aluguel,31.7,27.3,39.2,29,6.94,novembro/2026
-Blumenau,Salto Weissbach,apartamento,venda,5204.2,3871.5,6143.2,54,7.13,novembro/2026
-Blumenau,Salto Weissbach,apartamento,aluguel,30.9,26.9,40.0,15,7.13,novembro/2026
-Blumenau,Tribess,apartamento,venda,5854.9,4852.0,6505.5,34,7.62,novembro/2026
-Blumenau,Tribess,apartamento,aluguel,37.2,35.4,41.2,9,7.62,novembro/2026
-Blumenau,Valparaíso,apartamento,venda,4487.8,2663.9,5129.9,10,,novembro/2026
-Blumenau,Velha,apartamento,venda,7116.3,5543.5,9444.2,537,7.2,novembro/2026
-Blumenau,Velha,apartamento,aluguel,42.7,29.9,57.1,186,7.2,novembro/2026
-Blumenau,Velha Central,apartamento,venda,4726.3,3883.3,5830.9,51,8.89,novembro/2026
-Blumenau,Velha Central,apartamento,aluguel,35.0,23.2,40.5,28,8.89,novembro/2026
-Blumenau,Victor Konder,apartamento,venda,7777.8,5952.4,10264.5,409,6.14,novembro/2026
-Blumenau,Victor Konder,apartamento,aluguel,39.8,28.8,50.8,130,6.14,novembro/2026
-Blumenau,Vila Formosa,apartamento,venda,7686.5,5858.9,9572.0,66,4.22,novembro/2026
-Blumenau,Vila Formosa,apartamento,aluguel,27.0,20.9,48.8,15,4.22,novembro/2026
-Blumenau,Vila Nova,apartamento,venda,7315.8,5548.9,9549.7,503,5.82,novembro/2026
-Blumenau,Vila Nova,apartamento,aluguel,35.5,28.1,49.6,152,5.82,novembro/2026
-Blumenau,Vorstadt,apartamento,venda,7332.5,5763.7,8705.6,76,6.63,novembro/2026
-Blumenau,Vorstadt,apartamento,aluguel,40.5,30.6,48.0,10,6.63,novembro/2026
-Blumenau,Água Verde,casa,venda,4993.8,3945.0,6006.0,287,8.24,novembro/2026
-Blumenau,Água Verde,casa,aluguel,34.3,23.2,38.0,31,8.24,novembro/2026
-Blumenau,Asilo,casa,venda,6803.0,4937.5,7742.7,16,,novembro/2026
-Blumenau,Badenfurt,casa,venda,4402.5,3599.9,5230.3,85,7.58,novembro/2026
-Blumenau,Badenfurt,casa,aluguel,27.8,16.8,37.0,12,7.58,novembro/2026
-Blumenau,Boa Vista,casa,venda,5853.9,4197.5,8291.7,25,,novembro/2026
-Blumenau,Bom Retiro,casa,venda,5807.1,5032.0,6499.6,6,4.3,novembro/2026
-Blumenau,Bom Retiro,casa,aluguel,20.8,17.1,40.6,7,4.3,novembro/2026
-Blumenau,Centro,casa,venda,5309.4,4335.1,6976.8,55,6.87,novembro/2026
-Blumenau,Centro,casa,aluguel,30.4,22.3,41.9,23,6.87,novembro/2026
-Blumenau,Escola Agrícola,casa,venda,5179.3,4246.6,6684.5,297,6.28,novembro/2026
-Blumenau,Escola Agrícola,casa,aluguel,27.1,19.5,29.9,22,6.28,novembro/2026
-Blumenau,Fidélis,casa,venda,4550.0,3098.5,5686.3,34,,novembro/2026
-Blumenau,Fortaleza,casa,venda,4931.9,3888.4,5817.6,204,6.55,novembro/2026
-Blumenau,Fortaleza,casa,aluguel,26.9,20.8,29.7,10,6.55,novembro/2026
-Blumenau,Fortaleza Alta,casa,venda,5289.5,4090.0,6212.2,74,4.33,novembro/2026
-Blumenau,Fortaleza Alta,casa,aluguel,19.1,15.5,21.2,10,4.33,novembro/2026
-Blumenau,Garcia,casa,venda,4494.9,3014.1,6128.7,150,7.74,novembro/2026
-Blumenau,Garcia,casa,aluguel,29.0,22.7,35.1,19,7.74,novembro/2026
-Blumenau,Glória,casa,venda,3809.5,2962.7,5441.3,23,,novembro/2026
-Blumenau,Itoupava Central,casa,venda,4951.5,3544.1,6537.2,394,6.54,novembro/2026
-Blumenau,Itoupava Central,casa,aluguel,27.0,20.8,30.8,53,6.54,novembro/2026
-Blumenau,Itoupava Norte,casa,venda,4898.0,3869.3,6162.5,222,5.76,novembro/2026
-Blumenau,Itoupava Norte,casa,aluguel,23.5,19.2,28.2,29,5.76,novembro/2026
-Blumenau,Itoupava Seca,casa,venda,6648.0,5730.7,8817.7,99,5.92,novembro/2026
-Blumenau,Itoupava Seca,casa,aluguel,32.8,27.0,42.5,17,5.92,novembro/2026
-Blumenau,Itoupavazinha,casa,venda,4375.0,3222.2,5656.7,125,9.11,novembro/2026
-Blumenau,Itoupavazinha,casa,aluguel,33.2,31.1,35.4,13,9.11,novembro/2026
-Blumenau,Jardim Blumenau,casa,venda,7100.0,4361.7,9019.3,22,4.55,novembro/2026
-Blumenau,Jardim Blumenau,casa,aluguel,26.9,19.6,37.9,14,4.55,novembro/2026
-Blumenau,Nova Esperança,casa,venda,5547.7,5000.0,5621.3,5,,novembro/2026
-Blumenau,Passo Manso,casa,venda,4936.7,4059.4,5674.6,99,6.93,novembro/2026
-Blumenau,Passo Manso,casa,aluguel,28.5,23.5,38.3,19,6.93,novembro/2026
-Blumenau,Petrópolis,casa,venda,4902.9,4333.3,5180.3,5,,novembro/2026
-Blumenau,Ponta Aguda,casa,venda,5917.4,4416.7,7938.8,119,4.7,novembro/2026
-Blumenau,Ponta Aguda,casa,aluguel,23.2,18.3,37.8,35,4.7,novembro/2026
-Blumenau,Progresso,casa,venda,3506.7,2631.6,4578.3,73,,novembro/2026
-Blumenau,Ribeirão Fresco,casa,venda,4625.0,3571.4,6166.7,33,,novembro/2026
-Blumenau,Salto,casa,venda,5000.0,3768.3,6250.0,45,6.94,novembro/2026
-Blumenau,Salto,casa,aluguel,28.9,25.0,32.9,9,6.94,novembro/2026
-Blumenau,Salto do Norte,casa,venda,4655.3,3946.4,5994.3,94,7.73,novembro/2026
-Blumenau,Salto do Norte,casa,aluguel,30.0,28.3,43.9,17,7.73,novembro/2026
-Blumenau,Salto Weissbach,casa,venda,5341.1,4358.3,6019.5,50,5.3,novembro/2026
-Blumenau,Salto Weissbach,casa,aluguel,23.6,21.1,25.0,5,5.3,novembro/2026
-Blumenau,Testo Salto,casa,venda,4900.0,3647.1,5979.5,69,5.83,novembro/2026
-Blumenau,Testo Salto,casa,aluguel,23.8,20.7,25.4,10,5.83,novembro/2026
-Blumenau,Tribess,casa,venda,4945.2,3966.4,5985.1,78,7.67,novembro/2026
-Blumenau,Tribess,casa,aluguel,31.6,18.0,43.0,8,7.67,novembro/2026
-Blumenau,Valparaíso,casa,venda,3881.1,2342.9,5592.5,42,9.28,novembro/2026
-Blumenau,Valparaíso,casa,aluguel,30.0,21.2,36.9,11,9.28,novembro/2026
-Blumenau,Velha,casa,venda,5186.7,4084.0,6360.0,390,5.65,novembro/2026
-Blumenau,Velha,casa,aluguel,24.4,21.2,30.8,43,5.65,novembro/2026
-Blumenau,Velha Central,casa,venda,5421.1,4390.1,6435.6,220,6.57,novembro/2026
-Blumenau,Velha Central,casa,aluguel,29.7,23.3,33.1,28,6.57,novembro/2026
-Blumenau,Victor Konder,casa,venda,5707.2,4896.2,8671.7,11,5.7,novembro/2026
-Blumenau,Victor Konder,casa,aluguel,27.1,23.1,32.1,9,5.7,novembro/2026
-Blumenau,Vila Itoupava,casa,venda,3571.4,3181.8,5106.4,13,8.33,novembro/2026
-Blumenau,Vila Itoupava,casa,aluguel,24.8,14.2,28.7,6,8.33,novembro/2026
-Blumenau,Vila Nova,casa,venda,5504.6,4232.0,7250.0,89,6.93,novembro/2026
-Blumenau,Vila Nova,casa,aluguel,31.8,20.6,39.2,18,6.93,novembro/2026
-Blumenau,Vorstadt,casa,venda,5515.2,4066.3,7346.9,70,6.16,novembro/2026
-Blumenau,Vorstadt,casa,aluguel,28.3,19.5,35.3,15,6.16,novembro/2026
-Blumenau,Água Verde,terreno,venda,933.3,650.2,1147.5,103,,novembro/2026
-Blumenau,Asilo,terreno,venda,1075.3,940.3,1154.8,11,,novembro/2026
-Blumenau,Badenfurt,terreno,venda,457.2,274.5,599.1,64,,novembro/2026
-Blumenau,Boa Vista,terreno,venda,1019.3,686.0,1194.7,13,,novembro/2026
-Blumenau,Bom Retiro,terreno,venda,1568.7,409.7,2536.8,8,,novembro/2026
-Blumenau,Centro,terreno,venda,1304.8,824.3,1966.2,34,,novembro/2026
-Blumenau,Escola Agrícola,terreno,venda,889.2,550.0,1209.7,85,,novembro/2026
-Blumenau,Fidélis,terreno,venda,781.2,343.4,956.7,19,,novembro/2026
-Blumenau,Fortaleza,terreno,venda,763.2,577.5,1065.6,127,,novembro/2026
-Blumenau,Fortaleza Alta,terreno,venda,728.5,220.4,1080.8,16,,novembro/2026
-Blumenau,Garcia,terreno,venda,729.2,354.0,1024.0,59,,novembro/2026
-Blumenau,Itoupava Central,terreno,venda,653.9,447.9,938.2,274,,novembro/2026
-Blumenau,Itoupava Norte,terreno,venda,1385.7,952.0,2213.3,184,,novembro/2026
-Blumenau,Itoupava Seca,terreno,venda,1250.0,811.3,1718.1,67,,novembro/2026
-Blumenau,Itoupavazinha,terreno,venda,648.6,457.7,887.5,70,,novembro/2026
-Blumenau,Jardim Blumenau,terreno,venda,1432.6,877.2,1691.3,8,,novembro/2026
-Blumenau,Passo Manso,terreno,venda,500.0,447.5,726.2,32,,novembro/2026
-Blumenau,Ponta Aguda,terreno,venda,960.0,740.8,1337.9,167,,novembro/2026
-Blumenau,Progresso,terreno,venda,395.0,172.6,643.8,29,,novembro/2026
-Blumenau,Ribeirão Fresco,terreno,venda,396.1,195.6,559.4,22,,novembro/2026
-Blumenau,Salto,terreno,venda,750.0,561.9,1066.7,49,,novembro/2026
-Blumenau,Salto do Norte,terreno,venda,668.6,476.6,786.2,90,,novembro/2026
-Blumenau,Salto Weissbach,terreno,venda,845.2,549.4,1037.7,31,,novembro/2026
-Blumenau,Testo Salto,terreno,venda,376.4,243.2,555.9,34,,novembro/2026
-Blumenau,Tribess,terreno,venda,940.9,717.1,1278.5,43,,novembro/2026
-Blumenau,Valparaíso,terreno,venda,484.5,217.2,717.7,16,,novembro/2026
-Blumenau,Velha,terreno,venda,1075.3,750.8,1505.2,275,,novembro/2026
-Blumenau,Velha Central,terreno,venda,835.8,595.2,1225.1,69,,novembro/2026
-Blumenau,Victor Konder,terreno,venda,2028.3,1467.1,2598.1,12,,novembro/2026
-Blumenau,Vila Formosa,terreno,venda,993.3,915.8,1148.2,12,,novembro/2026
-Blumenau,Vila Itoupava,terreno,venda,383.1,114.0,508.5,43,,novembro/2026
-Blumenau,Vila Nova,terreno,venda,1302.5,871.1,1919.0,43,,novembro/2026
-Blumenau,Vorstadt,terreno,venda,1903.8,950.3,2065.2,47,,novembro/2026
-Blumenau,Água Verde,sala,aluguel,37.8,29.0,45.5,19,,novembro/2026
-Blumenau,Badenfurt,sala,aluguel,36.1,31.1,48.8,9,,novembro/2026
-Blumenau,Centro,sala,venda,6417.9,5141.5,9404.8,109,7.55,novembro/2026
-Blumenau,Centro,sala,aluguel,40.4,25.6,67.1,187,7.55,novembro/2026
-Blumenau,Escola Agrícola,sala,aluguel,41.1,31.7,47.5,9,,novembro/2026
-Blumenau,Fortaleza,sala,aluguel,47.8,33.2,60.8,14,,novembro/2026
-Blumenau,Garcia,sala,venda,8333.3,6260.6,11368.5,63,6.11,novembro/2026
-Blumenau,Garcia,sala,aluguel,42.4,32.2,52.6,67,6.11,novembro/2026
-Blumenau,Glória,sala,aluguel,37.3,34.9,40.7,5,,novembro/2026
-Blumenau,Itoupava Central,sala,venda,9625.0,8055.6,10419.8,17,5.95,novembro/2026
-Blumenau,Itoupava Central,sala,aluguel,47.7,32.6,72.5,58,5.95,novembro/2026
-Blumenau,Itoupava Norte,sala,venda,8452.4,6967.1,12597.4,6,5.57,novembro/2026
-Blumenau,Itoupava Norte,sala,aluguel,39.2,30.3,51.1,50,5.57,novembro/2026
-Blumenau,Itoupava Seca,sala,venda,8942.4,7446.8,10658.0,5,6.17,novembro/2026
-Blumenau,Itoupava Seca,sala,aluguel,46.0,33.6,56.3,23,6.17,novembro/2026
-Blumenau,Itoupavazinha,sala,aluguel,65.2,47.5,73.2,19,,novembro/2026
-Blumenau,Jardim Blumenau,sala,venda,8062.7,6486.7,10672.1,27,7.16,novembro/2026
-Blumenau,Jardim Blumenau,sala,aluguel,48.1,38.5,63.5,16,7.16,novembro/2026
-Blumenau,Ponta Aguda,sala,venda,5940.3,4839.2,11111.3,14,8.61,novembro/2026
-Blumenau,Ponta Aguda,sala,aluguel,42.6,30.2,100.2,28,8.61,novembro/2026
-Blumenau,Progresso,sala,aluguel,30.0,27.3,35.1,5,,novembro/2026
-Blumenau,Ribeirão Fresco,sala,venda,6218.8,5363.2,9216.6,14,8.05,novembro/2026
-Blumenau,Ribeirão Fresco,sala,aluguel,41.7,38.3,46.7,7,8.05,novembro/2026
-Blumenau,Salto,sala,aluguel,38.4,33.1,50.0,9,,novembro/2026
-Blumenau,Salto do Norte,sala,aluguel,27.6,21.2,35.0,14,,novembro/2026
-Blumenau,Velha,sala,venda,10000.0,9071.9,11409.1,23,5.36,novembro/2026
-Blumenau,Velha,sala,aluguel,44.7,27.6,70.7,55,5.36,novembro/2026
-Blumenau,Velha Central,sala,aluguel,36.2,33.8,40.6,6,,novembro/2026
-Blumenau,Victor Konder,sala,venda,6817.1,6192.4,10309.5,20,7.04,novembro/2026
-Blumenau,Victor Konder,sala,aluguel,40.0,31.5,59.2,35,7.04,novembro/2026
-Blumenau,Vila Formosa,sala,venda,8303.6,5894.7,9743.8,10,9.21,novembro/2026
-Blumenau,Vila Formosa,sala,aluguel,63.7,56.4,120.8,8,9.21,novembro/2026
-Blumenau,Vila Itoupava,sala,aluguel,22.1,21.2,24.6,6,,novembro/2026
-Blumenau,Vila Nova,sala,venda,10000.0,6718.8,10792.4,25,7.42,novembro/2026
-Blumenau,Vila Nova,sala,aluguel,61.8,35.9,71.4,52,7.42,novembro/2026
-Blumenau,Vorstadt,sala,aluguel,39.0,32.5,44.7,18,,novembro/2026
-Blumenau,Água Verde,galpao,aluguel,29.2,24.1,30.5,8,,novembro/2026
-Blumenau,Badenfurt,galpao,venda,3076.9,1539.3,4580.1,7,8.66,novembro/2026
-Blumenau,Badenfurt,galpao,aluguel,22.2,17.9,25.0,20,8.66,novembro/2026
-Blumenau,Centro,galpao,aluguel,21.8,16.7,37.5,13,,novembro/2026
-Blumenau,Fidélis,galpao,aluguel,18.0,17.7,22.1,10,,novembro/2026
-Blumenau,Fortaleza,galpao,venda,4379.0,1764.5,5792.2,6,5.34,novembro/2026
-Blumenau,Fortaleza,galpao,aluguel,19.5,15.5,22.0,6,5.34,novembro/2026
-Blumenau,Fortaleza Alta,galpao,aluguel,21.0,17.7,28.9,6,,novembro/2026
-Blumenau,Garcia,galpao,aluguel,24.7,24.6,27.7,5,,novembro/2026
-Blumenau,Itoupava Central,galpao,venda,3156.3,1578.1,4041.4,18,8.02,novembro/2026
-Blumenau,Itoupava Central,galpao,aluguel,21.1,16.8,26.7,46,8.02,novembro/2026
-Blumenau,Itoupava Norte,galpao,venda,3028.0,2333.0,3761.0,10,9.91,novembro/2026
-Blumenau,Itoupava Norte,galpao,aluguel,25.0,20.3,28.1,11,9.91,novembro/2026
-Blumenau,Itoupava Seca,galpao,aluguel,20.0,15.0,20.5,5,,novembro/2026
-Blumenau,Itoupavazinha,galpao,venda,2212.5,1566.7,4749.6,16,12.69,novembro/2026
-Blumenau,Itoupavazinha,galpao,aluguel,23.4,18.6,30.0,32,12.69,novembro/2026
-Blumenau,Passo Manso,galpao,aluguel,15.0,12.5,20.0,13,,novembro/2026
-Blumenau,Ponta Aguda,galpao,aluguel,23.3,21.5,26.7,7,,novembro/2026
-Blumenau,Salto,galpao,venda,4634.0,2508.9,6216.0,6,5.21,novembro/2026
-Blumenau,Salto,galpao,aluguel,20.1,17.4,26.1,16,5.21,novembro/2026
-Blumenau,Salto do Norte,galpao,venda,4065.0,2186.4,6204.1,19,4.52,novembro/2026
-Blumenau,Salto do Norte,galpao,aluguel,15.3,12.1,19.6,17,4.52,novembro/2026
-Blumenau,Salto Weissbach,galpao,venda,3982.4,2953.1,4730.6,8,5.51,novembro/2026
-Blumenau,Salto Weissbach,galpao,aluguel,18.3,15.6,21.1,15,5.51,novembro/2026
-Blumenau,Testo Salto,galpao,aluguel,19.4,16.4,20.9,5,,novembro/2026
-Blumenau,Velha,galpao,venda,3003.0,2445.1,3749.5,20,6.15,novembro/2026
-Blumenau,Velha,galpao,aluguel,15.4,12.2,20.0,23,6.15,novembro/2026
-Blumenau,Velha Central,galpao,aluguel,17.9,12.0,20.8,7,,novembro/2026
-Blumenau,Victor Konder,galpao,aluguel,16.0,13.7,16.7,5,,novembro/2026
-Blumenau,Vila Nova,galpao,venda,5194.8,2723.0,5474.6,7,3.23,novembro/2026
-Blumenau,Vila Nova,galpao,aluguel,14.0,11.9,24.7,9,3.23,novembro/2026
-Blumenau,Vorstadt,galpao,venda,3523.8,3333.3,3783.8,5,11.1,novembro/2026
-Blumenau,Vorstadt,galpao,aluguel,32.6,23.0,34.3,7,11.1,novembro/2026
+Blumenau,Água Verde,apartamento,venda,5800.0,4615.4,7333.3,173,6.62,dezembro/2026
+Blumenau,Água Verde,apartamento,aluguel,32.0,25.6,40.8,105,6.62,dezembro/2026
+Blumenau,Asilo,apartamento,venda,5007.2,4649.4,5911.5,10,5.94,dezembro/2026
+Blumenau,Asilo,apartamento,aluguel,24.8,23.9,25.6,5,5.94,dezembro/2026
+Blumenau,Badenfurt,apartamento,venda,5286.1,4773.7,6079.5,56,6.88,dezembro/2026
+Blumenau,Badenfurt,apartamento,aluguel,30.3,27.4,35.2,24,6.88,dezembro/2026
+Blumenau,Boa Vista,apartamento,venda,6431.5,5728.0,8309.5,32,7.46,dezembro/2026
+Blumenau,Boa Vista,apartamento,aluguel,40.0,32.0,54.2,31,7.46,dezembro/2026
+Blumenau,Bom Retiro,apartamento,venda,7249.1,5488.4,11083.3,54,7.68,dezembro/2026
+Blumenau,Bom Retiro,apartamento,aluguel,46.4,27.3,56.5,15,7.68,dezembro/2026
+Blumenau,Centro,apartamento,venda,8870.4,6299.9,11678.3,298,5.74,dezembro/2026
+Blumenau,Centro,apartamento,aluguel,42.4,30.3,56.6,130,5.74,dezembro/2026
+Blumenau,Escola Agrícola,apartamento,venda,6901.6,5320.5,8099.3,199,6.1,dezembro/2026
+Blumenau,Escola Agrícola,apartamento,aluguel,35.1,27.9,41.3,81,6.1,dezembro/2026
+Blumenau,Fidélis,apartamento,venda,8080.6,6702.2,8808.7,21,4.28,dezembro/2026
+Blumenau,Fidélis,apartamento,aluguel,28.8,23.9,38.3,5,4.28,dezembro/2026
+Blumenau,Fortaleza,apartamento,venda,6562.5,5415.2,7881.6,145,6.77,dezembro/2026
+Blumenau,Fortaleza,apartamento,aluguel,37.0,31.2,43.3,59,6.77,dezembro/2026
+Blumenau,Fortaleza Alta,apartamento,venda,5713.2,4789.2,6652.0,28,6.49,dezembro/2026
+Blumenau,Fortaleza Alta,apartamento,aluguel,30.9,25.7,37.2,45,6.49,dezembro/2026
+Blumenau,Garcia,apartamento,venda,5353.7,4109.7,6901.4,162,6.48,dezembro/2026
+Blumenau,Garcia,apartamento,aluguel,28.9,22.9,39.9,52,6.48,dezembro/2026
+Blumenau,Itoupava Central,apartamento,venda,5782.3,4540.8,6968.5,184,5.54,dezembro/2026
+Blumenau,Itoupava Central,apartamento,aluguel,26.7,21.6,33.5,67,5.54,dezembro/2026
+Blumenau,Itoupava Norte,apartamento,venda,6225.8,4964.3,7587.3,155,6.36,dezembro/2026
+Blumenau,Itoupava Norte,apartamento,aluguel,33.0,27.2,41.3,53,6.36,dezembro/2026
+Blumenau,Itoupava Seca,apartamento,venda,8009.4,6277.5,10100.6,340,6.46,dezembro/2026
+Blumenau,Itoupava Seca,apartamento,aluguel,43.1,32.9,53.8,125,6.46,dezembro/2026
+Blumenau,Itoupavazinha,apartamento,venda,4908.3,4066.5,5785.3,36,6.99,dezembro/2026
+Blumenau,Itoupavazinha,apartamento,aluguel,28.6,24.2,32.0,23,6.99,dezembro/2026
+Blumenau,Jardim Blumenau,apartamento,venda,8949.4,6477.9,11873.3,366,5.1,dezembro/2026
+Blumenau,Jardim Blumenau,apartamento,aluguel,38.0,30.2,48.0,57,5.1,dezembro/2026
+Blumenau,Nova Esperança,apartamento,venda,5389.8,3974.4,5673.1,9,8.24,dezembro/2026
+Blumenau,Nova Esperança,apartamento,aluguel,37.0,24.2,38.2,7,8.24,dezembro/2026
+Blumenau,Passo Manso,apartamento,venda,5000.0,4151.8,5694.8,51,7.37,dezembro/2026
+Blumenau,Passo Manso,apartamento,aluguel,30.7,26.3,36.4,27,7.37,dezembro/2026
+Blumenau,Ponta Aguda,apartamento,venda,7223.6,5376.3,10104.5,249,5.76,dezembro/2026
+Blumenau,Ponta Aguda,apartamento,aluguel,34.7,28.1,43.4,67,5.76,dezembro/2026
+Blumenau,Progresso,apartamento,venda,5000.0,4791.7,5989.6,17,6.62,dezembro/2026
+Blumenau,Progresso,apartamento,aluguel,27.6,23.9,32.2,10,6.62,dezembro/2026
+Blumenau,Ribeirão Fresco,apartamento,venda,6030.0,4943.2,6506.6,27,6.47,dezembro/2026
+Blumenau,Ribeirão Fresco,apartamento,aluguel,32.5,28.0,36.0,19,6.47,dezembro/2026
+Blumenau,Salto,apartamento,venda,6521.0,5162.6,7770.3,32,6.18,dezembro/2026
+Blumenau,Salto,apartamento,aluguel,33.6,28.6,37.8,12,6.18,dezembro/2026
+Blumenau,Salto do Norte,apartamento,venda,5460.4,4710.6,6438.8,52,6.92,dezembro/2026
+Blumenau,Salto do Norte,apartamento,aluguel,31.5,27.1,36.3,37,6.92,dezembro/2026
+Blumenau,Salto Weissbach,apartamento,venda,5208.3,4015.5,6219.2,47,6.54,dezembro/2026
+Blumenau,Salto Weissbach,apartamento,aluguel,28.4,25.8,33.7,23,6.54,dezembro/2026
+Blumenau,Tribess,apartamento,venda,5854.9,5180.3,6878.0,38,7.62,dezembro/2026
+Blumenau,Tribess,apartamento,aluguel,37.2,25.7,41.2,9,7.62,dezembro/2026
+Blumenau,Valparaíso,apartamento,venda,4523.8,3411.8,4913.4,7,,dezembro/2026
+Blumenau,Velha,apartamento,venda,7349.9,5600.6,9714.2,522,6.53,dezembro/2026
+Blumenau,Velha,apartamento,aluguel,40.0,29.2,55.0,209,6.53,dezembro/2026
+Blumenau,Velha Central,apartamento,venda,4770.6,3886.1,6029.6,52,8.78,dezembro/2026
+Blumenau,Velha Central,apartamento,aluguel,34.9,26.5,41.1,36,8.78,dezembro/2026
+Blumenau,Victor Konder,apartamento,venda,7978.8,5869.1,10933.7,404,5.85,dezembro/2026
+Blumenau,Victor Konder,apartamento,aluguel,38.9,28.4,53.9,156,5.85,dezembro/2026
+Blumenau,Vila Formosa,apartamento,venda,7647.1,5921.0,9325.8,73,4.24,dezembro/2026
+Blumenau,Vila Formosa,apartamento,aluguel,27.0,22.1,46.8,17,4.24,dezembro/2026
+Blumenau,Vila Nova,apartamento,venda,7589.3,5637.9,9940.9,479,5.61,dezembro/2026
+Blumenau,Vila Nova,apartamento,aluguel,35.5,28.1,47.1,168,5.61,dezembro/2026
+Blumenau,Vorstadt,apartamento,venda,7332.5,5752.7,8908.9,74,6.71,dezembro/2026
+Blumenau,Vorstadt,apartamento,aluguel,41.0,32.6,46.1,11,6.71,dezembro/2026
+Blumenau,Água Verde,casa,venda,4993.5,3891.7,5909.1,312,8.27,dezembro/2026
+Blumenau,Água Verde,casa,aluguel,34.4,26.2,38.2,34,8.27,dezembro/2026
+Blumenau,Asilo,casa,venda,6631.6,5000.0,7726.2,17,,dezembro/2026
+Blumenau,Badenfurt,casa,venda,4520.0,3814.8,5313.1,87,7.38,dezembro/2026
+Blumenau,Badenfurt,casa,aluguel,27.8,16.8,38.9,12,7.38,dezembro/2026
+Blumenau,Boa Vista,casa,venda,6021.8,4564.0,8168.3,26,,dezembro/2026
+Blumenau,Bom Retiro,casa,venda,5405.2,5032.0,6079.9,6,4.62,dezembro/2026
+Blumenau,Bom Retiro,casa,aluguel,20.8,17.1,40.6,7,4.62,dezembro/2026
+Blumenau,Centro,casa,venda,4907.1,4145.0,6550.0,56,7.43,dezembro/2026
+Blumenau,Centro,casa,aluguel,30.4,21.8,42.9,25,7.43,dezembro/2026
+Blumenau,Escola Agrícola,casa,venda,5362.1,4407.3,6731.2,314,5.93,dezembro/2026
+Blumenau,Escola Agrícola,casa,aluguel,26.5,19.1,30.3,31,5.93,dezembro/2026
+Blumenau,Fidélis,casa,venda,4600.0,3133.3,5656.7,37,,dezembro/2026
+Blumenau,Fortaleza,casa,venda,4994.7,3881.2,5870.1,222,6.61,dezembro/2026
+Blumenau,Fortaleza,casa,aluguel,27.5,22.7,30.2,17,6.61,dezembro/2026
+Blumenau,Fortaleza Alta,casa,venda,5362.6,4210.0,6208.5,80,4.92,dezembro/2026
+Blumenau,Fortaleza Alta,casa,aluguel,22.0,16.6,35.0,13,4.92,dezembro/2026
+Blumenau,Garcia,casa,venda,4537.0,3084.5,6104.3,156,7.06,dezembro/2026
+Blumenau,Garcia,casa,aluguel,26.7,22.2,31.7,27,7.06,dezembro/2026
+Blumenau,Glória,casa,venda,3250.0,2836.2,4797.8,23,,dezembro/2026
+Blumenau,Itoupava Central,casa,venda,5000.0,3591.5,6576.7,419,6.53,dezembro/2026
+Blumenau,Itoupava Central,casa,aluguel,27.2,22.1,31.2,64,6.53,dezembro/2026
+Blumenau,Itoupava Norte,casa,venda,4855.6,3843.8,6239.5,235,5.93,dezembro/2026
+Blumenau,Itoupava Norte,casa,aluguel,24.0,19.8,29.3,40,5.93,dezembro/2026
+Blumenau,Itoupava Seca,casa,venda,6813.7,5789.5,8560.3,105,5.48,dezembro/2026
+Blumenau,Itoupava Seca,casa,aluguel,31.1,26.4,41.7,17,5.48,dezembro/2026
+Blumenau,Itoupavazinha,casa,venda,4504.7,3323.9,5606.2,144,8.44,dezembro/2026
+Blumenau,Itoupavazinha,casa,aluguel,31.7,22.2,34.4,15,8.44,dezembro/2026
+Blumenau,Jardim Blumenau,casa,venda,7100.0,4281.2,9263.4,20,5.12,dezembro/2026
+Blumenau,Jardim Blumenau,casa,aluguel,30.3,20.9,39.4,14,5.12,dezembro/2026
+Blumenau,Nova Esperança,casa,venda,5273.8,2978.0,5602.9,6,,dezembro/2026
+Blumenau,Passo Manso,casa,venda,4829.5,3918.2,5632.3,108,7.21,dezembro/2026
+Blumenau,Passo Manso,casa,aluguel,29.0,22.9,35.1,23,7.21,dezembro/2026
+Blumenau,Petrópolis,casa,venda,5180.3,4902.9,7857.1,5,,dezembro/2026
+Blumenau,Ponta Aguda,casa,venda,6084.9,4566.7,7678.6,125,4.52,dezembro/2026
+Blumenau,Ponta Aguda,casa,aluguel,22.9,17.9,35.0,36,4.52,dezembro/2026
+Blumenau,Progresso,casa,venda,3428.6,2547.8,4460.4,77,8.08,dezembro/2026
+Blumenau,Progresso,casa,aluguel,23.1,21.9,27.9,7,8.08,dezembro/2026
+Blumenau,Ribeirão Fresco,casa,venda,4605.3,3619.0,6103.3,35,,dezembro/2026
+Blumenau,Salto,casa,venda,4820.7,3656.9,6114.1,47,6.72,dezembro/2026
+Blumenau,Salto,casa,aluguel,27.0,24.3,33.0,8,6.72,dezembro/2026
+Blumenau,Salto do Norte,casa,venda,4545.5,3816.4,5851.1,101,7.47,dezembro/2026
+Blumenau,Salto do Norte,casa,aluguel,28.3,23.8,35.7,21,7.47,dezembro/2026
+Blumenau,Salto Weissbach,casa,venda,5347.5,4276.8,6052.9,52,5.45,dezembro/2026
+Blumenau,Salto Weissbach,casa,aluguel,24.3,22.1,30.7,6,5.45,dezembro/2026
+Blumenau,Testo Salto,casa,venda,4821.8,3648.8,5982.4,70,5.8,dezembro/2026
+Blumenau,Testo Salto,casa,aluguel,23.3,19.7,25.3,11,5.8,dezembro/2026
+Blumenau,Tribess,casa,venda,4900.2,4068.9,5804.7,80,7.64,dezembro/2026
+Blumenau,Tribess,casa,aluguel,31.2,19.8,40.3,10,7.64,dezembro/2026
+Blumenau,Valparaíso,casa,venda,3822.1,2300.0,5594.1,41,9.95,dezembro/2026
+Blumenau,Valparaíso,casa,aluguel,31.7,24.3,37.5,15,9.95,dezembro/2026
+Blumenau,Velha,casa,venda,5240.0,4132.3,6438.4,411,5.5,dezembro/2026
+Blumenau,Velha,casa,aluguel,24.0,20.4,30.5,44,5.5,dezembro/2026
+Blumenau,Velha Central,casa,venda,5415.5,4401.4,6401.0,238,6.14,dezembro/2026
+Blumenau,Velha Central,casa,aluguel,27.7,23.0,31.3,28,6.14,dezembro/2026
+Blumenau,Victor Konder,casa,venda,6067.9,4529.0,8621.6,12,5.32,dezembro/2026
+Blumenau,Victor Konder,casa,aluguel,26.9,23.6,33.0,10,5.32,dezembro/2026
+Blumenau,Vila Itoupava,casa,venda,4990.7,3553.6,5862.4,12,6.06,dezembro/2026
+Blumenau,Vila Itoupava,casa,aluguel,25.2,19.1,28.2,8,6.06,dezembro/2026
+Blumenau,Vila Nova,casa,venda,5620.8,4438.0,7329.4,90,6.75,dezembro/2026
+Blumenau,Vila Nova,casa,aluguel,31.6,20.3,37.6,21,6.75,dezembro/2026
+Blumenau,Vorstadt,casa,venda,5618.4,4265.1,7500.0,73,5.85,dezembro/2026
+Blumenau,Vorstadt,casa,aluguel,27.4,19.3,35.4,14,5.85,dezembro/2026
+Blumenau,Água Verde,terreno,venda,921.7,645.1,1105.7,103,,dezembro/2026
+Blumenau,Asilo,terreno,venda,1073.0,843.4,1148.8,12,,dezembro/2026
+Blumenau,Badenfurt,terreno,venda,427.8,269.1,616.3,67,,dezembro/2026
+Blumenau,Boa Vista,terreno,venda,872.1,341.8,1062.9,13,,dezembro/2026
+Blumenau,Bom Retiro,terreno,venda,2056.2,351.9,2466.3,7,,dezembro/2026
+Blumenau,Centro,terreno,venda,1191.3,824.3,2073.0,30,,dezembro/2026
+Blumenau,Escola Agrícola,terreno,venda,882.6,603.7,1190.1,80,,dezembro/2026
+Blumenau,Fidélis,terreno,venda,645.9,501.8,840.8,14,,dezembro/2026
+Blumenau,Fortaleza,terreno,venda,800.0,552.5,1060.1,129,,dezembro/2026
+Blumenau,Fortaleza Alta,terreno,venda,475.5,174.7,1101.9,10,,dezembro/2026
+Blumenau,Garcia,terreno,venda,698.5,354.0,1106.8,47,,dezembro/2026
+Blumenau,Itoupava Central,terreno,venda,690.8,474.4,1089.1,264,,dezembro/2026
+Blumenau,Itoupava Norte,terreno,venda,1641.4,1000.0,2201.1,189,,dezembro/2026
+Blumenau,Itoupava Seca,terreno,venda,1207.8,765.3,1711.9,72,,dezembro/2026
+Blumenau,Itoupavazinha,terreno,venda,692.1,507.9,897.2,74,,dezembro/2026
+Blumenau,Jardim Blumenau,terreno,venda,1398.4,877.2,1940.0,9,,dezembro/2026
+Blumenau,Passo Manso,terreno,venda,500.0,448.0,718.2,29,,dezembro/2026
+Blumenau,Ponta Aguda,terreno,venda,949.4,740.6,1259.6,190,,dezembro/2026
+Blumenau,Progresso,terreno,venda,391.0,171.3,580.0,28,,dezembro/2026
+Blumenau,Ribeirão Fresco,terreno,venda,346.3,192.5,535.3,24,,dezembro/2026
+Blumenau,Salto,terreno,venda,750.0,613.3,1069.0,51,,dezembro/2026
+Blumenau,Salto do Norte,terreno,venda,662.8,460.4,778.7,94,,dezembro/2026
+Blumenau,Salto Weissbach,terreno,venda,845.2,579.9,1064.1,25,,dezembro/2026
+Blumenau,Testo Salto,terreno,venda,315.5,228.8,548.7,33,,dezembro/2026
+Blumenau,Tribess,terreno,venda,850.1,696.3,1272.4,34,,dezembro/2026
+Blumenau,Valparaíso,terreno,venda,532.2,452.2,575.3,9,,dezembro/2026
+Blumenau,Velha,terreno,venda,1062.6,727.0,1464.6,267,,dezembro/2026
+Blumenau,Velha Central,terreno,venda,886.2,658.8,1308.3,62,,dezembro/2026
+Blumenau,Victor Konder,terreno,venda,2280.4,1710.2,2577.7,10,,dezembro/2026
+Blumenau,Vila Formosa,terreno,venda,993.3,915.8,1148.2,12,,dezembro/2026
+Blumenau,Vila Itoupava,terreno,venda,498.6,243.1,565.9,20,,dezembro/2026
+Blumenau,Vila Nova,terreno,venda,1278.4,872.7,1887.2,45,,dezembro/2026
+Blumenau,Vorstadt,terreno,venda,1905.8,1000.0,2079.5,49,,dezembro/2026
+Blumenau,Água Verde,sala,aluguel,36.9,29.3,45.1,20,,dezembro/2026
+Blumenau,Badenfurt,sala,aluguel,33.6,29.5,48.8,9,,dezembro/2026
+Blumenau,Bom Retiro,sala,aluguel,37.5,33.1,43.1,7,,dezembro/2026
+Blumenau,Centro,sala,venda,7299.3,5860.6,10285.4,89,6.13,dezembro/2026
+Blumenau,Centro,sala,aluguel,37.3,25.0,58.3,181,6.13,dezembro/2026
+Blumenau,Escola Agrícola,sala,aluguel,41.0,32.4,57.7,10,,dezembro/2026
+Blumenau,Fortaleza,sala,aluguel,46.7,31.7,62.5,13,,dezembro/2026
+Blumenau,Garcia,sala,venda,9212.0,6850.3,13655.2,48,5.82,dezembro/2026
+Blumenau,Garcia,sala,aluguel,44.7,32.8,53.5,69,5.82,dezembro/2026
+Blumenau,Glória,sala,aluguel,31.1,22.5,39.8,6,,dezembro/2026
+Blumenau,Itoupava Central,sala,venda,9024.4,7959.7,9741.1,7,6.65,dezembro/2026
+Blumenau,Itoupava Central,sala,aluguel,50.0,33.7,72.0,61,6.65,dezembro/2026
+Blumenau,Itoupava Norte,sala,aluguel,38.2,30.6,47.9,51,,dezembro/2026
+Blumenau,Itoupava Seca,sala,aluguel,46.8,32.3,56.6,22,,dezembro/2026
+Blumenau,Itoupavazinha,sala,aluguel,65.0,43.0,71.1,19,,dezembro/2026
+Blumenau,Jardim Blumenau,sala,venda,9720.9,8235.4,11057.7,18,6.17,dezembro/2026
+Blumenau,Jardim Blumenau,sala,aluguel,50.0,40.8,64.7,20,6.17,dezembro/2026
+Blumenau,Ponta Aguda,sala,venda,11755.2,5715.7,14115.4,19,4.79,dezembro/2026
+Blumenau,Ponta Aguda,sala,aluguel,46.9,30.5,100.2,32,4.79,dezembro/2026
+Blumenau,Progresso,sala,aluguel,29.9,27.9,33.7,6,,dezembro/2026
+Blumenau,Ribeirão Fresco,sala,venda,8001.8,6276.7,10027.9,8,6.06,dezembro/2026
+Blumenau,Ribeirão Fresco,sala,aluguel,40.4,36.0,46.7,9,6.06,dezembro/2026
+Blumenau,Salto,sala,aluguel,38.4,34.5,55.0,7,,dezembro/2026
+Blumenau,Salto do Norte,sala,aluguel,27.0,20.6,35.1,13,,dezembro/2026
+Blumenau,Velha,sala,venda,10555.6,9542.0,11818.2,25,5.67,dezembro/2026
+Blumenau,Velha,sala,aluguel,49.9,28.0,69.9,62,5.67,dezembro/2026
+Blumenau,Velha Central,sala,aluguel,34.2,31.8,42.0,8,,dezembro/2026
+Blumenau,Victor Konder,sala,venda,9925.6,6804.5,10867.0,13,4.84,dezembro/2026
+Blumenau,Victor Konder,sala,aluguel,40.0,31.5,59.2,35,4.84,dezembro/2026
+Blumenau,Vila Formosa,sala,venda,9675.2,8750.0,9766.7,5,7.9,dezembro/2026
+Blumenau,Vila Formosa,sala,aluguel,63.7,56.4,120.8,8,7.9,dezembro/2026
+Blumenau,Vila Itoupava,sala,aluguel,23.6,21.8,32.7,8,,dezembro/2026
+Blumenau,Vila Nova,sala,venda,10288.3,8726.9,11308.2,20,7.29,dezembro/2026
+Blumenau,Vila Nova,sala,aluguel,62.5,40.8,71.3,50,7.29,dezembro/2026
+Blumenau,Vorstadt,sala,aluguel,37.6,28.8,44.7,18,,dezembro/2026
+Blumenau,Água Verde,galpao,aluguel,29.2,24.1,30.5,8,,dezembro/2026
+Blumenau,Badenfurt,galpao,aluguel,22.2,17.9,25.0,20,,dezembro/2026
+Blumenau,Centro,galpao,aluguel,21.8,16.7,37.5,13,,dezembro/2026
+Blumenau,Fidélis,galpao,aluguel,18.0,17.1,19.6,14,,dezembro/2026
+Blumenau,Fortaleza,galpao,venda,6092.4,4891.3,8405.8,5,4.33,dezembro/2026
+Blumenau,Fortaleza,galpao,aluguel,22.0,16.0,24.8,7,4.33,dezembro/2026
+Blumenau,Fortaleza Alta,galpao,aluguel,22.1,18.4,29.0,7,,dezembro/2026
+Blumenau,Garcia,galpao,aluguel,26.2,24.6,27.8,6,,dezembro/2026
+Blumenau,Itoupava Central,galpao,venda,3550.7,2776.7,4158.3,9,7.44,dezembro/2026
+Blumenau,Itoupava Central,galpao,aluguel,22.0,16.8,26.7,51,7.44,dezembro/2026
+Blumenau,Itoupava Norte,galpao,aluguel,25.0,20.3,28.1,11,,dezembro/2026
+Blumenau,Itoupava Seca,galpao,aluguel,20.0,14.6,20.4,7,,dezembro/2026
+Blumenau,Itoupavazinha,galpao,venda,3569.7,2300.0,4761.9,9,7.09,dezembro/2026
+Blumenau,Itoupavazinha,galpao,aluguel,21.1,15.9,29.0,34,7.09,dezembro/2026
+Blumenau,Passo Manso,galpao,aluguel,15.0,12.8,19.6,14,,dezembro/2026
+Blumenau,Ponta Aguda,galpao,aluguel,22.5,20.6,25.8,8,,dezembro/2026
+Blumenau,Salto,galpao,aluguel,20.9,17.4,26.1,16,,dezembro/2026
+Blumenau,Salto do Norte,galpao,venda,5286.5,4048.8,7820.9,8,3.54,dezembro/2026
+Blumenau,Salto do Norte,galpao,aluguel,15.6,12.2,19.5,18,3.54,dezembro/2026
+Blumenau,Salto Weissbach,galpao,aluguel,18.2,15.4,21.2,18,,dezembro/2026
+Blumenau,Testo Salto,galpao,aluguel,20.9,19.4,24.7,5,,dezembro/2026
+Blumenau,Velha,galpao,venda,3200.5,2635.1,3804.2,12,6.34,dezembro/2026
+Blumenau,Velha,galpao,aluguel,16.9,12.1,21.1,26,6.34,dezembro/2026
+Blumenau,Velha Central,galpao,aluguel,15.7,10.1,20.3,8,,dezembro/2026
+Blumenau,Victor Konder,galpao,aluguel,16.0,13.7,16.7,5,,dezembro/2026
+Blumenau,Vila Nova,galpao,venda,5347.9,5194.8,5601.3,5,2.8,dezembro/2026
+Blumenau,Vila Nova,galpao,aluguel,12.5,10.0,24.7,9,2.8,dezembro/2026
+Blumenau,Vorstadt,galpao,aluguel,29.9,21.2,34.8,6,,dezembro/2026

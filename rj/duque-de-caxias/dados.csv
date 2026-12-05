@@ -1,67 +1,87 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Duque de Caxias,Centro,casa,venda,3157.9,2326.0,3390.0,13,,novembro/2026
-Duque de Caxias,Chácaras Arcampo,casa,venda,2526.3,1800.0,3636.4,21,,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,casa,venda,2124.1,1303.9,3001.5,42,,novembro/2026
-Duque de Caxias,Doutor Laureano,casa,venda,4763.6,3975.2,5276.1,6,,novembro/2026
-Duque de Caxias,Engenho do Porto,casa,venda,3636.4,2408.3,4206.0,7,,novembro/2026
-Duque de Caxias,Imbariê,casa,venda,1318.7,1015.5,2000.0,5,,novembro/2026
-Duque de Caxias,Jardim Gramacho,casa,venda,2972.1,1485.6,4184.4,6,,novembro/2026
-Duque de Caxias,Jardim Primavera,casa,venda,3416.7,2000.0,4550.6,57,,novembro/2026
-Duque de Caxias,Jardim Rotsen,casa,venda,2083.3,1532.8,2754.4,8,,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,casa,venda,4250.0,3450.0,6285.7,49,9.54,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,casa,aluguel,33.8,18.3,39.2,5,9.54,novembro/2026
-Duque de Caxias,Mantiquira,casa,venda,2092.3,1652.8,2382.8,8,,novembro/2026
-Duque de Caxias,Nova Campinas,casa,venda,1758.9,1410.7,3174.9,6,,novembro/2026
-Duque de Caxias,Olavo Bilac,casa,venda,2321.0,1770.8,3473.0,6,,novembro/2026
-Duque de Caxias,Parque A Equitativa,casa,venda,3061.2,1625.0,4166.7,7,,novembro/2026
-Duque de Caxias,Parque Duque,casa,venda,4113.8,2930.6,5080.4,8,,novembro/2026
-Duque de Caxias,Parque Lafaiete,casa,venda,3171.2,1625.0,3846.2,17,,novembro/2026
-Duque de Caxias,Parque Paulicéia,casa,venda,4857.1,2609.9,6542.1,13,,novembro/2026
-Duque de Caxias,Parque Paulista,casa,venda,1842.1,1524.8,2187.5,11,,novembro/2026
-Duque de Caxias,Parque Senhor do Bonfim,casa,venda,2400.0,1727.6,3613.1,11,,novembro/2026
-Duque de Caxias,Parque Uruguaiana,casa,venda,2222.2,2000.0,3125.0,5,,novembro/2026
-Duque de Caxias,Santa Cruz da Serra,casa,venda,1583.3,1388.0,3805.6,7,,novembro/2026
-Duque de Caxias,Saracuruna,casa,venda,2416.7,1826.7,3142.8,23,,novembro/2026
-Duque de Caxias,Taquara,casa,venda,1772.7,1145.8,3394.2,15,,novembro/2026
-Duque de Caxias,Vila Leopoldina,casa,venda,2727.3,1684.4,3255.1,11,,novembro/2026
-Duque de Caxias,Vila Maria Helena,casa,venda,2808.5,2352.8,3281.7,11,,novembro/2026
-Duque de Caxias,Vila Santa Alice,casa,venda,4219.2,3287.5,5781.2,8,,novembro/2026
-Duque de Caxias,Vila Santa Cruz,casa,venda,2142.9,1473.0,2400.0,15,,novembro/2026
-Duque de Caxias,Vila São Luís,casa,venda,3536.9,2900.2,3980.2,14,,novembro/2026
-Duque de Caxias,Vila São Sebastião,casa,venda,4298.0,2428.6,4724.0,8,,novembro/2026
-Duque de Caxias,Xerém,casa,venda,2055.6,1458.3,3833.3,13,,novembro/2026
-Duque de Caxias,Barro Branco,apartamento,venda,2788.5,2766.0,3111.1,5,,novembro/2026
-Duque de Caxias,Centro,apartamento,venda,3981.5,3330.0,5157.3,20,,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,apartamento,venda,3461.5,2915.1,4347.2,11,,novembro/2026
-Duque de Caxias,Figueira,apartamento,venda,5849.0,4981.7,6735.3,6,,novembro/2026
-Duque de Caxias,Jardim Anhangá,apartamento,venda,2857.1,2636.4,2888.9,5,,novembro/2026
-Duque de Caxias,Jardim Gramacho,apartamento,venda,3289.3,2766.0,4555.6,9,,novembro/2026
-Duque de Caxias,Jardim Primavera,apartamento,venda,3595.7,2733.3,5351.2,45,,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,apartamento,venda,5597.0,4307.7,6756.8,121,5.15,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,apartamento,aluguel,24.0,20.0,27.3,15,5.15,novembro/2026
-Duque de Caxias,Parque Duque,apartamento,venda,4637.7,2939.2,6577.8,11,,novembro/2026
-Duque de Caxias,Parque Lafaiete,apartamento,aluguel,11.0,9.0,11.9,6,,novembro/2026
-Duque de Caxias,Parque Paulicéia,apartamento,venda,5550.7,4385.4,6285.7,18,,novembro/2026
-Duque de Caxias,Santa Cruz da Serra,apartamento,venda,2912.9,2848.1,3101.6,8,,novembro/2026
-Duque de Caxias,Saracuruna,apartamento,venda,3407.2,3001.8,3931.0,7,,novembro/2026
-Duque de Caxias,Vila Centenário,apartamento,venda,3150.0,2607.7,3551.9,7,,novembro/2026
-Duque de Caxias,Vila São Luís,apartamento,venda,4486.3,3929.2,5251.4,6,,novembro/2026
-Duque de Caxias,Xerém,apartamento,venda,4982.2,4855.8,5911.7,6,,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,terreno,venda,160.0,89.6,345.2,43,,novembro/2026
-Duque de Caxias,Parque A Equitativa,terreno,venda,750.0,516.2,791.7,7,,novembro/2026
-Duque de Caxias,Parque Paulista,terreno,venda,208.3,194.4,277.8,5,,novembro/2026
-Duque de Caxias,Vila Maria Helena,terreno,venda,333.3,212.5,483.0,6,,novembro/2026
-Duque de Caxias,Vila Santa Cruz,terreno,venda,582.5,459.9,738.9,7,,novembro/2026
-Duque de Caxias,Xerém,terreno,venda,407.2,245.4,982.0,7,,novembro/2026
-Duque de Caxias,Centro,sala,venda,3845.2,3245.0,6006.9,10,9.21,novembro/2026
-Duque de Caxias,Centro,sala,aluguel,29.5,22.3,37.6,8,9.21,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,sala,aluguel,22.2,16.7,23.3,5,,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,sala,venda,7416.7,6000.0,9011.9,20,5.37,novembro/2026
-Duque de Caxias,Jardim Vinte e Cinco de Agosto,sala,aluguel,33.2,20.0,43.3,21,5.37,novembro/2026
-Duque de Caxias,Santa Cruz da Serra,sala,aluguel,62.5,47.0,75.8,6,,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,galpao,venda,1200.0,763.3,1356.8,11,13.3,novembro/2026
-Duque de Caxias,Chácaras Rio-Petrópolis,galpao,aluguel,13.3,7.8,20.0,9,13.3,novembro/2026
-Duque de Caxias,Jardim Gramacho,galpao,venda,875.0,798.6,1250.0,5,,novembro/2026
-Duque de Caxias,Saracuruna,galpao,venda,985.9,714.3,1866.7,5,,novembro/2026
-Duque de Caxias,Vila São Luís,galpao,venda,3750.0,2250.0,4000.0,5,6.72,novembro/2026
-Duque de Caxias,Vila São Luís,galpao,aluguel,21.0,15.2,28.0,5,6.72,novembro/2026
+Duque de Caxias,Amapá,casa,venda,2034.5,1449.4,3317.9,6,,dezembro/2026
+Duque de Caxias,Carolina,casa,venda,3286.6,2557.6,3612.1,6,,dezembro/2026
+Duque de Caxias,Centro,casa,venda,2800.0,2182.6,3386.7,23,,dezembro/2026
+Duque de Caxias,Chácaras Arcampo,casa,venda,3088.2,2000.0,4032.3,25,,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,casa,venda,2088.5,1311.8,2809.9,44,,dezembro/2026
+Duque de Caxias,Doutor Laureano,casa,venda,3687.5,3250.0,4800.0,13,,dezembro/2026
+Duque de Caxias,Engenho do Porto,casa,venda,2350.0,1896.7,3579.9,15,,dezembro/2026
+Duque de Caxias,Imbariê,casa,venda,1318.7,1015.5,2000.0,5,,dezembro/2026
+Duque de Caxias,Itatiaia,casa,venda,4562.8,3665.1,4752.6,6,,dezembro/2026
+Duque de Caxias,Jardim Gramacho,casa,venda,2250.0,1215.4,4021.0,11,,dezembro/2026
+Duque de Caxias,Jardim Primavera,casa,venda,3666.7,2029.4,4548.0,67,,dezembro/2026
+Duque de Caxias,Jardim Rotsen,casa,venda,2500.0,1570.7,2608.7,9,,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,casa,venda,4291.7,3492.1,6276.8,62,6.99,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,casa,aluguel,25.0,17.5,36.5,7,6.99,dezembro/2026
+Duque de Caxias,Mantiquira,casa,venda,2092.3,1652.8,2382.8,8,,dezembro/2026
+Duque de Caxias,Nova Campinas,casa,venda,1758.9,1410.7,3174.9,6,,dezembro/2026
+Duque de Caxias,Olavo Bilac,casa,venda,2029.3,1608.3,3854.4,8,,dezembro/2026
+Duque de Caxias,Parque A Equitativa,casa,venda,4101.4,2363.9,4825.6,11,,dezembro/2026
+Duque de Caxias,Parque Duque,casa,venda,4113.8,2930.6,5080.4,8,,dezembro/2026
+Duque de Caxias,Parque Equitativa,casa,venda,1333.3,1289.8,1587.1,7,,dezembro/2026
+Duque de Caxias,Parque Fluminense,casa,venda,1955.3,1344.7,2452.9,12,,dezembro/2026
+Duque de Caxias,Parque Lafaiete,casa,venda,2750.0,1668.2,3780.2,23,,dezembro/2026
+Duque de Caxias,Parque Laguna e Dourados,casa,venda,3015.9,2589.7,3214.3,7,,dezembro/2026
+Duque de Caxias,Parque Muísa,casa,venda,1335.0,1075.0,2001.6,6,,dezembro/2026
+Duque de Caxias,Parque Paulicéia,casa,venda,3461.5,2664.9,5902.8,23,,dezembro/2026
+Duque de Caxias,Parque Paulista,casa,venda,2375.0,1661.6,3409.1,13,,dezembro/2026
+Duque de Caxias,Parque Senhor do Bonfim,casa,venda,2400.0,1684.2,3461.5,17,,dezembro/2026
+Duque de Caxias,Parque Uruguaiana,casa,venda,2673.6,2055.6,3781.2,6,,dezembro/2026
+Duque de Caxias,Pilar,casa,venda,1520.0,1287.5,1791.6,6,,dezembro/2026
+Duque de Caxias,Santa Cruz da Serra,casa,venda,1847.2,1391.1,3300.8,8,,dezembro/2026
+Duque de Caxias,São Bento,casa,venda,1561.5,993.8,2262.5,8,,dezembro/2026
+Duque de Caxias,Saracuruna,casa,venda,2554.5,1823.4,3144.4,26,,dezembro/2026
+Duque de Caxias,Taquara,casa,venda,1898.7,1250.0,3629.0,17,,dezembro/2026
+Duque de Caxias,Vila Centenário,casa,venda,2671.4,1140.0,3825.0,8,,dezembro/2026
+Duque de Caxias,Vila Itamarati,casa,venda,4036.1,3282.5,4480.4,10,,dezembro/2026
+Duque de Caxias,Vila Leopoldina,casa,venda,3061.2,1751.1,4193.7,27,,dezembro/2026
+Duque de Caxias,Vila Maria Helena,casa,venda,3004.2,2487.5,3332.3,12,,dezembro/2026
+Duque de Caxias,Vila Meriti,casa,venda,3500.0,2181.8,3541.7,5,,dezembro/2026
+Duque de Caxias,Vila Rosário,casa,venda,1644.0,1112.5,2615.7,6,,dezembro/2026
+Duque de Caxias,Vila Santa Alice,casa,venda,4814.8,3466.7,5708.3,9,,dezembro/2026
+Duque de Caxias,Vila Santa Cruz,casa,venda,2311.7,1865.4,3262.9,16,,dezembro/2026
+Duque de Caxias,Vila São Luís,casa,venda,3692.8,3093.8,4839.1,40,,dezembro/2026
+Duque de Caxias,Vila São Sebastião,casa,venda,4473.7,2571.4,4833.3,9,,dezembro/2026
+Duque de Caxias,Xerém,casa,venda,3535.7,1500.0,5000.0,17,,dezembro/2026
+Duque de Caxias,Barro Branco,apartamento,venda,2766.0,2596.2,2788.5,5,,dezembro/2026
+Duque de Caxias,Centro,apartamento,venda,3703.7,3118.0,4775.3,35,,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,apartamento,venda,3777.8,3461.5,4833.3,13,,dezembro/2026
+Duque de Caxias,Engenho do Porto,apartamento,venda,3816.7,3500.9,4118.5,8,3.46,dezembro/2026
+Duque de Caxias,Engenho do Porto,apartamento,aluguel,11.0,9.0,11.9,6,3.46,dezembro/2026
+Duque de Caxias,Figueira,apartamento,venda,5849.0,4843.6,6735.3,6,,dezembro/2026
+Duque de Caxias,Jardim Anhangá,apartamento,venda,2857.1,2636.4,2888.9,5,,dezembro/2026
+Duque de Caxias,Jardim Gramacho,apartamento,venda,3920.3,3338.1,4301.6,12,8.17,dezembro/2026
+Duque de Caxias,Jardim Gramacho,apartamento,aluguel,26.7,25.5,27.7,5,8.17,dezembro/2026
+Duque de Caxias,Jardim Primavera,apartamento,venda,3763.1,2839.3,5257.7,54,,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,apartamento,venda,5597.0,4375.0,6753.4,131,4.29,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,apartamento,aluguel,20.0,17.7,24.7,16,4.29,dezembro/2026
+Duque de Caxias,Parque Duque,apartamento,venda,6010.2,4824.4,6588.9,14,,dezembro/2026
+Duque de Caxias,Parque Paulicéia,apartamento,venda,5695.3,5132.2,6382.1,20,4.83,dezembro/2026
+Duque de Caxias,Parque Paulicéia,apartamento,aluguel,22.9,20.4,30.0,5,4.83,dezembro/2026
+Duque de Caxias,Santa Cruz da Serra,apartamento,venda,2916.7,2900.0,3500.0,9,,dezembro/2026
+Duque de Caxias,Saracuruna,apartamento,venda,3407.2,3001.8,3931.0,7,,dezembro/2026
+Duque de Caxias,Vila Centenário,apartamento,venda,3285.7,2942.8,3992.4,7,,dezembro/2026
+Duque de Caxias,Vila Itamarati,apartamento,venda,4100.0,4000.0,4893.6,5,,dezembro/2026
+Duque de Caxias,Vila São Luís,apartamento,venda,4545.5,3795.4,4826.9,9,,dezembro/2026
+Duque de Caxias,Xerém,apartamento,venda,4888.9,4719.0,5633.0,7,,dezembro/2026
+Duque de Caxias,Capivari,terreno,venda,219.5,177.5,259.7,6,,dezembro/2026
+Duque de Caxias,Chácaras Arcampo,terreno,venda,500.0,200.0,558.8,5,,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,terreno,venda,160.0,91.0,377.0,47,,dezembro/2026
+Duque de Caxias,Parque A Equitativa,terreno,venda,687.5,461.8,750.0,6,,dezembro/2026
+Duque de Caxias,Parque Paulista,terreno,venda,208.3,194.4,277.8,5,,dezembro/2026
+Duque de Caxias,Vila Maria Helena,terreno,venda,333.3,212.5,483.0,6,,dezembro/2026
+Duque de Caxias,Vila Santa Cruz,terreno,venda,582.5,459.9,738.9,7,,dezembro/2026
+Duque de Caxias,Xerém,terreno,venda,560.6,306.8,1012.5,8,,dezembro/2026
+Duque de Caxias,Centro,sala,venda,5763.9,3626.4,8041.7,10,6.14,dezembro/2026
+Duque de Caxias,Centro,sala,aluguel,29.5,21.3,47.6,10,6.14,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,sala,aluguel,22.2,16.7,23.3,5,,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,sala,venda,7238.1,6062.5,9035.7,22,5.57,dezembro/2026
+Duque de Caxias,Jardim Vinte e Cinco de Agosto,sala,aluguel,33.6,20.4,42.3,22,5.57,dezembro/2026
+Duque de Caxias,Santa Cruz da Serra,sala,aluguel,62.5,47.0,75.8,6,,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,galpao,venda,1016.7,765.0,1353.4,12,15.7,dezembro/2026
+Duque de Caxias,Chácaras Rio-Petrópolis,galpao,aluguel,13.3,7.8,20.0,9,15.7,dezembro/2026
+Duque de Caxias,Jardim Gramacho,galpao,venda,1275.7,855.9,1326.4,8,,dezembro/2026
+Duque de Caxias,Parque Duque,galpao,aluguel,29.0,14.8,38.0,6,,dezembro/2026
+Duque de Caxias,Saracuruna,galpao,venda,985.9,714.3,1866.7,5,,dezembro/2026
+Duque de Caxias,Vila São Luís,galpao,venda,2313.3,1968.8,3812.5,8,10.89,dezembro/2026
+Duque de Caxias,Vila São Luís,galpao,aluguel,21.0,15.2,28.0,5,10.89,dezembro/2026

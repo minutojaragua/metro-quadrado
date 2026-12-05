@@ -1,106 +1,98 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Maceió,Antares,casa,venda,4421.1,3312.5,5666.7,117,8.01,novembro/2026
-Maceió,Antares,casa,aluguel,29.5,26.7,34.8,7,8.01,novembro/2026
-Maceió,Barro Duro,casa,venda,3625.0,3333.3,4437.9,25,,novembro/2026
-Maceió,Benedito Bentes,casa,venda,1995.0,1401.9,2700.0,49,,novembro/2026
-Maceió,Canaã,casa,venda,2047.6,1023.8,2266.7,5,,novembro/2026
-Maceió,Centro,casa,venda,2649.0,1838.2,3684.2,13,,novembro/2026
-Maceió,Cidade Universitária,casa,venda,2333.3,1562.5,3584.9,145,10.59,novembro/2026
-Maceió,Cidade Universitária,casa,aluguel,20.6,16.2,23.8,8,10.59,novembro/2026
-Maceió,Clima Bom,casa,venda,1590.0,1280.0,1772.4,23,,novembro/2026
-Maceió,Cruz das Almas,casa,venda,4562.3,3467.1,6051.1,14,,novembro/2026
-Maceió,Farol,casa,venda,2924.1,2158.3,4123.9,30,,novembro/2026
-Maceió,Feitosa,casa,venda,2929.5,2329.2,3985.2,30,,novembro/2026
-Maceió,Garça Torta,casa,venda,7159.3,6245.1,11329.4,28,,novembro/2026
-Maceió,Gruta de Lourdes,casa,venda,3347.6,2932.6,4437.0,59,,novembro/2026
-Maceió,Guaxuma,casa,venda,8076.9,7077.6,8823.2,25,,novembro/2026
-Maceió,Ipioca,casa,venda,3583.3,2340.9,4848.0,32,,novembro/2026
-Maceió,Jacarecica,casa,venda,6111.1,3437.5,6566.7,13,,novembro/2026
-Maceió,Jacintinho,casa,venda,1953.3,1641.4,2371.7,8,,novembro/2026
-Maceió,Jardim Petrópolis,casa,venda,4395.6,3555.6,5217.4,73,7.64,novembro/2026
-Maceió,Jardim Petrópolis,casa,aluguel,28.0,22.9,32.6,9,7.64,novembro/2026
-Maceió,Jatiúca,casa,venda,5317.5,4026.2,8204.0,14,6.77,novembro/2026
-Maceió,Jatiúca,casa,aluguel,30.0,30.0,30.0,5,6.77,novembro/2026
-Maceió,Mangabeiras,casa,venda,5476.2,4398.8,6523.1,10,,novembro/2026
-Maceió,Pescaria,casa,venda,5792.1,5000.0,8750.0,5,,novembro/2026
-Maceió,Petrópolis,casa,venda,2314.8,1795.5,2575.8,7,,novembro/2026
-Maceió,Pitanguinha,casa,venda,2744.6,2369.4,3179.1,12,,novembro/2026
-Maceió,Poço,casa,venda,3564.1,2826.9,4206.2,32,,novembro/2026
-Maceió,Ponta Grossa,casa,venda,1981.1,1600.0,2666.7,21,,novembro/2026
-Maceió,Pontal da Barra,casa,venda,4761.9,2742.7,6743.6,7,,novembro/2026
-Maceió,Prado,casa,venda,2149.5,1765.7,2434.1,30,,novembro/2026
-Maceió,Santa Amélia,casa,venda,2933.3,1668.8,4615.0,22,,novembro/2026
-Maceió,Santa Lúcia,casa,venda,1707.7,1384.8,2314.1,28,,novembro/2026
-Maceió,Santos Dumont,casa,venda,1787.4,1209.6,2160.7,34,,novembro/2026
-Maceió,São Jorge,casa,venda,6071.4,2727.3,6497.2,5,,novembro/2026
-Maceió,Serraria,casa,venda,4749.4,3744.9,5996.9,98,,novembro/2026
-Maceió,Tabuleiro do Martins,casa,venda,2037.0,1625.0,2888.9,53,,novembro/2026
-Maceió,Trapiche da Barra,casa,venda,1849.5,1456.3,2110.4,11,,novembro/2026
-Maceió,Vergel do Lago,casa,venda,1769.2,1378.0,2675.0,11,,novembro/2026
-Maceió,Antares,apartamento,venda,5319.1,4545.5,6396.2,65,9.45,novembro/2026
-Maceió,Antares,apartamento,aluguel,41.9,32.2,47.2,15,9.45,novembro/2026
-Maceió,Barro Duro,apartamento,venda,7111.1,5333.3,8217.2,57,6.6,novembro/2026
-Maceió,Barro Duro,apartamento,aluguel,39.1,38.9,44.1,5,6.6,novembro/2026
-Maceió,Benedito Bentes,apartamento,venda,3259.2,2941.8,3847.7,42,,novembro/2026
-Maceió,Canaã,apartamento,venda,5901.6,5333.3,6217.8,5,,novembro/2026
-Maceió,Centro,apartamento,venda,6818.2,4111.5,9289.4,11,,novembro/2026
-Maceió,Cidade Universitária,apartamento,venda,4998.9,4060.6,5553.0,34,8.71,novembro/2026
-Maceió,Cidade Universitária,apartamento,aluguel,36.3,33.5,37.8,8,8.71,novembro/2026
-Maceió,Cruz das Almas,apartamento,venda,12712.4,10151.4,16120.9,204,6.52,novembro/2026
-Maceió,Cruz das Almas,apartamento,aluguel,69.1,52.5,76.8,31,6.52,novembro/2026
-Maceió,Farol,apartamento,venda,7315.4,5797.6,9343.1,104,6.97,novembro/2026
-Maceió,Farol,apartamento,aluguel,42.5,37.9,52.5,14,6.97,novembro/2026
-Maceió,Feitosa,apartamento,venda,3557.2,3344.5,4469.7,20,8.53,novembro/2026
-Maceió,Feitosa,apartamento,aluguel,25.3,23.3,31.4,6,8.53,novembro/2026
-Maceió,Gruta de Lourdes,apartamento,venda,6466.2,4320.2,8008.9,56,,novembro/2026
-Maceió,Guaxuma,apartamento,venda,10329.6,8647.6,12520.7,70,7.33,novembro/2026
-Maceió,Guaxuma,apartamento,aluguel,63.1,45.7,63.6,5,7.33,novembro/2026
-Maceió,Ipioca,apartamento,venda,13703.7,10101.0,15319.1,19,,novembro/2026
-Maceió,Jacarecica,apartamento,venda,13411.5,10825.2,16145.5,116,6.52,novembro/2026
-Maceió,Jacarecica,apartamento,aluguel,72.9,66.4,78.2,7,6.52,novembro/2026
-Maceió,Jacintinho,apartamento,venda,4166.7,2808.8,7256.9,7,,novembro/2026
-Maceió,Jardim Petrópolis,apartamento,venda,3636.4,3333.3,3695.7,5,,novembro/2026
-Maceió,Jatiúca,apartamento,venda,12000.0,8645.0,14772.7,421,6.59,novembro/2026
-Maceió,Jatiúca,apartamento,aluguel,65.9,52.1,79.5,71,6.59,novembro/2026
-Maceió,Mangabeiras,apartamento,venda,8762.9,7543.9,10630.6,97,7.92,novembro/2026
-Maceió,Mangabeiras,apartamento,aluguel,57.8,46.5,66.7,9,7.92,novembro/2026
-Maceió,Pajuçara,apartamento,venda,15097.5,11003.6,20023.0,86,5.06,novembro/2026
-Maceió,Pajuçara,apartamento,aluguel,63.7,60.5,89.2,15,5.06,novembro/2026
-Maceió,Pescaria,apartamento,venda,7500.0,6237.6,7954.5,13,,novembro/2026
-Maceió,Petrópolis,apartamento,venda,3653.7,3167.4,4187.2,26,8.05,novembro/2026
-Maceió,Petrópolis,apartamento,aluguel,24.5,22.5,32.6,5,8.05,novembro/2026
-Maceió,Poço,apartamento,venda,7355.3,5620.2,8340.9,46,8.78,novembro/2026
-Maceió,Poço,apartamento,aluguel,53.8,47.9,58.0,9,8.78,novembro/2026
-Maceió,Ponta da Terra,apartamento,venda,7584.5,5625.0,9870.7,9,,novembro/2026
-Maceió,Ponta Verde,apartamento,venda,12175.6,8990.9,16137.0,516,5.8,novembro/2026
-Maceió,Ponta Verde,apartamento,aluguel,58.8,49.5,76.0,90,5.8,novembro/2026
-Maceió,Prado,apartamento,venda,4700.9,4079.9,4831.9,7,,novembro/2026
-Maceió,Santa Amélia,apartamento,venda,3671.9,2913.6,4360.9,38,,novembro/2026
-Maceió,Santa Lúcia,apartamento,venda,4166.7,3928.6,4523.8,9,,novembro/2026
-Maceió,Santos Dumont,apartamento,venda,3571.7,3121.2,4212.0,12,,novembro/2026
-Maceió,São Jorge,apartamento,venda,7073.2,5459.2,8629.3,47,,novembro/2026
-Maceió,Serraria,apartamento,venda,5687.3,4781.8,7089.3,68,7.64,novembro/2026
-Maceió,Serraria,apartamento,aluguel,36.2,25.9,43.4,7,7.64,novembro/2026
-Maceió,Tabuleiro do Martins,apartamento,venda,4473.7,3600.0,5217.4,69,8.58,novembro/2026
-Maceió,Tabuleiro do Martins,apartamento,aluguel,32.0,29.1,37.1,8,8.58,novembro/2026
-Maceió,Trapiche da Barra,apartamento,venda,7345.5,6272.7,7606.5,6,,novembro/2026
-Maceió,Antares,terreno,venda,1083.3,792.4,1302.8,19,,novembro/2026
-Maceió,Cidade Universitária,terreno,venda,921.4,566.0,1211.7,14,,novembro/2026
-Maceió,Garça Torta,terreno,venda,1484.0,996.9,2291.9,14,,novembro/2026
-Maceió,Guaxuma,terreno,venda,1079.8,882.1,1336.1,30,,novembro/2026
-Maceió,Ipioca,terreno,venda,689.9,586.6,1115.5,14,,novembro/2026
-Maceió,Jardim Petrópolis,terreno,venda,1162.4,947.7,1517.1,8,,novembro/2026
-Maceió,Pescaria,terreno,venda,412.4,388.3,428.9,5,,novembro/2026
-Maceió,Santa Amélia,terreno,venda,472.7,458.3,519.8,5,,novembro/2026
-Maceió,Serraria,terreno,venda,1149.8,833.3,1500.0,17,,novembro/2026
-Maceió,Cruz das Almas,sala,venda,13800.0,10938.5,15096.7,19,,novembro/2026
-Maceió,Farol,sala,venda,11176.5,4107.1,13759.2,15,9.46,novembro/2026
-Maceió,Farol,sala,aluguel,88.1,72.1,95.6,7,9.46,novembro/2026
-Maceió,Gruta de Lourdes,sala,venda,12812.5,11689.1,12973.0,9,10.82,novembro/2026
-Maceió,Gruta de Lourdes,sala,aluguel,115.5,98.0,128.5,8,10.82,novembro/2026
-Maceió,Jatiúca,sala,venda,17351.9,14034.7,18397.1,22,7.79,novembro/2026
-Maceió,Jatiúca,sala,aluguel,112.6,55.0,125.0,9,7.79,novembro/2026
-Maceió,Mangabeiras,sala,venda,13562.1,11709.0,15480.4,14,8.77,novembro/2026
-Maceió,Mangabeiras,sala,aluguel,99.1,88.3,104.9,6,8.77,novembro/2026
-Maceió,Cidade Universitária,galpao,aluguel,23.0,22.2,28.0,5,,novembro/2026
-Maceió,Santa Lúcia,galpao,venda,1177.8,757.6,1645.3,7,,novembro/2026
+Maceió,Antares,casa,venda,4443.8,3236.1,5601.9,88,7.35,dezembro/2026
+Maceió,Antares,casa,aluguel,27.2,21.4,32.6,9,7.35,dezembro/2026
+Maceió,Barro Duro,casa,venda,3556.7,3323.3,4146.9,22,,dezembro/2026
+Maceió,Benedito Bentes,casa,venda,2000.0,1336.4,3087.3,31,,dezembro/2026
+Maceió,Centro,casa,venda,2823.5,1838.2,3692.3,13,,dezembro/2026
+Maceió,Cidade Universitária,casa,venda,2333.3,1623.5,3568.2,103,11.67,dezembro/2026
+Maceió,Cidade Universitária,casa,aluguel,22.7,13.6,24.2,6,11.67,dezembro/2026
+Maceió,Clima Bom,casa,venda,1630.0,1300.0,2017.5,18,,dezembro/2026
+Maceió,Cruz das Almas,casa,venda,5050.5,3478.1,5852.3,11,,dezembro/2026
+Maceió,Farol,casa,venda,2798.5,2125.2,3887.3,28,,dezembro/2026
+Maceió,Feitosa,casa,venda,2912.1,2497.5,3723.7,27,,dezembro/2026
+Maceió,Garça Torta,casa,venda,7265.0,6240.3,10982.1,27,,dezembro/2026
+Maceió,Gruta de Lourdes,casa,venda,3238.9,2878.2,3468.1,30,,dezembro/2026
+Maceió,Guaxuma,casa,venda,8236.4,7184.1,8798.1,18,,dezembro/2026
+Maceió,Ipioca,casa,venda,3500.0,2106.9,5009.8,27,,dezembro/2026
+Maceió,Jacarecica,casa,venda,5716.1,3768.6,6262.8,10,,dezembro/2026
+Maceió,Jacintinho,casa,venda,1959.9,1840.6,2348.2,10,,dezembro/2026
+Maceió,Jardim Petrópolis,casa,venda,4226.9,3488.2,5011.1,68,8.09,dezembro/2026
+Maceió,Jardim Petrópolis,casa,aluguel,28.5,23.0,32.8,8,8.09,dezembro/2026
+Maceió,Jatiúca,casa,venda,5317.5,4471.6,8832.2,12,,dezembro/2026
+Maceió,Mangabeiras,casa,venda,6190.5,2777.8,9774.4,5,,dezembro/2026
+Maceió,Petrópolis,casa,venda,2407.4,1799.8,2754.0,8,,dezembro/2026
+Maceió,Pitanguinha,casa,venda,3090.9,2514.8,3192.5,9,,dezembro/2026
+Maceió,Poço,casa,venda,3409.1,2901.7,4162.5,23,,dezembro/2026
+Maceió,Ponta da Terra,casa,venda,2678.6,2500.0,2750.0,5,,dezembro/2026
+Maceió,Ponta Grossa,casa,venda,1949.3,1560.6,2562.5,14,,dezembro/2026
+Maceió,Pontal da Barra,casa,venda,2952.0,2073.1,5047.6,7,,dezembro/2026
+Maceió,Prado,casa,venda,2003.0,1733.9,2592.2,20,,dezembro/2026
+Maceió,Santa Amélia,casa,venda,3200.0,1433.3,4642.9,13,,dezembro/2026
+Maceió,Santa Lúcia,casa,venda,1766.7,1233.3,2449.0,21,,dezembro/2026
+Maceió,Santos Dumont,casa,venda,1840.3,1330.0,2318.2,26,,dezembro/2026
+Maceió,São Jorge,casa,venda,5964.9,3510.0,6390.7,6,,dezembro/2026
+Maceió,Serraria,casa,venda,5189.6,3829.4,6623.2,80,,dezembro/2026
+Maceió,Tabuleiro do Martins,casa,venda,2000.0,1527.8,2888.9,37,,dezembro/2026
+Maceió,Trapiche da Barra,casa,venda,1819.7,1517.3,2094.2,8,,dezembro/2026
+Maceió,Vergel do Lago,casa,venda,1594.5,1321.4,1950.0,8,,dezembro/2026
+Maceió,Antares,apartamento,venda,5555.6,4610.5,6657.6,55,9.05,dezembro/2026
+Maceió,Antares,apartamento,aluguel,41.9,33.9,44.3,11,9.05,dezembro/2026
+Maceió,Barro Duro,apartamento,venda,6470.6,5000.0,8005.1,43,,dezembro/2026
+Maceió,Benedito Bentes,apartamento,venda,3193.5,2819.2,3630.2,32,,dezembro/2026
+Maceió,Centro,apartamento,venda,6871.7,4854.8,10362.6,10,,dezembro/2026
+Maceió,Cidade Universitária,apartamento,venda,4756.1,3936.2,5666.7,25,9.13,dezembro/2026
+Maceió,Cidade Universitária,apartamento,aluguel,36.2,32.3,37.5,7,9.13,dezembro/2026
+Maceió,Cruz das Almas,apartamento,venda,12557.7,10058.3,15383.3,198,6.23,dezembro/2026
+Maceió,Cruz das Almas,apartamento,aluguel,65.2,53.8,78.7,22,6.23,dezembro/2026
+Maceió,Farol,apartamento,venda,7848.5,5824.8,10385.4,88,6.39,dezembro/2026
+Maceió,Farol,apartamento,aluguel,41.8,41.2,54.8,14,6.39,dezembro/2026
+Maceió,Feitosa,apartamento,venda,3793.1,3345.5,4602.3,15,,dezembro/2026
+Maceió,Gruta de Lourdes,apartamento,venda,6454.0,4181.7,7342.1,40,,dezembro/2026
+Maceió,Guaxuma,apartamento,venda,10350.9,8654.5,12683.9,51,,dezembro/2026
+Maceió,Ipioca,apartamento,venda,13860.6,11553.0,15024.1,18,,dezembro/2026
+Maceió,Jacarecica,apartamento,venda,13488.4,10632.9,16075.0,101,6.49,dezembro/2026
+Maceió,Jacarecica,apartamento,aluguel,72.9,47.2,78.2,7,6.49,dezembro/2026
+Maceió,Jacintinho,apartamento,venda,3571.4,2046.2,5111.1,5,,dezembro/2026
+Maceió,Jatiúca,apartamento,venda,11876.4,8426.4,14952.4,440,6.57,dezembro/2026
+Maceió,Jatiúca,apartamento,aluguel,65.0,50.3,78.6,74,6.57,dezembro/2026
+Maceió,Mangabeiras,apartamento,venda,9036.4,7688.3,10824.9,88,6.85,dezembro/2026
+Maceió,Mangabeiras,apartamento,aluguel,51.6,50.1,69.2,13,6.85,dezembro/2026
+Maceió,Pajuçara,apartamento,venda,14435.6,10428.5,19662.9,70,5.25,dezembro/2026
+Maceió,Pajuçara,apartamento,aluguel,63.1,53.6,82.7,14,5.25,dezembro/2026
+Maceió,Pescaria,apartamento,venda,7425.7,6237.6,7738.1,13,,dezembro/2026
+Maceió,Petrópolis,apartamento,venda,3690.5,3205.9,4387.0,19,10.73,dezembro/2026
+Maceió,Petrópolis,apartamento,aluguel,33.0,32.6,36.2,5,10.73,dezembro/2026
+Maceió,Poço,apartamento,venda,7271.2,5469.8,8497.3,35,8.57,dezembro/2026
+Maceió,Poço,apartamento,aluguel,51.9,47.3,58.9,12,8.57,dezembro/2026
+Maceió,Ponta da Terra,apartamento,venda,7584.5,5625.0,9870.7,9,,dezembro/2026
+Maceió,Ponta Verde,apartamento,venda,11995.2,8769.8,16161.6,528,5.84,dezembro/2026
+Maceió,Ponta Verde,apartamento,aluguel,58.4,47.5,73.6,88,5.84,dezembro/2026
+Maceió,Prado,apartamento,venda,4700.9,4339.6,4902.0,5,,dezembro/2026
+Maceió,Santa Amélia,apartamento,venda,4204.5,3412.7,5208.3,25,,dezembro/2026
+Maceió,Santa Lúcia,apartamento,venda,3998.2,3479.2,4840.2,8,,dezembro/2026
+Maceió,Santos Dumont,apartamento,venda,3403.8,3121.2,4082.1,8,,dezembro/2026
+Maceió,São Jorge,apartamento,venda,7495.1,5821.6,8670.2,40,,dezembro/2026
+Maceió,Serraria,apartamento,venda,5527.8,4229.4,7144.5,58,8.38,dezembro/2026
+Maceió,Serraria,apartamento,aluguel,38.6,26.8,48.1,9,8.38,dezembro/2026
+Maceió,Tabuleiro do Martins,apartamento,venda,4480.4,3240.0,5345.8,50,8.78,dezembro/2026
+Maceió,Tabuleiro do Martins,apartamento,aluguel,32.8,28.2,38.6,6,8.78,dezembro/2026
+Maceió,Trapiche da Barra,apartamento,venda,7600.0,6000.0,7608.7,5,,dezembro/2026
+Maceió,Antares,terreno,venda,1233.4,814.0,1368.8,13,,dezembro/2026
+Maceió,Cidade Universitária,terreno,venda,908.3,718.8,1188.4,10,,dezembro/2026
+Maceió,Farol,terreno,venda,1200.0,800.0,1578.9,5,,dezembro/2026
+Maceió,Garça Torta,terreno,venda,1484.0,1086.0,2291.9,10,,dezembro/2026
+Maceió,Guaxuma,terreno,venda,1006.2,807.4,1235.5,21,,dezembro/2026
+Maceió,Ipioca,terreno,venda,707.1,640.4,1160.3,11,,dezembro/2026
+Maceió,Jardim Petrópolis,terreno,venda,1167.1,852.9,1873.2,6,,dezembro/2026
+Maceió,Pescaria,terreno,venda,412.4,388.3,428.9,5,,dezembro/2026
+Maceió,Serraria,terreno,venda,1291.1,805.6,1576.2,15,,dezembro/2026
+Maceió,Cruz das Almas,sala,venda,13403.3,11074.3,15129.8,14,,dezembro/2026
+Maceió,Farol,sala,venda,12161.4,10675.7,14807.1,12,9.01,dezembro/2026
+Maceió,Farol,sala,aluguel,91.3,85.3,96.1,6,9.01,dezembro/2026
+Maceió,Gruta de Lourdes,sala,venda,12834.8,11969.9,14550.4,6,10.8,dezembro/2026
+Maceió,Gruta de Lourdes,sala,aluguel,115.5,98.0,128.5,8,10.8,dezembro/2026
+Maceió,Jatiúca,sala,venda,17351.9,13888.1,18213.5,20,8.22,dezembro/2026
+Maceió,Jatiúca,sala,aluguel,118.8,54.8,135.0,8,8.22,dezembro/2026
+Maceió,Mangabeiras,sala,venda,12774.7,11581.7,14204.5,12,9.13,dezembro/2026
+Maceió,Mangabeiras,sala,aluguel,97.2,87.4,104.9,6,9.13,dezembro/2026
+Maceió,Serraria,sala,aluguel,56.7,51.4,70.7,6,,dezembro/2026

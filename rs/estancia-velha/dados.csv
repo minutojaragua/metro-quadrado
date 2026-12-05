@@ -1,28 +1,26 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Estância Velha,Bela Vista,casa,venda,5966.7,4970.9,7440.7,83,,novembro/2026
-Estância Velha,Campo Grande,casa,venda,4830.2,4299.4,5643.5,32,,novembro/2026
-Estância Velha,Centro,casa,venda,5500.0,4488.9,6678.3,35,,novembro/2026
-Estância Velha,Das Rosas,casa,venda,4396.3,3770.8,5946.9,7,,novembro/2026
-Estância Velha,Encosta do Sol,casa,venda,5707.2,4300.2,8395.3,129,,novembro/2026
-Estância Velha,Floresta,casa,venda,4109.9,2874.8,5194.5,24,,novembro/2026
-Estância Velha,Lago Azul,casa,venda,4985.5,4065.3,5586.8,42,,novembro/2026
-Estância Velha,Lira,casa,venda,5362.0,4227.9,5734.3,10,,novembro/2026
-Estância Velha,Quintas,casa,venda,4843.9,4368.1,5135.0,7,,novembro/2026
-Estância Velha,Rincão dos Ilhéus,casa,venda,4417.1,3505.2,4679.7,16,,novembro/2026
-Estância Velha,Rincão Gaúcho,casa,venda,3051.6,2831.9,4507.0,5,,novembro/2026
-Estância Velha,Sol Nascente,casa,venda,4317.8,3815.2,4857.1,21,,novembro/2026
-Estância Velha,União,casa,venda,4416.7,3380.6,5832.2,75,,novembro/2026
-Estância Velha,Centro,apartamento,venda,7142.8,6124.6,9000.8,71,,novembro/2026
-Estância Velha,Lira,apartamento,venda,4295.3,4112.9,5597.0,5,,novembro/2026
-Estância Velha,Sol Nascente,apartamento,venda,5923.1,4328.4,6118.9,11,,novembro/2026
-Estância Velha,União,apartamento,venda,5147.0,4301.0,6162.4,12,,novembro/2026
-Estância Velha,Bela Vista,terreno,venda,709.9,549.1,844.3,17,,novembro/2026
-Estância Velha,Centro,terreno,venda,1183.8,989.5,1466.0,10,,novembro/2026
-Estância Velha,Das Rosas,terreno,venda,580.1,489.8,712.7,11,,novembro/2026
-Estância Velha,Encosta do Sol,terreno,venda,1750.0,1017.6,2194.7,57,,novembro/2026
-Estância Velha,Encosta do Sol Horizon,terreno,venda,2061.7,2061.3,2160.2,5,,novembro/2026
-Estância Velha,Floresta,terreno,venda,603.1,518.5,714.4,12,,novembro/2026
-Estância Velha,Lago Azul,terreno,venda,600.0,521.7,679.2,13,,novembro/2026
-Estância Velha,Rincão dos Ilhéus,terreno,venda,551.6,531.3,673.9,8,,novembro/2026
-Estância Velha,Sol Nascente,terreno,venda,544.4,480.8,599.5,12,,novembro/2026
-Estância Velha,União,terreno,venda,747.6,552.3,1495.4,14,,novembro/2026
+Estância Velha,Bela Vista,casa,venda,5959.5,4969.2,7474.1,82,,dezembro/2026
+Estância Velha,Campo Grande,casa,venda,4919.4,4297.7,5700.0,33,,dezembro/2026
+Estância Velha,Centro,casa,venda,5543.7,4466.7,6733.9,34,,dezembro/2026
+Estância Velha,Das Quintas,casa,venda,4922.2,4449.2,5582.5,8,,dezembro/2026
+Estância Velha,Das Rosas,casa,venda,4396.3,3770.8,5946.9,7,,dezembro/2026
+Estância Velha,Encosta do Sol,casa,venda,5970.6,4471.2,9157.7,138,,dezembro/2026
+Estância Velha,Floresta,casa,venda,4408.6,2901.5,5291.7,25,,dezembro/2026
+Estância Velha,Lago Azul,casa,venda,5119.9,4130.7,5712.3,47,,dezembro/2026
+Estância Velha,Lira,casa,venda,5520.8,4057.3,5745.1,9,,dezembro/2026
+Estância Velha,Rincão dos Ilhéus,casa,venda,4424.8,3666.7,4718.9,17,,dezembro/2026
+Estância Velha,Rincão Gaúcho,casa,venda,3260.9,2886.8,4247.8,6,,dezembro/2026
+Estância Velha,Sol Nascente,casa,venda,4358.9,3843.5,5071.2,22,,dezembro/2026
+Estância Velha,União,casa,venda,4591.8,3484.8,5907.2,75,,dezembro/2026
+Estância Velha,Centro,apartamento,venda,6999.0,6095.9,8942.2,69,,dezembro/2026
+Estância Velha,Sol Nascente,apartamento,venda,5417.7,4365.7,6101.1,12,,dezembro/2026
+Estância Velha,União,apartamento,venda,5196.1,4257.2,6653.2,11,,dezembro/2026
+Estância Velha,Bela Vista,terreno,venda,713.0,635.2,845.3,15,,dezembro/2026
+Estância Velha,Centro,terreno,venda,1183.8,943.8,1610.3,8,,dezembro/2026
+Estância Velha,Das Rosas,terreno,venda,567.0,468.0,697.8,10,,dezembro/2026
+Estância Velha,Encosta do Sol,terreno,venda,1802.8,1017.6,2194.7,57,,dezembro/2026
+Estância Velha,Floresta,terreno,venda,603.1,518.5,714.4,12,,dezembro/2026
+Estância Velha,Lago Azul,terreno,venda,595.3,520.4,668.4,14,,dezembro/2026
+Estância Velha,Rincão dos Ilhéus,terreno,venda,536.5,527.1,585.1,7,,dezembro/2026
+Estância Velha,Sol Nascente,terreno,venda,587.3,543.2,651.9,10,,dezembro/2026
+Estância Velha,União,terreno,venda,858.6,562.6,1437.4,15,,dezembro/2026
