@@ -63,6 +63,9 @@ var S={},BASE=null,G=0;
 function ev(p){try{if(window.mqEv)mqEv("robo_corretor",p,location.pathname);}catch(e){}}   // so a etapa, nunca o que a pessoa digitou
 function nrm(s){return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();}
 function fmt(n){return Math.round(n).toLocaleString("pt-BR");}
+// 21/12/2026: o rastreador da jornada do anuncio (listeners no document) grava o valor dos campos. O que se digita
+// AQUI nao pode sair do navegador: a captura no window roda antes e corta esses eventos so dentro do robo.
+["focusin","change","input"].forEach(function(t){window.addEventListener(t,function(e){var x=e.target;if(x&&x.closest&&x.closest("#robo"))e.stopImmediatePropagation();},true);});
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function diz(x,q,lista,link){var b=el("div","b "+(q||"r"),x);
  if(lista){var u=el("ul");lista.forEach(function(i){u.appendChild(el("li",null,i));});b.appendChild(u);}
@@ -78,7 +81,9 @@ function campo(rot,sug,fn){limpa();var i=el("input");i.type="text";i.setAttribut
 function pega(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
 function humano(){return ["Prefiro falar com uma pessoa",pessoa];}
 function pessoa(){ev("pessoa");diz("Certo. Toque no botão e a mensagem abre pronta no WhatsApp.");limpa();zap("Olá! Sou corretor e quero falar com uma pessoa sobre a Corrida dos Bairros.","contato","Abrir o WhatsApp");}
-function zap(txt,prod,rot){var a=el("a","o f",rot);a.href=WA+encodeURIComponent(txt);a.target="_blank";a.rel="nofollow noopener";a.dataset.produto=prod;a.dataset.cidade=S.cid?S.cid[0]:"";A.appendChild(a);}
+function zap(txt,prod,rot){var a=el("button","o f",rot),u=WA+encodeURIComponent(txt),cid=S.cid?S.cid[0]:"";a.type="button";a.id="rbW";
+ // botao, nao link: o GA4 guarda o endereco dos links externos clicados, e este leva nome e CRECI
+ a.onclick=function(){ev("6_whatsapp_"+prod);if(window.mqWaDesk&&mqWaDesk(u,prod,cid))return;window.open(u,"_blank","noopener");};A.appendChild(a);}
 function inicio(){S={tocou:S.tocou};L.textContent="";
  diz("Olá! Sou o robô da Corrida dos Bairros, não uma pessoa. Em 1 minuto deixo a sua reserva pronta, sem cobrança agora. O que você quer?");menu();}
 function menu(){opcoes([["📄 Relatório de 1 bairro · R$ 59",function(){prod("relatorio");}],["📚 5 bairros · R$ 199",function(){prod("pacote");}],["🏅 Ser o patrocinador da cidade · R$ 299/mês",function(){prod("fundador");}],["Tenho uma dúvida",duvidas]]);}
@@ -123,7 +128,7 @@ function condicoes(){var c=["reserva sem cobrança: nada é pago agora","o valor
 function onde(){return S.bai.length?S.bai.join(", ")+" · "+S.cid[0]:S.cid[0];}
 function resumo(){diz("Confira a sua reserva:",null,[P[S.k].n+" · "+P[S.k].v,onde(),S.nome+" · CRECI "+S.creci]);diz("Condições:",null,condicoes());limpa();
  var l=el("label","ac"),c=el("input");c.type="checkbox";l.appendChild(c);l.appendChild(el("span",null,"Li e aceito as condições da reserva."));
- var b=el("button","o f","Fechar a reserva");b.type="button";b.disabled=true;c.onchange=function(){b.disabled=!c.checked;};b.onclick=fecha;
+ var b=el("button","o f","Fechar a reserva");b.type="button";b.disabled=true;c.onclick=function(){b.disabled=!c.checked;};b.onclick=fecha;
  var m=el("button","o","Corrigir");m.type="button";m.onclick=function(){diz("Corrigir","p");S.bai=[];cidade();};A.appendChild(l);A.appendChild(b);A.appendChild(m);}
 function codigo(){var x="ABCDEFGHJKMNPQRSTUVWXYZ23456789",r=new Uint8Array(5),d=new Date();crypto.getRandomValues(r);function z(n){return(n<10?"0":"")+n;}
  return "CB-"+d.getFullYear()+z(d.getMonth()+1)+z(d.getDate())+"-"+Array.prototype.map.call(r,function(n){return x[n%x.length];}).join("");}
@@ -191,16 +196,18 @@ function ev(t){try{if(window.mqEv)mqEv("contato_alternativo",t+"|"+rot,location.
 function fecha(){box.style.display="none";}
 function desenha(url){qr.innerHTML="";try{var q=qrcode(0,"M");q.addData(url);q.make();qr.innerHTML=q.createSvgTag({cellSize:4,margin:2,scalable:true});
  var sv=qr.firstChild;if(sv&&sv.setAttribute){sv.setAttribute("width","200");sv.setAttribute("height","200");}}catch(e){qr.textContent="";}}
-function abre(a){var url=a.href,txt="";try{txt=decodeURIComponent((url.split("text=")[1]||"").replace(/\+/g," "));}catch(e){}
- rot=(a.dataset.produto||"")+"|"+(a.dataset.cidade||"");
- document.getElementById("waDeskWeb").href=url;
- document.getElementById("waDeskMail").href="mailto:minutojaragua@gmail.com?subject="+encodeURIComponent("A Corrida dos Bairros: "+(a.dataset.produto||"contato")+(a.dataset.cidade?" em "+a.dataset.cidade:""))+"&body="+encodeURIComponent(txt);
+var urlW="",urlM="";
+function abre(url,prod,cid){var txt="";try{txt=decodeURIComponent((url.split("text=")[1]||"").replace(/\+/g," "));}catch(e){}
+ rot=(prod||"")+"|"+(cid||"");
+ urlW=url;   // fora do href: o GA4 guarda o endereco dos links externos, e a mensagem pode ter dado pessoal
+ urlM="mailto:minutojaragua@gmail.com?subject="+encodeURIComponent("A Corrida dos Bairros: "+(prod||"contato")+(cid?" em "+cid:""))+"&body="+encodeURIComponent(txt);
  box.style.display="flex";ev("painel");
  if(window.qrcode)desenha(url);else{var s=document.createElement("script");s.src="/mq-qr.js";s.onload=function(){desenha(url);};document.head.appendChild(s);}}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[data-produto][href*="wa.me/55"]');
- if(!a||!desk()||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();abre(a);});
-document.getElementById("waDeskWeb").addEventListener("click",function(){ev("web");});
-document.getElementById("waDeskMail").addEventListener("click",function(){ev("email");});
+ if(!a||!desk()||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();abre(a.href,a.dataset.produto,a.dataset.cidade);});
+window.mqWaDesk=function(u,p,c){if(!desk())return false;abre(u,p,c);return true;};
+document.getElementById("waDeskWeb").addEventListener("click",function(e){e.preventDefault();ev("web");window.open(urlW,"_blank","noopener");});
+document.getElementById("waDeskMail").addEventListener("click",function(e){e.preventDefault();ev("email");location.href=urlM;});
 document.getElementById("waDeskX").addEventListener("click",fecha);
 box.addEventListener("click",function(e){if(e.target===box)fecha();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")fecha();});
