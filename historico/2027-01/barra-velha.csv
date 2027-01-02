@@ -1,0 +1,50 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Barra Velha,Beira Mar,apartamento,venda,14834.4,11445.7,16935.0,35,,janeiro/2027
+Barra Velha,Centro,apartamento,venda,10000.0,7345.9,13064.9,305,,janeiro/2027
+Barra Velha,Itajubá,apartamento,venda,9149.5,6640.8,12353.9,534,5.42,janeiro/2027
+Barra Velha,Itajubá,apartamento,aluguel,41.3,33.8,44.7,36,5.42,janeiro/2027
+Barra Velha,Itajubá II,apartamento,venda,10806.2,8326.4,12929.5,43,,janeiro/2027
+Barra Velha,Itinga 1,apartamento,venda,7413.4,6146.4,8797.8,14,,janeiro/2027
+Barra Velha,Itingá I,apartamento,venda,13901.3,7367.0,16247.0,15,,janeiro/2027
+Barra Velha,Jardim Icarai,apartamento,venda,6105.4,5484.5,6822.0,12,,janeiro/2027
+Barra Velha,Jardim Los Angeles,apartamento,venda,5883.9,5408.3,6714.4,8,,janeiro/2027
+Barra Velha,Los Angeles,apartamento,venda,6315.8,5839.7,8433.9,11,,janeiro/2027
+Barra Velha,Nova Barra Velha,apartamento,venda,5683.9,5214.9,5953.2,10,,janeiro/2027
+Barra Velha,Praia de Itajuba,apartamento,venda,8849.7,8551.9,10000.0,5,,janeiro/2027
+Barra Velha,Praia do Grant,apartamento,venda,10156.3,10076.9,12496.7,5,,janeiro/2027
+Barra Velha,Praia do Tabuleiro,apartamento,venda,13467.0,12015.7,14715.9,13,,janeiro/2027
+Barra Velha,Quinta dos Açorianos,apartamento,venda,6213.9,5714.3,8940.3,21,,janeiro/2027
+Barra Velha,São Cristóvão,apartamento,venda,6076.9,5411.3,7270.9,59,7.94,janeiro/2027
+Barra Velha,São Cristóvão,apartamento,aluguel,40.2,35.7,42.1,5,7.94,janeiro/2027
+Barra Velha,Tabuleiro,apartamento,venda,12051.3,8985.5,16111.8,397,4.27,janeiro/2027
+Barra Velha,Tabuleiro,apartamento,aluguel,42.9,39.5,44.8,5,4.27,janeiro/2027
+Barra Velha,Vila Nova,apartamento,venda,5733.3,4911.3,6162.4,21,,janeiro/2027
+Barra Velha,Centro,casa,venda,5909.1,4559.3,7619.0,179,,janeiro/2027
+Barra Velha,Icaraí,casa,venda,5713.0,3993.3,7023.8,13,,janeiro/2027
+Barra Velha,Itajubá,casa,venda,5817.7,4142.4,7526.9,492,7.3,janeiro/2027
+Barra Velha,Itajubá,casa,aluguel,35.4,28.2,41.7,21,7.3,janeiro/2027
+Barra Velha,Itajubá II,casa,venda,6779.2,6162.0,8505.2,18,,janeiro/2027
+Barra Velha,Jardim Icarai,casa,venda,6468.9,4409.7,7959.2,31,,janeiro/2027
+Barra Velha,Jardim Los Angeles,casa,venda,5833.3,3265.3,6160.5,13,,janeiro/2027
+Barra Velha,Los Angeles,casa,venda,5411.0,4133.1,6025.1,18,,janeiro/2027
+Barra Velha,Nova,casa,venda,6875.0,6089.4,7169.4,13,,janeiro/2027
+Barra Velha,Nova Barra Velha,casa,venda,6566.4,6145.1,7269.4,28,,janeiro/2027
+Barra Velha,Quinta dos Açorianos,casa,venda,5108.9,2949.0,6451.6,177,9.28,janeiro/2027
+Barra Velha,Quinta dos Açorianos,casa,aluguel,39.5,16.7,48.1,5,9.28,janeiro/2027
+Barra Velha,São Cristóvão,casa,venda,5184.6,3875.0,6111.4,91,6.99,janeiro/2027
+Barra Velha,São Cristóvão,casa,aluguel,30.2,28.6,31.2,5,6.99,janeiro/2027
+Barra Velha,Tabuleiro,casa,venda,7427.1,5133.9,9782.5,60,,janeiro/2027
+Barra Velha,Vila Nova,casa,venda,5272.4,3457.2,6465.8,102,,janeiro/2027
+Barra Velha,Centro,terreno,venda,1088.0,830.5,1387.0,40,,janeiro/2027
+Barra Velha,Encruzilhada de Medeiros,terreno,venda,1100.0,1025.0,1100.1,6,,janeiro/2027
+Barra Velha,Itajubá,terreno,venda,920.3,752.8,1208.8,116,,janeiro/2027
+Barra Velha,Medeiros,terreno,venda,774.6,378.9,1000.0,29,,janeiro/2027
+Barra Velha,Nova Barra Velha,terreno,venda,961.8,840.9,1281.9,10,,janeiro/2027
+Barra Velha,Quinta dos Açorianos,terreno,venda,752.7,611.6,937.8,28,,janeiro/2027
+Barra Velha,São Cristóvão,terreno,venda,733.3,503.0,934.3,29,,janeiro/2027
+Barra Velha,Sertãozinho,terreno,venda,441.3,309.3,1036.1,16,,janeiro/2027
+Barra Velha,Tabuleiro,terreno,venda,533.3,492.0,837.7,11,,janeiro/2027
+Barra Velha,Vila Nova,terreno,venda,837.4,642.7,967.7,19,,janeiro/2027
+Barra Velha,Itajubá,sala,venda,10472.2,6268.4,14976.3,8,5.58,janeiro/2027
+Barra Velha,Itajubá,sala,aluguel,48.7,46.0,60.0,9,5.58,janeiro/2027
+Barra Velha,Itajubá,galpao,aluguel,22.9,10.4,24.1,7,,janeiro/2027

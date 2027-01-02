@@ -1,0 +1,144 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Jacareí,Bandeira Branca,casa,venda,4533.3,3575.9,5700.7,15,,janeiro/2027
+Jacareí,Bosque dos Manacas,casa,venda,7293.3,6726.2,8533.4,38,,janeiro/2027
+Jacareí,Centro,casa,venda,3828.8,3201.3,4616.4,47,7.11,janeiro/2027
+Jacareí,Centro,casa,aluguel,22.7,20.9,36.6,11,7.11,janeiro/2027
+Jacareí,Chácaras Condomínio Recanto Pássaros II,casa,venda,6153.8,5800.0,9640.1,9,,janeiro/2027
+Jacareí,Cidade Jardim,casa,venda,3400.0,2999.6,3903.1,29,,janeiro/2027
+Jacareí,Cidade Nova,casa,venda,2947.9,2460.0,4249.0,10,,janeiro/2027
+Jacareí,Cidade Salvador,casa,venda,4181.8,3219.7,4797.6,29,,janeiro/2027
+Jacareí,Conjunto São Benedito,casa,venda,2991.7,2281.0,3640.9,6,,janeiro/2027
+Jacareí,Jacareí,casa,venda,5763.6,5212.1,7594.9,14,,janeiro/2027
+Jacareí,Jardim Altos de Santana I,casa,venda,5528.8,4691.4,6018.4,17,6.45,janeiro/2027
+Jacareí,Jardim Altos de Santana I,casa,aluguel,29.7,23.8,30.6,5,6.45,janeiro/2027
+Jacareí,Jardim Altos de Santana II,casa,venda,5546.8,4617.2,6635.4,36,,janeiro/2027
+Jacareí,Jardim América,casa,venda,4000.0,2826.7,5471.1,13,,janeiro/2027
+Jacareí,Jardim Bela Vista,casa,venda,3171.7,2334.3,3555.9,8,,janeiro/2027
+Jacareí,Jardim Califórnia,casa,venda,5444.4,4536.1,6794.6,59,,janeiro/2027
+Jacareí,Jardim Coleginho,casa,venda,5203.5,4861.1,5927.1,20,,janeiro/2027
+Jacareí,Jardim Colônia,casa,venda,4187.5,2569.4,4913.8,11,,janeiro/2027
+Jacareí,Jardim Crystal Park,casa,venda,7451.9,6956.5,8035.7,17,,janeiro/2027
+Jacareí,Jardim das Indústrias,casa,venda,3930.5,3383.2,4803.5,12,,janeiro/2027
+Jacareí,Jardim Flórida,casa,venda,4324.7,3072.0,5022.5,16,,janeiro/2027
+Jacareí,Jardim Jacinto,casa,venda,6703.5,5412.6,7881.9,67,,janeiro/2027
+Jacareí,Jardim Marcondes,casa,venda,6107.2,5490.9,8444.0,10,,janeiro/2027
+Jacareí,Jardim Maria Amélia,casa,venda,3445.5,2065.2,4471.5,16,,janeiro/2027
+Jacareí,Jardim Mesquita,casa,venda,3887.2,3768.1,3999.6,6,,janeiro/2027
+Jacareí,Jardim Nova Esperança,casa,venda,3697.7,3175.4,5594.4,11,,janeiro/2027
+Jacareí,Jardim Panorama,casa,venda,7878.7,5856.3,9199.5,10,,janeiro/2027
+Jacareí,Jardim Paraíba,casa,venda,6266.8,3940.3,8125.3,34,,janeiro/2027
+Jacareí,Jardim Paraíso,casa,venda,2843.5,2502.6,3623.2,14,,janeiro/2027
+Jacareí,Jardim Pereira do Amparo,casa,venda,4393.0,3278.7,5918.7,14,,janeiro/2027
+Jacareí,Jardim Primavera,casa,venda,5192.3,3593.6,5826.0,14,,janeiro/2027
+Jacareí,Jardim Residencial Golden Park,casa,venda,7111.1,5291.7,7368.4,8,,janeiro/2027
+Jacareí,Jardim Rio Comprido,casa,venda,6184.2,5000.0,6285.7,5,,janeiro/2027
+Jacareí,Jardim Santa Maria,casa,venda,4516.4,3554.6,6255.5,72,4.65,janeiro/2027
+Jacareí,Jardim Santa Maria,casa,aluguel,17.5,15.3,20.2,9,4.65,janeiro/2027
+Jacareí,Jardim Santa Marina,casa,venda,4364.7,2945.3,5060.3,11,,janeiro/2027
+Jacareí,Jardim Siesta,casa,venda,4064.6,3743.8,6142.1,12,,janeiro/2027
+Jacareí,Jardim Terras de Santa Helena,casa,venda,4379.4,3900.0,6178.4,21,,janeiro/2027
+Jacareí,Jardim Terras de São João,casa,venda,4073.6,3151.3,4632.5,24,6.83,janeiro/2027
+Jacareí,Jardim Terras de São João,casa,aluguel,23.2,21.1,25.5,5,6.83,janeiro/2027
+Jacareí,Loteamento Vila Romana,casa,venda,4928.6,3821.4,5046.9,6,,janeiro/2027
+Jacareí,Loteamento Villa Branca,casa,venda,5333.3,4074.1,6800.0,125,8.51,janeiro/2027
+Jacareí,Loteamento Villa Branca,casa,aluguel,37.8,29.3,41.9,12,8.51,janeiro/2027
+Jacareí,Mirante do Vale,casa,venda,6218.9,5185.2,8353.5,57,4.96,janeiro/2027
+Jacareí,Mirante do Vale,casa,aluguel,25.7,21.1,27.8,9,4.96,janeiro/2027
+Jacareí,Parque Brasil,casa,venda,3156.4,2901.8,3290.9,5,,janeiro/2027
+Jacareí,Parque Califórnia,casa,venda,5939.6,4471.1,7711.9,36,,janeiro/2027
+Jacareí,Parque dos Príncipes,casa,venda,2650.0,2560.3,3180.8,11,,janeiro/2027
+Jacareí,Parque Imperial,casa,venda,3033.9,2160.0,3769.2,10,,janeiro/2027
+Jacareí,Parque Itamarati,casa,venda,3398.5,3181.7,3700.6,8,,janeiro/2027
+Jacareí,Parque Mirante do Vale,casa,venda,6329.1,5222.2,8214.3,89,4.87,janeiro/2027
+Jacareí,Parque Mirante do Vale,casa,aluguel,25.7,22.1,28.5,24,4.87,janeiro/2027
+Jacareí,Parque Santo Antônio,casa,venda,3434.0,2943.4,4366.5,24,,janeiro/2027
+Jacareí,Residencial Golden Park,casa,venda,5961.7,5502.9,7193.0,10,,janeiro/2027
+Jacareí,Residencial Parque dos Sinos,casa,venda,4777.8,4100.0,5473.7,45,,janeiro/2027
+Jacareí,Residencial Santa Paula,casa,venda,4554.2,3447.9,5964.3,80,,janeiro/2027
+Jacareí,Residencial São Paulo,casa,venda,3950.0,3333.3,7000.0,9,,janeiro/2027
+Jacareí,São João,casa,venda,4224.3,3299.7,6154.5,22,,janeiro/2027
+Jacareí,Terras de Sant Anna,casa,venda,4850.6,4021.5,5254.7,8,,janeiro/2027
+Jacareí,Vila Aprazível,casa,venda,3160.0,2357.1,3377.0,5,,janeiro/2027
+Jacareí,Vila Branca,casa,venda,6666.7,5264.8,7842.9,19,,janeiro/2027
+Jacareí,Vila Formosa,casa,venda,4378.2,4047.6,5546.4,8,,janeiro/2027
+Jacareí,Vila Zezé,casa,venda,4721.4,3907.1,5233.3,32,,janeiro/2027
+Jacareí,Villa Branca,casa,venda,6250.0,5099.3,8002.7,248,7.6,janeiro/2027
+Jacareí,Villa Branca,casa,aluguel,39.6,33.0,48.7,23,7.6,janeiro/2027
+Jacareí,Arboville,apartamento,venda,7047.5,6809.3,7296.7,8,,janeiro/2027
+Jacareí,Centro,apartamento,venda,6918.4,5809.0,7796.5,42,5.78,janeiro/2027
+Jacareí,Centro,apartamento,aluguel,33.3,24.4,34.2,15,5.78,janeiro/2027
+Jacareí,Cidade Jardim,apartamento,venda,5719.5,5518.4,7884.6,8,,janeiro/2027
+Jacareí,Jacareí,apartamento,venda,6923.1,6307.1,7709.8,7,,janeiro/2027
+Jacareí,Jardim Califórnia,apartamento,venda,7544.4,5737.2,8797.1,114,7.06,janeiro/2027
+Jacareí,Jardim Califórnia,apartamento,aluguel,44.4,41.1,49.7,26,7.06,janeiro/2027
+Jacareí,Jardim Coleginho,apartamento,venda,5357.1,4637.5,6417.4,17,7.35,janeiro/2027
+Jacareí,Jardim Coleginho,apartamento,aluguel,32.8,29.8,35.2,8,7.35,janeiro/2027
+Jacareí,Jardim das Indústrias,apartamento,venda,6235.5,5424.4,6644.7,18,,janeiro/2027
+Jacareí,Jardim Flórida,apartamento,venda,6491.1,4983.5,8305.9,18,,janeiro/2027
+Jacareí,Jardim Jacinto,apartamento,venda,6914.9,6108.3,7557.6,16,,janeiro/2027
+Jacareí,Jardim Marister,apartamento,venda,7247.2,7166.2,7470.1,5,,janeiro/2027
+Jacareí,Jardim Paraíba,apartamento,venda,8379.3,7269.1,10207.1,12,,janeiro/2027
+Jacareí,Jardim Paraíso,apartamento,venda,5218.0,4813.8,5508.1,22,8.05,janeiro/2027
+Jacareí,Jardim Paraíso,apartamento,aluguel,35.0,25.9,37.7,7,8.05,janeiro/2027
+Jacareí,Jardim Pereira do Amparo,apartamento,venda,6068.4,4964.9,7709.6,33,7.38,janeiro/2027
+Jacareí,Jardim Pereira do Amparo,apartamento,aluguel,37.3,29.8,45.2,12,7.38,janeiro/2027
+Jacareí,Jardim Primavera,apartamento,venda,6926.9,5271.7,7387.4,10,,janeiro/2027
+Jacareí,Jardim Santa Maria,apartamento,venda,6071.4,5473.7,6506.1,15,,janeiro/2027
+Jacareí,Jardim Yolanda,apartamento,venda,5066.7,4697.8,5701.0,7,,janeiro/2027
+Jacareí,Loteamento Jardim Sol Nascente,apartamento,venda,4666.7,4323.1,5322.4,11,,janeiro/2027
+Jacareí,Loteamento Villa Branca,apartamento,venda,9228.3,7692.3,10405.4,45,6.59,janeiro/2027
+Jacareí,Loteamento Villa Branca,apartamento,aluguel,50.7,41.9,58.0,14,6.59,janeiro/2027
+Jacareí,Pagador de Andrade,apartamento,venda,7596.2,7002.2,8643.3,27,7.27,janeiro/2027
+Jacareí,Pagador de Andrade,apartamento,aluguel,46.0,39.3,53.8,17,7.27,janeiro/2027
+Jacareí,Parque Santo Antônio,apartamento,venda,5963.6,5145.2,6376.5,16,,janeiro/2027
+Jacareí,São João,apartamento,venda,6130.7,5580.8,6269.7,10,,janeiro/2027
+Jacareí,Vila Aprazível,apartamento,venda,7540.8,5415.1,8411.2,10,,janeiro/2027
+Jacareí,Vila Branca,apartamento,venda,8750.0,6437.5,9474.5,7,,janeiro/2027
+Jacareí,Vila Formosa,apartamento,venda,8637.1,6875.0,9233.0,9,,janeiro/2027
+Jacareí,Vila Machado,apartamento,venda,5606.8,5161.2,6335.7,12,,janeiro/2027
+Jacareí,Vila Nova Aliança,apartamento,venda,5080.9,4684.2,5695.5,14,,janeiro/2027
+Jacareí,Villa Branca,apartamento,venda,9200.0,7755.1,11209.7,77,6.56,janeiro/2027
+Jacareí,Villa Branca,apartamento,aluguel,50.3,45.3,62.5,40,6.56,janeiro/2027
+Jacareí,Bandeira Branca,terreno,venda,219.7,185.0,728.8,7,,janeiro/2027
+Jacareí,Bosque dos Manacas,terreno,venda,1377.8,1273.6,1485.5,8,,janeiro/2027
+Jacareí,Centro,terreno,venda,1272.2,924.3,1442.3,9,,janeiro/2027
+Jacareí,Chácaras Condomínio Recanto Pássaros II,terreno,venda,160.3,134.3,306.1,12,,janeiro/2027
+Jacareí,Chácaras Santa Maria,terreno,venda,134.8,114.4,161.6,6,,janeiro/2027
+Jacareí,Cidade Jardim,terreno,venda,955.4,182.3,1172.0,9,,janeiro/2027
+Jacareí,Cidade Nova,terreno,venda,248.3,187.2,372.6,12,,janeiro/2027
+Jacareí,Jardim Califórnia,terreno,venda,1597.9,978.5,1691.7,41,,janeiro/2027
+Jacareí,Jardim Colônia,terreno,venda,150.0,71.5,471.1,9,,janeiro/2027
+Jacareí,Jardim Jacinto,terreno,venda,1405.7,1199.0,1500.0,13,,janeiro/2027
+Jacareí,Jardim Nova Esperança,terreno,venda,258.1,220.1,308.1,10,,janeiro/2027
+Jacareí,Jardim Paraíba,terreno,venda,1503.8,1143.2,1800.8,12,,janeiro/2027
+Jacareí,Jardim Paraíso,terreno,venda,295.8,213.6,531.5,7,,janeiro/2027
+Jacareí,Jardim Santa Maria,terreno,venda,1095.2,900.0,1410.0,17,,janeiro/2027
+Jacareí,Jardim Santanna do Pedregulho,terreno,venda,963.6,892.1,1021.4,5,,janeiro/2027
+Jacareí,Jardim Santo Antônio da Boa Vista,terreno,venda,489.2,314.5,575.0,10,,janeiro/2027
+Jacareí,Jardim Terras de Santa Helena,terreno,venda,518.6,459.4,575.0,11,,janeiro/2027
+Jacareí,Jardim Terras de São João,terreno,venda,845.9,772.0,1054.9,7,,janeiro/2027
+Jacareí,Loteamento Villa Branca,terreno,venda,1609.4,1142.2,1789.6,23,,janeiro/2027
+Jacareí,Mirante do Vale,terreno,venda,845.0,690.0,916.0,17,,janeiro/2027
+Jacareí,Pagador de Andrade,terreno,venda,445.4,397.5,450.0,5,,janeiro/2027
+Jacareí,Parque Mirante do Vale,terreno,venda,742.6,583.0,862.0,49,,janeiro/2027
+Jacareí,Parque Residencial Jequitibá,terreno,venda,444.9,418.1,500.0,13,,janeiro/2027
+Jacareí,Residencial Parque dos Sinos,terreno,venda,1306.1,1269.5,1412.0,8,,janeiro/2027
+Jacareí,Residencial Santa Paula,terreno,venda,1136.5,1063.1,1284.7,16,,janeiro/2027
+Jacareí,Rio Abaixo,terreno,venda,404.0,377.7,561.6,11,,janeiro/2027
+Jacareí,Rio Comprido,terreno,venda,1150.0,693.1,1587.3,19,,janeiro/2027
+Jacareí,São João,terreno,venda,853.3,618.1,1145.5,10,,janeiro/2027
+Jacareí,Vem Viver,terreno,venda,1822.2,1684.0,2018.0,8,,janeiro/2027
+Jacareí,Veraneio Ijal,terreno,venda,153.8,150.0,165.4,5,,janeiro/2027
+Jacareí,Villa Branca,terreno,venda,1660.0,1447.9,2184.7,24,,janeiro/2027
+Jacareí,Zona de Adensamento Restrito (Zar),terreno,venda,241.8,205.6,326.9,6,,janeiro/2027
+Jacareí,Centro,sala,venda,9410.8,6717.9,11179.5,28,5.59,janeiro/2027
+Jacareí,Centro,sala,aluguel,43.8,32.6,69.0,43,5.59,janeiro/2027
+Jacareí,Jardim Santa Maria,sala,aluguel,25.0,24.8,25.6,5,,janeiro/2027
+Jacareí,Villa Branca,sala,aluguel,48.8,42.6,59.1,25,,janeiro/2027
+Jacareí,Jardim Califórnia,galpao,venda,4883.3,3328.1,5943.0,10,6.59,janeiro/2027
+Jacareí,Jardim Califórnia,galpao,aluguel,26.8,22.7,31.6,14,6.59,janeiro/2027
+Jacareí,Jardim Emília,galpao,aluguel,26.7,16.7,28.2,5,,janeiro/2027
+Jacareí,Jardim Santa Maria,galpao,aluguel,20.8,19.4,23.5,10,,janeiro/2027
+Jacareí,Rio Abaixo,galpao,aluguel,26.0,24.4,30.4,9,,janeiro/2027
+Jacareí,Rio Comprido,galpao,venda,5528.3,4891.6,5805.7,10,6.51,janeiro/2027
+Jacareí,Rio Comprido,galpao,aluguel,30.0,28.4,31.2,11,6.51,janeiro/2027

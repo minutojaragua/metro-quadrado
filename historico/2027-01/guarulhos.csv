@@ -1,0 +1,946 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Guarulhos,Aeroporto,casa,venda,5511.7,3638.2,7622.1,6,,janeiro/2027
+Guarulhos,Água Azul,casa,venda,3133.3,2500.0,3233.9,9,,janeiro/2027
+Guarulhos,Água Chata,casa,venda,3350.3,2310.8,7434.2,14,,janeiro/2027
+Guarulhos,Anita Garibaldi,casa,venda,2492.9,1968.3,2934.0,6,,janeiro/2027
+Guarulhos,Bela Vista,casa,venda,3196.4,2439.7,4609.7,22,,janeiro/2027
+Guarulhos,Bom Clima,casa,venda,3814.2,3284.7,4677.9,22,,janeiro/2027
+Guarulhos,Bonsucesso,casa,venda,4904.7,3644.8,6500.0,34,,janeiro/2027
+Guarulhos,Bosque Maia,casa,venda,5798.2,4779.8,6797.8,12,,janeiro/2027
+Guarulhos,Camargos,casa,venda,4862.8,4026.8,6279.6,6,,janeiro/2027
+Guarulhos,Carmela 3,casa,venda,7202.0,5036.3,7892.7,10,,janeiro/2027
+Guarulhos,Carmela III,casa,venda,6127.3,5156.2,7713.0,10,,janeiro/2027
+Guarulhos,Centro,casa,venda,5833.3,4413.0,7325.2,127,5.74,janeiro/2027
+Guarulhos,Centro,casa,aluguel,27.9,21.3,38.0,50,5.74,janeiro/2027
+Guarulhos,Chácara Cabuçu,casa,venda,1847.8,1535.7,2400.0,9,,janeiro/2027
+Guarulhos,Cidade Aracilia,casa,venda,3447.5,2800.0,4819.3,21,,janeiro/2027
+Guarulhos,Cidade Brasil,casa,venda,4174.2,3166.5,5179.4,42,6.64,janeiro/2027
+Guarulhos,Cidade Brasil,casa,aluguel,23.1,17.3,25.9,5,6.64,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,casa,venda,3023.3,2484.7,3760.0,49,11.71,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,casa,aluguel,29.5,25.2,34.3,6,11.71,janeiro/2027
+Guarulhos,Cidade Maia,casa,venda,5500.0,4352.3,7720.7,51,7.37,janeiro/2027
+Guarulhos,Cidade Maia,casa,aluguel,33.8,28.6,40.0,17,7.37,janeiro/2027
+Guarulhos,Cidade Martins,casa,venda,3021.7,2345.6,3537.5,18,,janeiro/2027
+Guarulhos,Cidade Nova Bonsucesso,casa,venda,5200.0,3167.3,6350.6,7,,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,casa,venda,3499.4,2550.0,5333.3,45,,janeiro/2027
+Guarulhos,Cidade Parque Brasília,casa,venda,3550.3,2423.3,4377.6,27,,janeiro/2027
+Guarulhos,Cidade Parque São Luiz,casa,venda,2744.5,2375.9,3950.0,10,,janeiro/2027
+Guarulhos,Cidade Seródio,casa,venda,3444.1,2541.3,4433.3,94,6.97,janeiro/2027
+Guarulhos,Cidade Seródio,casa,aluguel,20.0,15.5,24.6,7,6.97,janeiro/2027
+Guarulhos,Cidade Soberana,casa,venda,2515.3,1804.3,3495.5,132,6.25,janeiro/2027
+Guarulhos,Cidade Soberana,casa,aluguel,13.1,8.8,14.2,6,6.25,janeiro/2027
+Guarulhos,Cidade Soimco,casa,venda,3385.4,3300.0,3594.5,5,,janeiro/2027
+Guarulhos,Cidade Soinco,casa,venda,4382.4,3445.1,5555.6,9,,janeiro/2027
+Guarulhos,Cidade Tupinambá,casa,venda,2002.2,1708.3,3111.1,45,,janeiro/2027
+Guarulhos,Cocaia,casa,venda,4064.6,2831.8,5437.5,60,7.38,janeiro/2027
+Guarulhos,Cocaia,casa,aluguel,25.0,22.0,29.7,5,7.38,janeiro/2027
+Guarulhos,Conjunto Inocoop-Bonsucesso,casa,aluguel,30.0,24.2,31.2,7,,janeiro/2027
+Guarulhos,Conjunto Marcos Freire,casa,venda,2666.7,2400.0,3220.0,15,,janeiro/2027
+Guarulhos,Conjunto Residencial Haroldo Veloso,casa,venda,2500.0,2243.3,3653.8,7,,janeiro/2027
+Guarulhos,Conjunto Residencial Paes de Barros,casa,venda,2996.0,2609.1,3318.8,11,9.41,janeiro/2027
+Guarulhos,Conjunto Residencial Paes de Barros,casa,aluguel,23.5,16.4,28.8,10,9.41,janeiro/2027
+Guarulhos,Continental II,casa,venda,2807.0,2366.7,3747.6,7,,janeiro/2027
+Guarulhos,Cumbica,casa,venda,3159.4,2347.5,4524.1,18,,janeiro/2027
+Guarulhos,Gopoúva,casa,venda,4666.7,3690.6,6000.0,250,7.33,janeiro/2027
+Guarulhos,Gopoúva,casa,aluguel,28.5,21.5,40.7,54,7.33,janeiro/2027
+Guarulhos,Inocoop,casa,venda,3571.4,2717.4,5221.7,7,,janeiro/2027
+Guarulhos,Itapegica,casa,venda,4070.4,2622.3,5568.2,12,,janeiro/2027
+Guarulhos,Jardim Acácio,casa,venda,3142.9,2653.3,3696.7,19,,janeiro/2027
+Guarulhos,Jardim Adriana,casa,venda,4115.2,3060.4,5490.0,185,7.99,janeiro/2027
+Guarulhos,Jardim Adriana,casa,aluguel,27.4,16.5,31.4,7,7.99,janeiro/2027
+Guarulhos,Jardim Aida,casa,venda,4782.5,3709.4,6061.2,46,4.72,janeiro/2027
+Guarulhos,Jardim Aida,casa,aluguel,18.8,17.3,33.9,8,4.72,janeiro/2027
+Guarulhos,Jardim Álamo,casa,venda,2186.8,1876.3,2607.1,6,,janeiro/2027
+Guarulhos,Jardim Albertina,casa,venda,5040.0,3865.4,5355.2,19,,janeiro/2027
+Guarulhos,Jardim Aliança,casa,venda,4464.3,3022.3,6124.0,31,,janeiro/2027
+Guarulhos,Jardim Alice,casa,venda,2861.1,2431.9,3544.2,6,8.01,janeiro/2027
+Guarulhos,Jardim Alice,casa,aluguel,19.1,12.8,25.3,6,8.01,janeiro/2027
+Guarulhos,Jardim Almeida Prado,casa,venda,3304.0,2490.4,4702.7,32,,janeiro/2027
+Guarulhos,Jardim Alvorada,casa,venda,2542.9,2285.7,3100.8,13,,janeiro/2027
+Guarulhos,Jardim América,casa,venda,3852.0,2897.7,4671.9,20,,janeiro/2027
+Guarulhos,Jardim Ana Maria,casa,venda,3574.0,2701.4,5961.5,6,,janeiro/2027
+Guarulhos,Jardim Angélica,casa,venda,3117.7,2820.9,3900.0,20,,janeiro/2027
+Guarulhos,Jardim Ansalca,casa,venda,3315.5,2654.2,3685.2,6,,janeiro/2027
+Guarulhos,Jardim Arapongas,casa,venda,3124.4,2133.3,3952.7,29,,janeiro/2027
+Guarulhos,Jardim Bananal,casa,venda,2609.5,2361.2,3441.4,16,,janeiro/2027
+Guarulhos,Jardim Bandeirantes,casa,venda,3769.7,3450.0,4025.8,6,,janeiro/2027
+Guarulhos,Jardim Barbosa,casa,venda,4514.4,3924.3,5617.9,28,7.97,janeiro/2027
+Guarulhos,Jardim Barbosa,casa,aluguel,30.0,25.0,35.0,17,7.97,janeiro/2027
+Guarulhos,Jardim Bebedouro,casa,venda,4844.7,3221.1,6988.2,22,,janeiro/2027
+Guarulhos,Jardim Bela Vista,casa,venda,3946.7,3124.5,4956.7,123,5.84,janeiro/2027
+Guarulhos,Jardim Bela Vista,casa,aluguel,19.2,13.6,27.4,14,5.84,janeiro/2027
+Guarulhos,Jardim Belvedere,casa,venda,1789.2,1584.4,2680.0,7,,janeiro/2027
+Guarulhos,Jardim Betel,casa,venda,3030.3,2720.0,4017.9,13,,janeiro/2027
+Guarulhos,Jardim Bom Clima,casa,venda,4740.3,3695.7,5745.3,197,7.42,janeiro/2027
+Guarulhos,Jardim Bom Clima,casa,aluguel,29.3,24.6,34.1,12,7.42,janeiro/2027
+Guarulhos,Jardim Brasil,casa,venda,2898.8,2300.9,3328.3,15,,janeiro/2027
+Guarulhos,Jardim Carvalho,casa,venda,3819.4,2754.3,6857.1,5,,janeiro/2027
+Guarulhos,Jardim Castanha,casa,venda,4062.5,3657.1,4307.7,9,,janeiro/2027
+Guarulhos,Jardim Célia,casa,venda,5412.4,3447.0,6481.0,38,4.04,janeiro/2027
+Guarulhos,Jardim Célia,casa,aluguel,18.2,16.1,27.6,6,4.04,janeiro/2027
+Guarulhos,Jardim Centenário,casa,venda,2560.0,2058.8,2583.3,5,,janeiro/2027
+Guarulhos,Jardim City,casa,venda,4665.1,3476.0,6075.0,55,9.18,janeiro/2027
+Guarulhos,Jardim City,casa,aluguel,35.7,30.4,41.5,9,9.18,janeiro/2027
+Guarulhos,Jardim Cocaia,casa,venda,4618.2,3529.9,5839.4,70,7.25,janeiro/2027
+Guarulhos,Jardim Cocaia,casa,aluguel,27.9,22.4,37.7,27,7.25,janeiro/2027
+Guarulhos,Jardim Cumbica,casa,venda,3630.0,2779.5,5227.9,94,5.69,janeiro/2027
+Guarulhos,Jardim Cumbica,casa,aluguel,17.2,13.2,24.9,11,5.69,janeiro/2027
+Guarulhos,Jardim da Mamãe,casa,venda,3500.0,2289.0,3993.0,11,,janeiro/2027
+Guarulhos,Jardim das Andorinhas,casa,venda,2921.3,2750.0,4367.3,5,,janeiro/2027
+Guarulhos,Jardim das Hortências,casa,venda,4886.0,4304.2,5069.4,7,,janeiro/2027
+Guarulhos,Jardim das Nações,casa,venda,3421.1,2127.9,4377.8,15,,janeiro/2027
+Guarulhos,Jardim Diogo,casa,venda,2796.0,2193.7,3578.6,12,6.61,janeiro/2027
+Guarulhos,Jardim Diogo,casa,aluguel,15.4,14.7,16.4,6,6.61,janeiro/2027
+Guarulhos,Jardim Divinolândia,casa,venda,3268.4,2440.4,3982.6,34,,janeiro/2027
+Guarulhos,Jardim do Papai,casa,venda,3916.1,2800.3,5521.6,78,6.13,janeiro/2027
+Guarulhos,Jardim do Papai,casa,aluguel,20.0,17.7,32.7,7,6.13,janeiro/2027
+Guarulhos,Jardim do Triunfo,casa,venda,5571.1,3502.8,6823.5,32,,janeiro/2027
+Guarulhos,Jardim Doraly,casa,venda,2055.6,1270.8,3319.4,6,,janeiro/2027
+Guarulhos,Jardim dos Cardoso,casa,venda,2131.4,1623.4,3160.7,7,,janeiro/2027
+Guarulhos,Jardim dos Olivas,casa,venda,2862.5,2215.5,3969.4,8,,janeiro/2027
+Guarulhos,Jardim dos Pimentas,casa,venda,1600.0,1506.4,2285.7,5,,janeiro/2027
+Guarulhos,Jardim Dourado,casa,venda,4072.8,2982.8,4923.5,36,,janeiro/2027
+Guarulhos,Jardim Eliana,casa,venda,5095.2,4000.6,5929.8,11,,janeiro/2027
+Guarulhos,Jardim Ema,casa,venda,3923.1,3000.0,5078.1,17,,janeiro/2027
+Guarulhos,Jardim Eusonia,casa,venda,3750.0,2783.3,4593.8,32,,janeiro/2027
+Guarulhos,Jardim Fátima,casa,venda,4809.8,2658.0,5246.9,6,,janeiro/2027
+Guarulhos,Jardim Flor da Montanha,casa,venda,3640.1,2907.0,4754.7,55,,janeiro/2027
+Guarulhos,Jardim Flor do Campo,casa,venda,6430.0,3191.4,9289.2,22,,janeiro/2027
+Guarulhos,Jardim Fortaleza,casa,venda,2216.9,1678.6,2958.7,72,,janeiro/2027
+Guarulhos,Jardim Frizzo,casa,venda,4300.0,3664.8,5088.3,14,,janeiro/2027
+Guarulhos,Jardim Gopoúva,casa,venda,4882.3,3659.7,5923.6,49,,janeiro/2027
+Guarulhos,Jardim Gracinda,casa,venda,4345.2,3267.0,5372.4,20,,janeiro/2027
+Guarulhos,Jardim Guarulhos,casa,venda,5474.1,4458.3,6903.4,12,,janeiro/2027
+Guarulhos,Jardim Guilhermino,casa,venda,4153.8,3248.4,5295.9,11,6.21,janeiro/2027
+Guarulhos,Jardim Guilhermino,casa,aluguel,21.5,18.4,21.7,5,6.21,janeiro/2027
+Guarulhos,Jardim Gumercindo,casa,venda,5649.4,4394.7,6704.5,28,6.12,janeiro/2027
+Guarulhos,Jardim Gumercindo,casa,aluguel,28.8,19.7,41.2,16,6.12,janeiro/2027
+Guarulhos,Jardim Hanna,casa,venda,2400.0,1750.0,3166.7,17,,janeiro/2027
+Guarulhos,Jardim Imperador,casa,venda,5597.0,4454.3,6268.7,11,,janeiro/2027
+Guarulhos,Jardim Ipanema,casa,venda,3438.1,2693.7,4611.1,30,,janeiro/2027
+Guarulhos,Jardim Iporanga,casa,venda,3220.0,2568.0,4647.6,35,8.2,janeiro/2027
+Guarulhos,Jardim Iporanga,casa,aluguel,22.0,20.6,27.2,8,8.2,janeiro/2027
+Guarulhos,Jardim IV Centenário,casa,venda,3050.0,2100.0,4800.0,33,,janeiro/2027
+Guarulhos,Jardim Izildinha,casa,venda,4428.6,2763.2,6391.8,9,,janeiro/2027
+Guarulhos,Jardim Jacy,casa,venda,2200.0,2020.0,2680.0,9,,janeiro/2027
+Guarulhos,Jardim Jovaia,casa,venda,3495.3,2689.7,4117.7,48,8.38,janeiro/2027
+Guarulhos,Jardim Jovaia,casa,aluguel,24.4,14.0,35.5,5,8.38,janeiro/2027
+Guarulhos,Jardim Kátia,casa,venda,3416.1,2573.5,4023.1,7,,janeiro/2027
+Guarulhos,Jardim Kawamoto,casa,venda,2500.0,2083.3,2777.8,5,,janeiro/2027
+Guarulhos,Jardim Las Vegas,casa,venda,3353.5,2400.7,4507.5,64,8.95,janeiro/2027
+Guarulhos,Jardim Las Vegas,casa,aluguel,25.0,15.4,29.8,11,8.95,janeiro/2027
+Guarulhos,Jardim Leblon,casa,venda,2750.0,2531.2,2929.3,9,,janeiro/2027
+Guarulhos,Jardim Leda,casa,venda,3784.3,2705.9,5142.9,17,,janeiro/2027
+Guarulhos,Jardim Leila,casa,venda,4027.8,3134.5,4823.8,43,,janeiro/2027
+Guarulhos,Jardim Lenize,casa,venda,2332.0,2000.0,3270.0,34,,janeiro/2027
+Guarulhos,Jardim Luciara,casa,venda,5442.4,3400.0,5908.0,10,,janeiro/2027
+Guarulhos,Jardim Madeirense,casa,venda,6500.0,5091.1,7375.0,7,,janeiro/2027
+Guarulhos,Jardim Maia,casa,venda,6636.1,5339.5,8635.4,140,6.94,janeiro/2027
+Guarulhos,Jardim Maia,casa,aluguel,38.4,28.4,50.0,72,6.94,janeiro/2027
+Guarulhos,Jardim Maria Clara,casa,venda,2524.7,2043.6,2827.3,12,,janeiro/2027
+Guarulhos,Jardim Maria de Lourdes,casa,venda,4000.0,1930.5,4272.7,7,,janeiro/2027
+Guarulhos,Jardim Maria Dirce,casa,venda,4761.9,3928.5,5362.4,19,,janeiro/2027
+Guarulhos,Jardim Maria Helena,casa,venda,7166.7,5961.4,9145.5,27,6.46,janeiro/2027
+Guarulhos,Jardim Maria Helena,casa,aluguel,38.6,32.7,43.3,12,6.46,janeiro/2027
+Guarulhos,Jardim Marilena,casa,venda,1956.7,1706.0,4688.0,8,,janeiro/2027
+Guarulhos,Jardim Miriam,casa,venda,3778.8,3628.6,4160.0,10,,janeiro/2027
+Guarulhos,Jardim Monte Alegre,casa,venda,1915.3,1371.5,2452.2,12,,janeiro/2027
+Guarulhos,Jardim Monte Alto,casa,venda,2627.9,2606.9,2871.3,6,,janeiro/2027
+Guarulhos,Jardim Monte Carmelo,casa,venda,3289.2,2802.1,4717.3,46,,janeiro/2027
+Guarulhos,Jardim Moreira,casa,venda,3533.3,3055.6,4540.0,69,7.34,janeiro/2027
+Guarulhos,Jardim Moreira,casa,aluguel,21.6,19.9,25.5,12,7.34,janeiro/2027
+Guarulhos,Jardim Munhoz,casa,venda,3781.5,2746.1,4743.6,53,6.63,janeiro/2027
+Guarulhos,Jardim Munhoz,casa,aluguel,20.9,18.5,25.6,10,6.63,janeiro/2027
+Guarulhos,Jardim Munira,casa,venda,1920.0,1397.5,2180.0,6,,janeiro/2027
+Guarulhos,Jardim Nazaret,casa,venda,3346.9,2676.3,4407.9,8,,janeiro/2027
+Guarulhos,Jardim Normandia,casa,venda,2081.8,1656.9,2785.7,8,,janeiro/2027
+Guarulhos,Jardim Nova,casa,venda,2035.6,1600.0,2597.7,5,,janeiro/2027
+Guarulhos,Jardim Nova Cidade,casa,venda,3146.0,2192.9,7416.7,14,,janeiro/2027
+Guarulhos,Jardim Nova Ipanema,casa,venda,3128.9,2637.5,3632.7,10,,janeiro/2027
+Guarulhos,Jardim Nova Taboão,casa,venda,4154.5,3259.1,4504.3,18,4.65,janeiro/2027
+Guarulhos,Jardim Nova Taboão,casa,aluguel,16.1,10.5,19.6,7,4.65,janeiro/2027
+Guarulhos,Jardim Novo Portugal,casa,venda,2963.4,2275.0,3481.2,14,,janeiro/2027
+Guarulhos,Jardim Oliveira,casa,venda,4625.0,3040.0,4831.5,5,,janeiro/2027
+Guarulhos,Jardim Oliveira I,casa,venda,2500.0,1875.0,3200.0,5,,janeiro/2027
+Guarulhos,Jardim Oliveira II,casa,venda,2544.0,1706.7,2800.0,9,,janeiro/2027
+Guarulhos,Jardim Ottawa,casa,venda,4180.1,3350.3,5239.8,22,,janeiro/2027
+Guarulhos,Jardim Palmira,casa,venda,3555.6,2906.8,4431.7,59,7.66,janeiro/2027
+Guarulhos,Jardim Palmira,casa,aluguel,22.7,20.4,27.6,10,7.66,janeiro/2027
+Guarulhos,Jardim Paraíso,casa,venda,2600.0,1903.6,3901.3,55,,janeiro/2027
+Guarulhos,Jardim Paraventi,casa,venda,4740.9,3481.2,5859.0,126,7.59,janeiro/2027
+Guarulhos,Jardim Paraventi,casa,aluguel,30.0,18.0,40.4,14,7.59,janeiro/2027
+Guarulhos,Jardim Paulista,casa,venda,4023.5,2960.0,5000.0,69,,janeiro/2027
+Guarulhos,Jardim Pinhal,casa,venda,4601.2,3648.3,5566.7,101,7.17,janeiro/2027
+Guarulhos,Jardim Pinhal,casa,aluguel,27.5,19.1,32.5,17,7.17,janeiro/2027
+Guarulhos,Jardim Pinheiros,casa,venda,2325.6,2300.0,2613.2,5,,janeiro/2027
+Guarulhos,Jardim Ponte Alta I,casa,venda,2713.2,1699.8,3631.7,59,,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,casa,venda,3183.8,2549.6,4368.9,116,8.33,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,casa,aluguel,22.1,15.6,29.0,36,8.33,janeiro/2027
+Guarulhos,Jardim Rizzo,casa,venda,4134.2,2500.0,5007.4,13,,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,casa,venda,3679.5,2875.9,4907.5,174,8.77,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,casa,aluguel,26.9,22.8,33.2,20,8.77,janeiro/2027
+Guarulhos,Jardim Rosana,casa,venda,3362.6,2655.5,3935.5,50,,janeiro/2027
+Guarulhos,Jardim Rossi,casa,venda,3309.5,2706.5,5148.2,19,,janeiro/2027
+Guarulhos,Jardim Santa Bárbara,casa,venda,4238.8,3544.4,5397.4,63,,janeiro/2027
+Guarulhos,Jardim Santa Beatriz,casa,venda,3431.9,3131.1,5607.1,7,,janeiro/2027
+Guarulhos,Jardim Santa Cecília,casa,venda,4067.4,3173.4,5247.6,126,9.5,janeiro/2027
+Guarulhos,Jardim Santa Cecília,casa,aluguel,32.2,24.6,38.4,14,9.5,janeiro/2027
+Guarulhos,Jardim Santa Clara,casa,venda,4867.3,3940.2,5962.3,239,7.0,janeiro/2027
+Guarulhos,Jardim Santa Clara,casa,aluguel,28.4,22.7,35.8,20,7.0,janeiro/2027
+Guarulhos,Jardim Santa Edwirges,casa,venda,3496.2,2214.7,4532.5,16,,janeiro/2027
+Guarulhos,Jardim Santa Emilia,casa,venda,3351.6,2586.2,4741.4,53,7.34,janeiro/2027
+Guarulhos,Jardim Santa Emilia,casa,aluguel,20.5,12.8,22.3,5,7.34,janeiro/2027
+Guarulhos,Jardim Santa Francisca,casa,venda,4920.3,3968.5,6000.0,46,7.54,janeiro/2027
+Guarulhos,Jardim Santa Francisca,casa,aluguel,30.9,30.0,33.4,18,7.54,janeiro/2027
+Guarulhos,Jardim Santa Inês,casa,venda,2800.0,2207.1,3477.9,38,,janeiro/2027
+Guarulhos,Jardim Santa Lídia,casa,venda,3219.4,2072.5,4249.4,27,,janeiro/2027
+Guarulhos,Jardim Santa Maria,casa,venda,3127.8,2541.7,4300.0,18,,janeiro/2027
+Guarulhos,Jardim Santa Mena,casa,venda,4731.9,3712.9,5959.2,335,6.87,janeiro/2027
+Guarulhos,Jardim Santa Mena,casa,aluguel,27.1,21.9,40.0,58,6.87,janeiro/2027
+Guarulhos,Jardim Santa Paula,casa,venda,2574.3,1812.5,3156.9,11,,janeiro/2027
+Guarulhos,Jardim Santa Rita,casa,venda,2633.9,2221.9,3619.4,15,,janeiro/2027
+Guarulhos,Jardim Santa Terezinha,casa,venda,2922.1,2275.1,3000.0,5,,janeiro/2027
+Guarulhos,Jardim Santo Afonso,casa,venda,2560.0,2120.0,2601.4,5,,janeiro/2027
+Guarulhos,Jardim Santo Eduardo,casa,venda,3250.0,2805.6,4250.0,5,,janeiro/2027
+Guarulhos,Jardim Santo Expedito,casa,venda,5000.0,3600.0,5595.2,13,,janeiro/2027
+Guarulhos,Jardim São Domingos,casa,venda,2422.1,1850.0,3307.2,25,6.04,janeiro/2027
+Guarulhos,Jardim São Domingos,casa,aluguel,12.2,6.8,27.5,5,6.04,janeiro/2027
+Guarulhos,Jardim São Francisco,casa,venda,3841.0,2883.7,4876.0,38,,janeiro/2027
+Guarulhos,Jardim São João,casa,venda,3083.3,2250.2,4298.3,28,6.69,janeiro/2027
+Guarulhos,Jardim São João,casa,aluguel,17.2,16.3,19.6,6,6.69,janeiro/2027
+Guarulhos,Jardim São Jorge,casa,venda,4060.6,3651.5,4535.9,19,7.48,janeiro/2027
+Guarulhos,Jardim São Jorge,casa,aluguel,25.3,23.3,27.3,5,7.48,janeiro/2027
+Guarulhos,Jardim São Judas Tadeu,casa,venda,4615.4,3761.8,6645.7,47,9.31,janeiro/2027
+Guarulhos,Jardim São Judas Tadeu,casa,aluguel,35.8,32.4,44.0,7,9.31,janeiro/2027
+Guarulhos,Jardim São Manoel,casa,venda,3120.0,2765.2,4666.7,37,,janeiro/2027
+Guarulhos,Jardim São Paulo,casa,venda,3310.2,2466.7,4662.5,25,8.85,janeiro/2027
+Guarulhos,Jardim São Paulo,casa,aluguel,24.4,19.5,28.4,6,8.85,janeiro/2027
+Guarulhos,Jardim São Ricardo,casa,venda,4408.0,3830.0,5685.2,18,,janeiro/2027
+Guarulhos,Jardim São Roberto,casa,venda,3996.5,3535.8,5238.6,16,,janeiro/2027
+Guarulhos,Jardim Scyntila,casa,venda,3596.2,2821.7,4185.0,12,,janeiro/2027
+Guarulhos,Jardim Silvestre,casa,venda,3720.9,2550.5,4318.5,7,,janeiro/2027
+Guarulhos,Jardim Silvia,casa,venda,2854.2,2108.3,5278.0,16,,janeiro/2027
+Guarulhos,Jardim Tabatinga,casa,venda,4610.6,3296.1,5660.3,26,,janeiro/2027
+Guarulhos,Jardim Terezópolis,casa,venda,4579.7,3374.0,6680.8,66,,janeiro/2027
+Guarulhos,Jardim Testae,casa,venda,4596.7,3551.9,5438.7,26,,janeiro/2027
+Guarulhos,Jardim Tijuco,casa,venda,3658.5,3387.3,5691.1,9,,janeiro/2027
+Guarulhos,Jardim Toscana,casa,venda,4210.5,3297.3,5016.0,69,,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,casa,venda,3824.1,3112.8,5404.8,75,8.79,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,casa,aluguel,28.0,23.1,36.7,15,8.79,janeiro/2027
+Guarulhos,Jardim Valéria,casa,venda,3580.1,3036.5,4173.3,36,7.27,janeiro/2027
+Guarulhos,Jardim Valéria,casa,aluguel,21.7,18.7,26.8,10,7.27,janeiro/2027
+Guarulhos,Jardim Vera,casa,venda,4522.6,3000.0,6846.2,25,,janeiro/2027
+Guarulhos,Jardim Vila Galvão,casa,venda,4475.5,3333.3,6302.6,311,6.38,janeiro/2027
+Guarulhos,Jardim Vila Galvão,casa,aluguel,23.8,21.7,31.0,21,6.38,janeiro/2027
+Guarulhos,Jardim Zaira,casa,venda,5974.8,4724.4,7471.7,33,6.55,janeiro/2027
+Guarulhos,Jardim Zaira,casa,aluguel,32.6,28.5,35.6,6,6.55,janeiro/2027
+Guarulhos,Jardim. Aerodromo,casa,venda,3405.9,2800.0,4604.0,14,,janeiro/2027
+Guarulhos,Lavras,casa,venda,2666.7,2016.3,3129.4,15,,janeiro/2027
+Guarulhos,Macedo,casa,venda,4446.7,3301.7,5623.9,118,5.88,janeiro/2027
+Guarulhos,Macedo,casa,aluguel,21.8,18.8,30.2,26,5.88,janeiro/2027
+Guarulhos,Maia,casa,venda,6640.9,4094.7,9421.3,14,,janeiro/2027
+Guarulhos,Mikail II,casa,venda,3111.1,2409.1,3538.5,9,10.34,janeiro/2027
+Guarulhos,Mikail II,casa,aluguel,26.8,16.9,28.0,5,10.34,janeiro/2027
+Guarulhos,Morros,casa,venda,4910.3,3619.8,5552.4,8,,janeiro/2027
+Guarulhos,Nova Carmela,casa,venda,6666.7,6040.8,7466.4,15,,janeiro/2027
+Guarulhos,Nova Ponte Alta,casa,venda,2833.3,2118.7,3520.0,13,,janeiro/2027
+Guarulhos,Paraventi,casa,venda,3426.3,2910.9,4533.2,18,,janeiro/2027
+Guarulhos,Parque Cecap,casa,venda,9076.9,7035.4,9756.0,7,,janeiro/2027
+Guarulhos,Parque Continental,casa,venda,3792.6,2872.3,4801.7,142,5.76,janeiro/2027
+Guarulhos,Parque Continental,casa,aluguel,18.2,8.4,19.7,7,5.76,janeiro/2027
+Guarulhos,Parque Continental I,casa,venda,4166.7,3157.5,5298.4,150,6.19,janeiro/2027
+Guarulhos,Parque Continental I,casa,aluguel,21.5,16.8,23.5,12,6.19,janeiro/2027
+Guarulhos,Parque Continental II,casa,venda,3631.3,2665.0,4764.2,193,7.1,janeiro/2027
+Guarulhos,Parque Continental II,casa,aluguel,21.5,18.8,27.3,25,7.1,janeiro/2027
+Guarulhos,Parque Continental III,casa,venda,3529.4,2954.5,4722.2,25,,janeiro/2027
+Guarulhos,Parque Continental IV,casa,venda,4438.9,3189.3,5955.7,7,,janeiro/2027
+Guarulhos,Parque das Nações,casa,venda,3358.2,2703.1,5583.3,18,,janeiro/2027
+Guarulhos,Parque das Seringueiras,casa,venda,3889.5,3362.1,4491.8,6,,janeiro/2027
+Guarulhos,Parque Flamengo,casa,venda,4762.3,3586.7,5848.6,114,,janeiro/2027
+Guarulhos,Parque Industrial Cumbica,casa,venda,4262.1,3212.5,5145.2,14,,janeiro/2027
+Guarulhos,Parque Jandaia,casa,venda,2370.7,1992.0,3537.8,10,,janeiro/2027
+Guarulhos,Parque Jurema,casa,venda,3384.6,2651.1,4779.7,19,,janeiro/2027
+Guarulhos,Parque Marabá,casa,venda,2500.0,2352.9,3555.6,5,8.11,janeiro/2027
+Guarulhos,Parque Marabá,casa,aluguel,16.9,12.2,22.1,6,8.11,janeiro/2027
+Guarulhos,Parque Maria Helena,casa,venda,3666.7,2600.0,5500.0,9,,janeiro/2027
+Guarulhos,Parque Mikail,casa,venda,2363.2,1956.9,3061.7,23,,janeiro/2027
+Guarulhos,Parque Piratininga,casa,venda,1730.8,1606.1,1876.4,5,,janeiro/2027
+Guarulhos,Parque Primavera,casa,venda,2500.0,1725.9,3285.7,61,,janeiro/2027
+Guarulhos,Parque Renato Maia,casa,venda,6037.4,4710.9,7979.2,218,6.48,janeiro/2027
+Guarulhos,Parque Renato Maia,casa,aluguel,32.6,24.3,40.0,37,6.48,janeiro/2027
+Guarulhos,Parque Residencial Bambi,casa,venda,2333.3,1506.1,2950.7,18,,janeiro/2027
+Guarulhos,Parque Santo Antônio,casa,venda,3879.3,3025.5,4836.5,127,7.55,janeiro/2027
+Guarulhos,Parque Santo Antônio,casa,aluguel,24.4,19.5,27.6,8,7.55,janeiro/2027
+Guarulhos,Parque Santos Dumont,casa,venda,2131.6,1604.9,2686.1,58,,janeiro/2027
+Guarulhos,Parque São Miguel,casa,venda,2800.0,2207.0,3878.6,43,,janeiro/2027
+Guarulhos,Parque Uirapuru,casa,venda,3614.3,2965.0,5645.8,22,,janeiro/2027
+Guarulhos,Picanco,casa,venda,4602.6,3396.5,5674.3,154,6.39,janeiro/2027
+Guarulhos,Picanco,casa,aluguel,24.5,16.3,32.7,29,6.39,janeiro/2027
+Guarulhos,Pimentas,casa,venda,3956.0,2779.6,4850.0,16,,janeiro/2027
+Guarulhos,Ponte Grande,casa,venda,4499.6,3428.6,5675.3,185,7.79,janeiro/2027
+Guarulhos,Ponte Grande,casa,aluguel,29.2,26.0,45.2,21,7.79,janeiro/2027
+Guarulhos,Portal dos Gramados,casa,venda,6234.4,4944.0,7808.6,44,9.85,janeiro/2027
+Guarulhos,Portal dos Gramados,casa,aluguel,51.2,42.5,66.9,9,9.85,janeiro/2027
+Guarulhos,Recreio São Jorge,casa,venda,2020.4,1478.4,2640.4,40,,janeiro/2027
+Guarulhos,Residencial Cerconi,casa,venda,3788.5,3398.1,4868.9,11,,janeiro/2027
+Guarulhos,Residencial e Comercial,casa,venda,6600.0,4253.3,8148.1,33,,janeiro/2027
+Guarulhos,Residencial Jardim Nazaré I,casa,venda,3899.1,3120.0,4123.9,5,,janeiro/2027
+Guarulhos,Residencial Parque Cumbica,casa,venda,3738.1,2754.9,4833.3,36,,janeiro/2027
+Guarulhos,São João,casa,venda,3867.3,2646.9,4598.2,28,,janeiro/2027
+Guarulhos,Taboão,casa,venda,2560.0,2060.0,3592.9,47,10.03,janeiro/2027
+Guarulhos,Taboão,casa,aluguel,21.4,15.9,24.7,8,10.03,janeiro/2027
+Guarulhos,Torres Tibagi,casa,venda,3790.7,3248.4,4316.1,16,,janeiro/2027
+Guarulhos,Torres Tibagy,casa,venda,4603.0,3636.4,5937.5,61,7.12,janeiro/2027
+Guarulhos,Torres Tibagy,casa,aluguel,27.3,25.2,36.4,8,7.12,janeiro/2027
+Guarulhos,Tranquilidade,casa,venda,4545.5,3636.4,4918.0,9,,janeiro/2027
+Guarulhos,Vale dos Machados,casa,venda,5250.0,2941.2,5799.1,5,,janeiro/2027
+Guarulhos,Vila Adelaide Perella,casa,venda,4968.8,4502.6,5500.0,21,,janeiro/2027
+Guarulhos,Vila Aeroporto,casa,venda,4244.4,3588.3,5342.7,11,,janeiro/2027
+Guarulhos,Vila Aliança,casa,venda,4350.0,3667.5,5686.4,45,,janeiro/2027
+Guarulhos,Vila Antonieta,casa,venda,3900.0,2492.6,4940.5,7,,janeiro/2027
+Guarulhos,Vila Augusta,casa,venda,5175.7,3787.9,6999.5,289,6.58,janeiro/2027
+Guarulhos,Vila Augusta,casa,aluguel,28.4,25.0,35.8,64,6.58,janeiro/2027
+Guarulhos,Vila Barros,casa,venda,4062.5,3088.1,5046.4,111,6.79,janeiro/2027
+Guarulhos,Vila Barros,casa,aluguel,23.0,21.0,28.0,14,6.79,janeiro/2027
+Guarulhos,Vila Bremen,casa,venda,2737.5,2078.0,3604.3,22,10.17,janeiro/2027
+Guarulhos,Vila Bremen,casa,aluguel,23.2,19.8,27.5,8,10.17,janeiro/2027
+Guarulhos,Vila Camargos,casa,venda,4205.3,3562.3,4922.2,43,,janeiro/2027
+Guarulhos,Vila Capitão Rabelo,casa,venda,3971.1,3000.0,5125.0,21,,janeiro/2027
+Guarulhos,Vila Carioca,casa,venda,4741.4,3610.6,5333.3,25,,janeiro/2027
+Guarulhos,Vila Carmela,casa,venda,4040.0,2692.3,5700.0,10,,janeiro/2027
+Guarulhos,Vila Carmela I,casa,venda,4500.0,3071.4,5438.9,45,,janeiro/2027
+Guarulhos,Vila Carmela II,casa,venda,3601.5,2787.5,5274.7,52,,janeiro/2027
+Guarulhos,Vila Carmela III,casa,venda,7714.3,6650.2,9985.7,5,,janeiro/2027
+Guarulhos,Vila Clotilde,casa,venda,4117.6,3071.4,4791.7,9,,janeiro/2027
+Guarulhos,Vila Cocaia,casa,venda,3000.0,1666.4,4100.7,5,,janeiro/2027
+Guarulhos,Vila das Bandeiras,casa,venda,5282.2,4982.1,6533.5,12,,janeiro/2027
+Guarulhos,Vila das Palmeiras,casa,venda,4166.7,3736.3,7000.0,33,5.13,janeiro/2027
+Guarulhos,Vila das Palmeiras,casa,aluguel,17.8,12.8,22.6,8,5.13,janeiro/2027
+Guarulhos,Vila dos Telles,casa,venda,6137.5,5263.2,6467.5,5,,janeiro/2027
+Guarulhos,Vila Endres,casa,venda,5034.6,4231.5,5648.0,26,6.34,janeiro/2027
+Guarulhos,Vila Endres,casa,aluguel,26.6,23.3,34.6,8,6.34,janeiro/2027
+Guarulhos,Vila Ester,casa,venda,4330.7,3537.1,5233.1,10,,janeiro/2027
+Guarulhos,Vila Fátima,casa,venda,4629.1,3805.2,5938.7,46,,janeiro/2027
+Guarulhos,Vila Fiuza,casa,venda,3435.3,2406.5,5437.9,6,,janeiro/2027
+Guarulhos,Vila Flórida,casa,venda,3309.2,2529.3,4343.3,99,7.69,janeiro/2027
+Guarulhos,Vila Flórida,casa,aluguel,21.2,16.7,28.0,8,7.69,janeiro/2027
+Guarulhos,Vila Francisco Mineiro,casa,venda,5555.6,5353.3,5939.4,9,,janeiro/2027
+Guarulhos,Vila Galvão,casa,venda,4828.7,3743.7,6087.0,389,7.51,janeiro/2027
+Guarulhos,Vila Galvão,casa,aluguel,30.2,23.1,38.9,73,7.51,janeiro/2027
+Guarulhos,Vila Harmonia,casa,venda,6236.1,4639.0,7998.1,18,,janeiro/2027
+Guarulhos,Vila Hermínia,casa,venda,3456.5,2893.9,4890.1,11,,janeiro/2027
+Guarulhos,Vila Hulda,casa,venda,3487.2,3239.6,4283.6,7,,janeiro/2027
+Guarulhos,Vila Iris,casa,venda,4642.9,2666.7,4914.8,5,,janeiro/2027
+Guarulhos,Vila Itapegica,casa,venda,5200.0,3850.0,6038.8,17,,janeiro/2027
+Guarulhos,Vila Itapoan,casa,venda,3016.7,2888.0,4255.8,23,,janeiro/2027
+Guarulhos,Vila Izabel,casa,venda,3633.3,2296.8,4723.6,11,,janeiro/2027
+Guarulhos,Vila Leda,casa,venda,3560.0,2965.0,4761.9,9,,janeiro/2027
+Guarulhos,Vila Leonor,casa,venda,4064.5,3749.3,5008.7,7,,janeiro/2027
+Guarulhos,Vila Maranduba,casa,venda,5095.7,4043.8,5936.2,30,,janeiro/2027
+Guarulhos,Vila Maria Tereza,casa,venda,4239.6,3451.6,6329.6,20,,janeiro/2027
+Guarulhos,Vila Maricy,casa,venda,3448.3,2800.0,4389.3,49,,janeiro/2027
+Guarulhos,Vila Melliani,casa,venda,4190.8,3400.0,5312.5,21,,janeiro/2027
+Guarulhos,Vila Milton,casa,venda,5987.1,4775.0,7623.1,95,6.51,janeiro/2027
+Guarulhos,Vila Milton,casa,aluguel,32.5,27.8,36.2,8,6.51,janeiro/2027
+Guarulhos,Vila Miriam,casa,aluguel,21.7,21.1,50.0,5,,janeiro/2027
+Guarulhos,Vila Monteiro Lobato,casa,venda,3241.2,2977.1,4167.8,6,,janeiro/2027
+Guarulhos,Vila Moreira,casa,venda,5125.0,4043.8,6212.4,79,8.31,janeiro/2027
+Guarulhos,Vila Moreira,casa,aluguel,35.5,29.4,38.7,8,8.31,janeiro/2027
+Guarulhos,Vila Nossa Senhora de Fátima,casa,venda,4194.4,3135.5,5476.1,51,,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,casa,venda,3827.8,3091.4,6000.0,99,11.54,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,casa,aluguel,36.8,25.7,42.7,12,11.54,janeiro/2027
+Guarulhos,Vila Nova Cumbica,casa,venda,1875.0,1758.3,2505.2,7,,janeiro/2027
+Guarulhos,Vila Paraíso,casa,venda,2937.5,2515.6,3681.7,16,,janeiro/2027
+Guarulhos,Vila Paulista,casa,venda,4365.8,3565.7,6092.0,52,,janeiro/2027
+Guarulhos,Vila Pedro Moreira,casa,venda,6486.5,5222.2,7666.7,17,,janeiro/2027
+Guarulhos,Vila Planalto,casa,venda,6500.0,3735.8,6866.7,7,,janeiro/2027
+Guarulhos,Vila Progresso,casa,venda,5510.1,4411.6,6856.2,70,6.34,janeiro/2027
+Guarulhos,Vila Progresso,casa,aluguel,29.1,20.3,36.7,18,6.34,janeiro/2027
+Guarulhos,Vila Renata,casa,venda,4285.7,3529.4,5000.0,21,,janeiro/2027
+Guarulhos,Vila Rica,casa,venda,2700.0,2000.0,3551.9,15,,janeiro/2027
+Guarulhos,Vila Rio,casa,venda,2650.0,2000.0,2804.2,9,,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,casa,venda,3564.4,2572.1,5586.7,68,6.77,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,casa,aluguel,20.1,16.7,30.1,24,6.77,janeiro/2027
+Guarulhos,Vila Ristori,casa,venda,4188.9,3743.6,4635.7,5,,janeiro/2027
+Guarulhos,Vila Rosália,casa,venda,4793.2,3738.3,6128.1,521,6.28,janeiro/2027
+Guarulhos,Vila Rosália,casa,aluguel,25.1,20.4,34.2,90,6.28,janeiro/2027
+Guarulhos,Vila Santa Maria,casa,venda,3623.7,3020.0,5000.0,40,,janeiro/2027
+Guarulhos,Vila São Gabriel,casa,venda,1489.0,1378.0,1687.5,5,,janeiro/2027
+Guarulhos,Vila São João,casa,venda,4632.9,3208.5,7035.7,28,7.87,janeiro/2027
+Guarulhos,Vila São João,casa,aluguel,30.4,23.1,33.8,8,7.87,janeiro/2027
+Guarulhos,Vila São João Batista,casa,venda,5071.4,4000.0,5773.2,37,5.92,janeiro/2027
+Guarulhos,Vila São João Batista,casa,aluguel,25.0,24.4,36.5,5,5.92,janeiro/2027
+Guarulhos,Vila São Jorge,casa,venda,5244.2,4078.4,6164.2,38,,janeiro/2027
+Guarulhos,Vila São Judas Tadeu,casa,venda,5467.0,4568.4,7112.0,32,,janeiro/2027
+Guarulhos,Vila São Luis,casa,venda,4768.2,4127.0,7000.0,5,,janeiro/2027
+Guarulhos,Vila São Paulo,casa,venda,4181.8,2995.3,4458.3,5,,janeiro/2027
+Guarulhos,Vila São Rafael,casa,venda,2843.9,2283.4,3072.1,20,,janeiro/2027
+Guarulhos,Vila São Ricardo,casa,venda,3344.4,2448.8,4424.3,11,,janeiro/2027
+Guarulhos,Vila Silveira,casa,venda,4711.1,3444.4,5892.9,41,6.62,janeiro/2027
+Guarulhos,Vila Silveira,casa,aluguel,26.0,21.8,31.9,6,6.62,janeiro/2027
+Guarulhos,Vila Sirena,casa,venda,3627.8,3074.8,4506.4,22,,janeiro/2027
+Guarulhos,Vila Sítio dos Morros,casa,venda,2176.9,1309.5,4273.8,19,,janeiro/2027
+Guarulhos,Vila Sorocabana,casa,venda,6105.0,4941.2,7073.2,21,,janeiro/2027
+Guarulhos,Vila Tibagi,casa,venda,5000.0,4000.0,5569.1,17,,janeiro/2027
+Guarulhos,Vila Tijuco,casa,venda,5300.0,4655.3,6118.2,39,6.05,janeiro/2027
+Guarulhos,Vila Tijuco,casa,aluguel,26.7,24.0,27.5,5,6.05,janeiro/2027
+Guarulhos,Vila Trabalhista,casa,venda,4573.3,3736.8,6143.8,18,,janeiro/2027
+Guarulhos,Vila União,casa,venda,1930.0,1230.3,2648.3,6,,janeiro/2027
+Guarulhos,Vila Yaya,casa,venda,4831.3,4029.8,5142.6,10,,janeiro/2027
+Guarulhos,Vila Zamataro,casa,venda,4444.4,3554.2,5132.5,29,,janeiro/2027
+Guarulhos,Vila Zanardi,casa,venda,4931.2,2897.3,5662.0,16,,janeiro/2027
+Guarulhos,Água Chata,apartamento,venda,5750.0,4895.7,6919.7,59,6.53,janeiro/2027
+Guarulhos,Água Chata,apartamento,aluguel,31.3,26.7,39.9,24,6.53,janeiro/2027
+Guarulhos,Bom Clima,apartamento,venda,5468.8,4230.8,6428.6,9,,janeiro/2027
+Guarulhos,Bonsucesso,apartamento,venda,6073.2,5107.6,7585.7,51,5.67,janeiro/2027
+Guarulhos,Bonsucesso,apartamento,aluguel,28.7,21.8,33.3,5,5.67,janeiro/2027
+Guarulhos,Bosque Maia,apartamento,venda,11154.3,8908.6,12970.1,96,6.0,janeiro/2027
+Guarulhos,Bosque Maia,apartamento,aluguel,55.8,44.3,68.9,13,6.0,janeiro/2027
+Guarulhos,Cabuçu,apartamento,venda,4818.2,4325.8,5835.2,6,,janeiro/2027
+Guarulhos,Camargos,apartamento,venda,7017.5,6184.4,8496.2,35,5.75,janeiro/2027
+Guarulhos,Camargos,apartamento,aluguel,33.6,31.3,36.9,8,5.75,janeiro/2027
+Guarulhos,Cecap,apartamento,venda,8264.4,6461.5,8392.9,5,,janeiro/2027
+Guarulhos,Centro,apartamento,venda,7167.8,5142.5,9698.6,404,7.65,janeiro/2027
+Guarulhos,Centro,apartamento,aluguel,45.7,30.0,63.3,151,7.65,janeiro/2027
+Guarulhos,Chácara São Luis,apartamento,venda,9120.8,8720.9,9302.3,5,,janeiro/2027
+Guarulhos,Cidade Brasil,apartamento,venda,6000.0,5194.8,7236.8,9,9.28,janeiro/2027
+Guarulhos,Cidade Brasil,apartamento,aluguel,46.4,35.3,60.2,6,9.28,janeiro/2027
+Guarulhos,Cidade Maia,apartamento,venda,10930.2,9852.9,12735.8,61,6.82,janeiro/2027
+Guarulhos,Cidade Maia,apartamento,aluguel,62.1,51.9,69.8,25,6.82,janeiro/2027
+Guarulhos,Cidade Nova Bonsucesso,apartamento,venda,4761.9,4207.4,5434.3,12,,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,apartamento,venda,5104.2,4199.6,5678.4,18,5.95,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,apartamento,aluguel,25.3,21.2,33.5,8,5.95,janeiro/2027
+Guarulhos,Cidade Parque Brasília,apartamento,venda,4886.4,4340.9,5545.5,29,,janeiro/2027
+Guarulhos,Cidade Seródio,apartamento,venda,5461.5,5271.9,5817.3,7,,janeiro/2027
+Guarulhos,Cidade Soberana,apartamento,venda,4351.3,3953.8,4856.5,6,,janeiro/2027
+Guarulhos,Cidade Tupinambá,apartamento,venda,4444.4,4042.6,8802.8,13,,janeiro/2027
+Guarulhos,Cocaia,apartamento,venda,6000.0,4904.1,7104.7,67,7.2,janeiro/2027
+Guarulhos,Cocaia,apartamento,aluguel,36.0,29.7,47.5,18,7.2,janeiro/2027
+Guarulhos,Cumbica,apartamento,venda,5508.6,5158.4,5969.3,12,,janeiro/2027
+Guarulhos,Gopoúva,apartamento,venda,6982.5,5772.7,8506.1,188,7.56,janeiro/2027
+Guarulhos,Gopoúva,apartamento,aluguel,44.0,36.6,51.1,72,7.56,janeiro/2027
+Guarulhos,Guarulhos,apartamento,venda,9658.2,7883.9,10994.7,6,,janeiro/2027
+Guarulhos,Itapegica,apartamento,venda,8148.1,7344.8,9491.8,19,,janeiro/2027
+Guarulhos,Jardim Adriana,apartamento,venda,5788.8,5160.6,6421.4,30,8.54,janeiro/2027
+Guarulhos,Jardim Adriana,apartamento,aluguel,41.2,33.2,50.4,16,8.54,janeiro/2027
+Guarulhos,Jardim Aida,apartamento,venda,7191.0,6296.0,8460.2,47,7.23,janeiro/2027
+Guarulhos,Jardim Aida,apartamento,aluguel,43.3,37.3,52.0,9,7.23,janeiro/2027
+Guarulhos,Jardim Albertina,apartamento,venda,6026.3,5353.6,6853.3,35,,janeiro/2027
+Guarulhos,Jardim Angélica,apartamento,venda,5679.7,5532.7,5818.2,10,,janeiro/2027
+Guarulhos,Jardim Anny,apartamento,venda,8544.7,8069.0,9078.4,6,,janeiro/2027
+Guarulhos,Jardim Ansalca,apartamento,venda,5952.4,5488.2,6279.8,27,6.98,janeiro/2027
+Guarulhos,Jardim Ansalca,apartamento,aluguel,34.6,29.2,37.5,13,6.98,janeiro/2027
+Guarulhos,Jardim Arapongas,apartamento,venda,4168.5,3905.0,4430.9,6,,janeiro/2027
+Guarulhos,Jardim Arujá,apartamento,venda,5980.0,4088.4,7259.8,8,,janeiro/2027
+Guarulhos,Jardim Barbosa,apartamento,venda,7611.9,5577.9,9579.0,77,4.78,janeiro/2027
+Guarulhos,Jardim Barbosa,apartamento,aluguel,30.3,27.0,34.7,14,4.78,janeiro/2027
+Guarulhos,Jardim Bebedouro,apartamento,venda,11666.7,10066.7,12745.1,8,,janeiro/2027
+Guarulhos,Jardim Bela Vista,apartamento,venda,6451.6,4872.0,7469.9,23,6.23,janeiro/2027
+Guarulhos,Jardim Bela Vista,apartamento,aluguel,33.5,29.7,38.9,8,6.23,janeiro/2027
+Guarulhos,Jardim Bom Clima,apartamento,venda,5598.1,4695.4,6769.6,47,6.88,janeiro/2027
+Guarulhos,Jardim Bom Clima,apartamento,aluguel,32.1,26.3,37.3,10,6.88,janeiro/2027
+Guarulhos,Jardim City,apartamento,venda,6929.8,5786.0,7923.1,14,8.88,janeiro/2027
+Guarulhos,Jardim City,apartamento,aluguel,51.3,43.7,55.9,11,8.88,janeiro/2027
+Guarulhos,Jardim Cocaia,apartamento,venda,6230.8,4999.0,7029.7,35,7.47,janeiro/2027
+Guarulhos,Jardim Cocaia,apartamento,aluguel,38.8,33.3,43.2,24,7.47,janeiro/2027
+Guarulhos,Jardim Cumbica,apartamento,venda,5485.9,5303.1,5678.2,18,7.15,janeiro/2027
+Guarulhos,Jardim Cumbica,apartamento,aluguel,32.7,27.3,44.4,10,7.15,janeiro/2027
+Guarulhos,Jardim da Mamãe,apartamento,venda,4386.0,3898.6,4591.2,7,,janeiro/2027
+Guarulhos,Jardim Diogo,apartamento,venda,6562.5,6416.8,7714.2,7,,janeiro/2027
+Guarulhos,Jardim do Papai,apartamento,venda,5892.9,5535.7,6232.1,5,,janeiro/2027
+Guarulhos,Jardim do Triunfo,apartamento,venda,6111.1,5541.7,6590.9,21,,janeiro/2027
+Guarulhos,Jardim Dona Meri,apartamento,venda,6510.2,4500.0,9047.6,9,,janeiro/2027
+Guarulhos,Jardim Doraly,apartamento,venda,4444.4,4318.2,5000.0,5,,janeiro/2027
+Guarulhos,Jardim dos Pimentas,apartamento,venda,6448.6,4960.7,6850.7,6,,janeiro/2027
+Guarulhos,Jardim Dourado,apartamento,venda,5290.7,4496.0,5718.0,20,7.64,janeiro/2027
+Guarulhos,Jardim Dourado,apartamento,aluguel,33.7,29.6,40.2,10,7.64,janeiro/2027
+Guarulhos,Jardim Fátima,apartamento,venda,3964.1,3705.6,4658.0,6,,janeiro/2027
+Guarulhos,Jardim Ferrão,apartamento,venda,5650.9,3495.8,7661.5,6,,janeiro/2027
+Guarulhos,Jardim Flor da Montanha,apartamento,venda,9537.5,7607.0,11460.1,202,7.03,janeiro/2027
+Guarulhos,Jardim Flor da Montanha,apartamento,aluguel,55.9,46.3,68.3,119,7.03,janeiro/2027
+Guarulhos,Jardim Gopoúva,apartamento,venda,5534.3,5007.0,6589.4,18,,janeiro/2027
+Guarulhos,Jardim Gracinda,apartamento,venda,6666.7,6666.7,7095.2,5,8.19,janeiro/2027
+Guarulhos,Jardim Gracinda,apartamento,aluguel,45.5,40.0,55.3,5,8.19,janeiro/2027
+Guarulhos,Jardim Guarulhos,apartamento,venda,4750.0,4370.8,7142.9,9,9.12,janeiro/2027
+Guarulhos,Jardim Guarulhos,apartamento,aluguel,36.1,22.0,52.5,6,9.12,janeiro/2027
+Guarulhos,Jardim Guilhermino,apartamento,venda,4666.7,3777.8,5476.2,29,7.38,janeiro/2027
+Guarulhos,Jardim Guilhermino,apartamento,aluguel,28.7,26.2,29.9,6,7.38,janeiro/2027
+Guarulhos,Jardim Gumercindo,apartamento,venda,11203.8,10607.5,12379.7,8,,janeiro/2027
+Guarulhos,Jardim Imperador,apartamento,venda,8124.4,7456.4,9540.8,24,,janeiro/2027
+Guarulhos,Jardim Iporanga,apartamento,venda,4549.5,4039.1,5161.5,24,7.94,janeiro/2027
+Guarulhos,Jardim Iporanga,apartamento,aluguel,30.1,23.5,34.8,10,7.94,janeiro/2027
+Guarulhos,Jardim IV Centenário,apartamento,venda,6000.0,5609.8,6592.9,17,,janeiro/2027
+Guarulhos,Jardim Las Vegas,apartamento,venda,6672.0,5750.2,7453.8,46,7.36,janeiro/2027
+Guarulhos,Jardim Las Vegas,apartamento,aluguel,40.9,38.6,45.1,14,7.36,janeiro/2027
+Guarulhos,Jardim Maia,apartamento,venda,9895.2,7884.3,12317.5,96,6.28,janeiro/2027
+Guarulhos,Jardim Maia,apartamento,aluguel,51.8,43.7,70.4,32,6.28,janeiro/2027
+Guarulhos,Jardim Maria Dirce,apartamento,venda,5304.3,4461.8,5770.0,11,6.11,janeiro/2027
+Guarulhos,Jardim Maria Dirce,apartamento,aluguel,27.0,26.1,28.8,5,6.11,janeiro/2027
+Guarulhos,Jardim Munhoz,apartamento,venda,7745.6,7352.8,8560.3,12,7.44,janeiro/2027
+Guarulhos,Jardim Munhoz,apartamento,aluguel,48.0,44.0,53.5,9,7.44,janeiro/2027
+Guarulhos,Jardim Munira,apartamento,venda,3333.3,3039.8,3677.1,11,,janeiro/2027
+Guarulhos,Jardim Nova Cidade,apartamento,venda,4452.0,3913.0,5218.2,33,7.95,janeiro/2027
+Guarulhos,Jardim Nova Cidade,apartamento,aluguel,29.5,28.1,30.0,9,7.95,janeiro/2027
+Guarulhos,Jardim Nova Taboão,apartamento,venda,7107.1,6631.6,7894.7,17,6.6,janeiro/2027
+Guarulhos,Jardim Nova Taboão,apartamento,aluguel,39.1,37.1,42.0,5,6.6,janeiro/2027
+Guarulhos,Jardim Novo Portugal,apartamento,venda,5465.1,4666.7,6046.5,17,,janeiro/2027
+Guarulhos,Jardim Odete,apartamento,venda,5048.5,4243.5,5849.1,14,,janeiro/2027
+Guarulhos,Jardim Palmira,apartamento,venda,4469.8,3964.8,4704.3,8,6.93,janeiro/2027
+Guarulhos,Jardim Palmira,apartamento,aluguel,25.8,24.6,29.7,6,6.93,janeiro/2027
+Guarulhos,Jardim Paraventi,apartamento,venda,4666.7,4642.9,4895.9,5,,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,apartamento,venda,6111.1,4901.0,6938.1,15,6.13,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,apartamento,aluguel,31.2,26.8,34.3,8,6.13,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,apartamento,venda,7858.9,7282.7,8589.7,22,6.37,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,apartamento,aluguel,41.7,24.5,52.1,8,6.37,janeiro/2027
+Guarulhos,Jardim Rossi,apartamento,venda,6666.7,6066.0,7412.8,11,,janeiro/2027
+Guarulhos,Jardim Santa Cecília,apartamento,venda,5079.4,4952.3,6020.4,5,,janeiro/2027
+Guarulhos,Jardim Santa Clara,apartamento,venda,5500.0,4783.3,7069.0,9,,janeiro/2027
+Guarulhos,Jardim Santa Edwirges,apartamento,venda,8349.0,5987.4,9319.4,8,,janeiro/2027
+Guarulhos,Jardim Santa Francisca,apartamento,venda,11206.9,9393.1,12048.4,7,,janeiro/2027
+Guarulhos,Jardim Santa Mena,apartamento,venda,6142.9,5108.1,11868.7,61,9.26,janeiro/2027
+Guarulhos,Jardim Santa Mena,apartamento,aluguel,47.4,38.1,56.0,25,9.26,janeiro/2027
+Guarulhos,Jardim Santo Expedito,apartamento,venda,4795.0,3750.0,6087.7,36,,janeiro/2027
+Guarulhos,Jardim São Domingos,apartamento,venda,4559.6,3721.6,5874.3,32,,janeiro/2027
+Guarulhos,Jardim São Geraldo,apartamento,venda,7653.1,6666.7,8097.2,5,,janeiro/2027
+Guarulhos,Jardim São Jorge,apartamento,venda,6645.8,5312.5,7600.0,12,,janeiro/2027
+Guarulhos,Jardim São Judas Tadeu,apartamento,venda,6175.7,5019.2,7236.9,30,6.57,janeiro/2027
+Guarulhos,Jardim São Judas Tadeu,apartamento,aluguel,33.8,32.1,34.0,5,6.57,janeiro/2027
+Guarulhos,Jardim São Luis,apartamento,venda,4574.5,4023.8,5204.5,25,6.85,janeiro/2027
+Guarulhos,Jardim São Luis,apartamento,aluguel,26.1,23.8,29.5,8,6.85,janeiro/2027
+Guarulhos,Jardim Sao Luiz,apartamento,venda,4700.0,4220.0,5222.2,13,,janeiro/2027
+Guarulhos,Jardim São Manoel,apartamento,venda,4777.8,4333.3,5000.0,5,,janeiro/2027
+Guarulhos,Jardim São Paulo,apartamento,venda,11182.8,6667.5,16072.6,18,5.62,janeiro/2027
+Guarulhos,Jardim São Paulo,apartamento,aluguel,52.4,33.1,73.7,10,5.62,janeiro/2027
+Guarulhos,Jardim São Ricardo,apartamento,venda,8800.0,7515.6,10224.2,15,,janeiro/2027
+Guarulhos,Jardim Silvestre,apartamento,venda,4785.8,4279.4,5228.6,24,,janeiro/2027
+Guarulhos,Jardim Terezópolis,apartamento,venda,6288.1,4235.5,8851.2,10,,janeiro/2027
+Guarulhos,Jardim Testae,apartamento,venda,5395.7,4725.1,6048.0,16,,janeiro/2027
+Guarulhos,Jardim Tijuco,apartamento,venda,7018.9,5452.4,7981.2,8,,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,apartamento,venda,4613.7,3951.1,5853.9,36,7.02,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,apartamento,aluguel,27.0,17.0,34.5,10,7.02,janeiro/2027
+Guarulhos,Jardim Valéria,apartamento,venda,4038.5,3461.5,4650.0,41,10.16,janeiro/2027
+Guarulhos,Jardim Valéria,apartamento,aluguel,34.2,28.0,35.7,13,10.16,janeiro/2027
+Guarulhos,Jardim Vermelhão,apartamento,venda,4375.0,3800.0,4444.4,13,,janeiro/2027
+Guarulhos,Jardim Vila Galvão,apartamento,venda,6573.8,4591.7,7612.1,91,6.66,janeiro/2027
+Guarulhos,Jardim Vila Galvão,apartamento,aluguel,36.5,28.2,41.6,19,6.66,janeiro/2027
+Guarulhos,Jardim Zaira,apartamento,venda,10243.9,8460.5,12323.4,83,5.67,janeiro/2027
+Guarulhos,Jardim Zaira,apartamento,aluguel,48.4,41.7,59.4,31,5.67,janeiro/2027
+Guarulhos,Lavras,apartamento,venda,5584.4,4863.6,5872.3,6,,janeiro/2027
+Guarulhos,Macedo,apartamento,venda,8000.0,6000.0,10447.8,289,6.34,janeiro/2027
+Guarulhos,Macedo,apartamento,aluguel,42.3,33.3,63.5,125,6.34,janeiro/2027
+Guarulhos,Maia,apartamento,venda,9558.8,8314.4,11973.5,39,6.29,janeiro/2027
+Guarulhos,Maia,apartamento,aluguel,50.1,46.0,57.1,10,6.29,janeiro/2027
+Guarulhos,Mikail II,apartamento,venda,4218.3,3365.1,6190.5,21,8.14,janeiro/2027
+Guarulhos,Mikail II,apartamento,aluguel,28.6,25.5,30.7,6,8.14,janeiro/2027
+Guarulhos,Parque Cecap,apartamento,venda,5765.2,4909.6,6501.2,48,7.06,janeiro/2027
+Guarulhos,Parque Cecap,apartamento,aluguel,33.9,32.5,41.7,13,7.06,janeiro/2027
+Guarulhos,Parque Continental I,apartamento,venda,6097.6,5284.6,6428.6,5,,janeiro/2027
+Guarulhos,Parque Continental II,apartamento,venda,5619.4,4806.2,6494.6,20,6.66,janeiro/2027
+Guarulhos,Parque Continental II,apartamento,aluguel,31.2,25.8,34.3,6,6.66,janeiro/2027
+Guarulhos,Parque Industrial Cumbica,apartamento,venda,5227.3,4846.1,5445.6,7,,janeiro/2027
+Guarulhos,Parque Jurema,apartamento,venda,6711.5,4705.9,7500.0,5,,janeiro/2027
+Guarulhos,Parque Maria Helena,apartamento,venda,4754.4,3619.0,5852.3,8,,janeiro/2027
+Guarulhos,Parque Mikail,apartamento,venda,3538.5,3000.0,4814.8,5,,janeiro/2027
+Guarulhos,Parque Primavera,apartamento,venda,4537.0,3518.5,5963.6,21,,janeiro/2027
+Guarulhos,Parque Renato Maia,apartamento,venda,8500.0,5423.7,13960.4,45,3.53,janeiro/2027
+Guarulhos,Parque Renato Maia,apartamento,aluguel,25.0,22.4,30.5,7,3.53,janeiro/2027
+Guarulhos,Parque Santo Agostinho,apartamento,venda,5277.8,5107.6,5694.4,6,,janeiro/2027
+Guarulhos,Parque Santo Antônio,apartamento,venda,3874.3,3350.0,4888.1,18,,janeiro/2027
+Guarulhos,Parque São Miguel,apartamento,venda,6666.7,5304.6,7130.8,15,,janeiro/2027
+Guarulhos,Picanco,apartamento,venda,8521.3,6303.7,10637.9,241,7.29,janeiro/2027
+Guarulhos,Picanco,apartamento,aluguel,51.8,39.7,65.2,174,7.29,janeiro/2027
+Guarulhos,Pimentas,apartamento,venda,4457.4,3605.6,6296.7,36,,janeiro/2027
+Guarulhos,Ponte Grande,apartamento,venda,7696.5,6583.1,8690.3,104,6.64,janeiro/2027
+Guarulhos,Ponte Grande,apartamento,aluguel,42.6,34.0,48.9,39,6.64,janeiro/2027
+Guarulhos,Portal dos Gramados,apartamento,venda,6853.2,5210.0,8310.3,30,7.14,janeiro/2027
+Guarulhos,Portal dos Gramados,apartamento,aluguel,40.8,30.7,54.4,15,7.14,janeiro/2027
+Guarulhos,Residencial Parque Cumbica,apartamento,venda,4750.8,4274.3,6337.1,10,,janeiro/2027
+Guarulhos,São João,apartamento,venda,6946.8,6337.7,7156.5,8,,janeiro/2027
+Guarulhos,Taboão,apartamento,venda,6640.6,4909.1,7638.3,37,5.69,janeiro/2027
+Guarulhos,Taboão,apartamento,aluguel,31.5,26.5,37.9,6,5.69,janeiro/2027
+Guarulhos,Torres Tibagi,apartamento,venda,8158.3,7503.9,9079.5,6,,janeiro/2027
+Guarulhos,Torres Tibagy,apartamento,venda,6309.5,5571.4,7985.7,45,7.23,janeiro/2027
+Guarulhos,Torres Tibagy,apartamento,aluguel,38.0,30.8,44.6,18,7.23,janeiro/2027
+Guarulhos,Vila Almeida,apartamento,venda,6521.7,5681.8,7440.5,5,,janeiro/2027
+Guarulhos,Vila Alzira,apartamento,venda,5435.0,4610.7,6440.3,62,,janeiro/2027
+Guarulhos,Vila Antonieta,apartamento,venda,8957.7,7343.8,9845.1,61,6.9,janeiro/2027
+Guarulhos,Vila Antonieta,apartamento,aluguel,51.5,36.8,68.4,15,6.9,janeiro/2027
+Guarulhos,Vila Augusta,apartamento,venda,9390.1,7270.7,11265.8,317,6.36,janeiro/2027
+Guarulhos,Vila Augusta,apartamento,aluguel,49.8,40.4,60.7,192,6.36,janeiro/2027
+Guarulhos,Vila Barros,apartamento,venda,8444.4,7711.1,9315.1,33,4.83,janeiro/2027
+Guarulhos,Vila Barros,apartamento,aluguel,34.0,31.4,37.6,8,4.83,janeiro/2027
+Guarulhos,Vila Bremen,apartamento,venda,6296.3,5490.2,6923.1,25,7.28,janeiro/2027
+Guarulhos,Vila Bremen,apartamento,aluguel,38.2,35.5,44.5,16,7.28,janeiro/2027
+Guarulhos,Vila Camargos,apartamento,venda,6371.0,5000.0,11894.7,41,6.27,janeiro/2027
+Guarulhos,Vila Camargos,apartamento,aluguel,33.3,30.6,59.5,11,6.27,janeiro/2027
+Guarulhos,Vila Capitão Rabelo,apartamento,venda,5333.3,4770.8,5902.1,11,7.45,janeiro/2027
+Guarulhos,Vila Capitão Rabelo,apartamento,aluguel,33.1,27.8,36.4,8,7.45,janeiro/2027
+Guarulhos,Vila Carmela I,apartamento,venda,4349.5,4054.2,4852.7,6,,janeiro/2027
+Guarulhos,Vila Carmela II,apartamento,venda,5846.4,4850.5,6155.2,10,,janeiro/2027
+Guarulhos,Vila Clotilde,apartamento,venda,4436.7,3839.3,4822.9,8,,janeiro/2027
+Guarulhos,Vila das Bandeiras,apartamento,venda,8313.2,7061.4,9778.1,78,8.03,janeiro/2027
+Guarulhos,Vila das Bandeiras,apartamento,aluguel,55.6,49.2,60.6,35,8.03,janeiro/2027
+Guarulhos,Vila das Palmeiras,apartamento,venda,7825.8,5953.4,8562.1,39,7.22,janeiro/2027
+Guarulhos,Vila das Palmeiras,apartamento,aluguel,47.1,41.0,55.8,24,7.22,janeiro/2027
+Guarulhos,Vila Endres,apartamento,venda,8173.1,6923.1,9363.6,85,6.94,janeiro/2027
+Guarulhos,Vila Endres,apartamento,aluguel,47.3,43.2,54.0,35,6.94,janeiro/2027
+Guarulhos,Vila Fátima,apartamento,venda,5979.8,4571.4,6380.0,21,8.53,janeiro/2027
+Guarulhos,Vila Fátima,apartamento,aluguel,42.5,39.2,60.2,7,8.53,janeiro/2027
+Guarulhos,Vila Flórida,apartamento,venda,8230.6,6527.8,9905.2,19,6.68,janeiro/2027
+Guarulhos,Vila Flórida,apartamento,aluguel,45.8,37.0,53.2,5,6.68,janeiro/2027
+Guarulhos,Vila Galvão,apartamento,venda,7475.3,5578.1,9730.6,348,6.02,janeiro/2027
+Guarulhos,Vila Galvão,apartamento,aluguel,37.5,28.8,47.9,87,6.02,janeiro/2027
+Guarulhos,Vila Gopoúva,apartamento,venda,6970.4,6826.0,7240.0,6,,janeiro/2027
+Guarulhos,Vila Harmonia,apartamento,venda,4892.3,4225.3,6333.3,11,5.81,janeiro/2027
+Guarulhos,Vila Harmonia,apartamento,aluguel,23.7,19.9,26.8,6,5.81,janeiro/2027
+Guarulhos,Vila Hulda,apartamento,venda,6889.3,5055.2,9750.4,14,,janeiro/2027
+Guarulhos,Vila Imaculada,apartamento,venda,4437.1,4100.7,4962.0,10,,janeiro/2027
+Guarulhos,Vila Iris,apartamento,aluguel,44.7,41.3,46.5,8,,janeiro/2027
+Guarulhos,Vila Itapegica,apartamento,venda,8965.3,8201.3,9876.6,36,7.52,janeiro/2027
+Guarulhos,Vila Itapegica,apartamento,aluguel,56.2,53.5,57.7,5,7.52,janeiro/2027
+Guarulhos,Vila Itapoan,apartamento,venda,6161.9,4823.6,6518.1,6,8.35,janeiro/2027
+Guarulhos,Vila Itapoan,apartamento,aluguel,42.9,37.5,44.4,9,8.35,janeiro/2027
+Guarulhos,Vila Izabel,apartamento,venda,5445.1,4576.2,5920.5,14,6.61,janeiro/2027
+Guarulhos,Vila Izabel,apartamento,aluguel,30.0,27.2,32.6,6,6.61,janeiro/2027
+Guarulhos,Vila Lanzara,apartamento,venda,10000.0,6750.0,15769.2,33,6.64,janeiro/2027
+Guarulhos,Vila Lanzara,apartamento,aluguel,55.3,42.6,80.6,17,6.64,janeiro/2027
+Guarulhos,Vila Leonor,apartamento,venda,8387.1,5915.3,10184.4,83,7.15,janeiro/2027
+Guarulhos,Vila Leonor,apartamento,aluguel,50.0,38.0,58.4,13,7.15,janeiro/2027
+Guarulhos,Vila Milton,apartamento,venda,7125.0,6185.3,8166.4,75,6.2,janeiro/2027
+Guarulhos,Vila Milton,apartamento,aluguel,36.8,30.0,44.6,17,6.2,janeiro/2027
+Guarulhos,Vila Miriam,apartamento,venda,8618.2,8211.8,9791.7,18,6.77,janeiro/2027
+Guarulhos,Vila Miriam,apartamento,aluguel,48.6,38.9,62.9,35,6.77,janeiro/2027
+Guarulhos,Vila Moreira,apartamento,venda,8000.0,7100.6,8928.6,69,7.74,janeiro/2027
+Guarulhos,Vila Moreira,apartamento,aluguel,51.6,40.3,64.0,19,7.74,janeiro/2027
+Guarulhos,Vila Nossa Senhora de Fátima,apartamento,venda,5500.0,4906.7,6075.7,23,,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,apartamento,venda,5060.2,4022.0,6695.4,103,7.52,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,apartamento,aluguel,31.7,27.7,36.2,38,7.52,janeiro/2027
+Guarulhos,Vila Paulista,apartamento,venda,7543.9,6663.8,8454.5,45,7.76,janeiro/2027
+Guarulhos,Vila Paulista,apartamento,aluguel,48.8,40.8,53.3,12,7.76,janeiro/2027
+Guarulhos,Vila Pedro Moreira,apartamento,venda,8088.2,7142.9,8653.8,29,7.27,janeiro/2027
+Guarulhos,Vila Pedro Moreira,apartamento,aluguel,49.0,39.3,52.2,7,7.27,janeiro/2027
+Guarulhos,Vila Progresso,apartamento,venda,8333.3,6486.3,9941.9,155,5.93,janeiro/2027
+Guarulhos,Vila Progresso,apartamento,aluguel,41.2,34.2,51.7,34,5.93,janeiro/2027
+Guarulhos,Vila Rachid,apartamento,venda,7000.0,6428.6,8000.0,5,,janeiro/2027
+Guarulhos,Vila Real,apartamento,venda,4767.3,4422.8,5500.0,8,,janeiro/2027
+Guarulhos,Vila Rio,apartamento,venda,6153.8,4985.8,7031.4,15,,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,apartamento,venda,6329.1,4691.7,7196.2,83,6.07,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,apartamento,aluguel,32.0,29.9,38.8,19,6.07,janeiro/2027
+Guarulhos,Vila Rosália,apartamento,venda,8094.3,6545.7,10076.1,258,6.94,janeiro/2027
+Guarulhos,Vila Rosália,apartamento,aluguel,46.8,39.3,59.4,100,6.94,janeiro/2027
+Guarulhos,Vila Sadokim,apartamento,venda,3650.0,3254.5,4090.6,26,,janeiro/2027
+Guarulhos,Vila Santa Maria,apartamento,venda,4285.5,3701.1,4453.3,8,,janeiro/2027
+Guarulhos,Vila Santo Antônio,apartamento,venda,8245.6,6442.2,9438.3,32,6.46,janeiro/2027
+Guarulhos,Vila Santo Antônio,apartamento,aluguel,44.4,40.3,48.2,13,6.46,janeiro/2027
+Guarulhos,Vila São João,apartamento,venda,8320.8,7103.1,9687.5,44,5.96,janeiro/2027
+Guarulhos,Vila São João,apartamento,aluguel,41.3,36.0,45.6,7,5.96,janeiro/2027
+Guarulhos,Vila São Jorge,apartamento,venda,6862.7,5507.5,8800.0,17,,janeiro/2027
+Guarulhos,Vila São Judas Tadeu,apartamento,venda,5232.6,4671.1,6428.6,9,,janeiro/2027
+Guarulhos,Vila São Rafael,apartamento,venda,5813.1,4404.3,6636.4,10,,janeiro/2027
+Guarulhos,Vila São Ricardo,apartamento,venda,8341.4,7482.2,8897.5,36,,janeiro/2027
+Guarulhos,Vila Silveira,apartamento,venda,6666.7,5612.2,8454.3,33,5.4,janeiro/2027
+Guarulhos,Vila Silveira,apartamento,aluguel,30.0,26.1,38.5,7,5.4,janeiro/2027
+Guarulhos,Vila Sirena,apartamento,venda,6421.0,5976.6,6771.5,12,,janeiro/2027
+Guarulhos,Vila Sorocabana,apartamento,venda,8776.6,7863.4,9248.6,12,,janeiro/2027
+Guarulhos,Vila Tijuco,apartamento,venda,6984.6,5686.1,7785.3,24,,janeiro/2027
+Guarulhos,Vila Trabalhista,apartamento,venda,7000.0,6980.8,7521.8,5,,janeiro/2027
+Guarulhos,Vila Venditti,apartamento,venda,7176.6,6542.9,8196.2,10,7.29,janeiro/2027
+Guarulhos,Vila Venditti,apartamento,aluguel,43.6,42.1,45.1,10,7.29,janeiro/2027
+Guarulhos,Vila Vicentina,apartamento,aluguel,41.4,39.7,46.5,5,,janeiro/2027
+Guarulhos,Vila Yaya,apartamento,venda,7501.9,6471.2,8378.5,6,,janeiro/2027
+Guarulhos,Vila Zamataro,apartamento,venda,4738.3,4636.0,5223.2,6,,janeiro/2027
+Guarulhos,Vila Zanardi,apartamento,venda,5357.1,4741.0,6219.6,19,7.44,janeiro/2027
+Guarulhos,Vila Zanardi,apartamento,aluguel,33.2,25.8,37.6,10,7.44,janeiro/2027
+Guarulhos,Água Azul,terreno,venda,266.7,186.6,400.0,25,,janeiro/2027
+Guarulhos,Água Chata,terreno,venda,1250.0,1020.0,1598.8,27,,janeiro/2027
+Guarulhos,Bonsucesso,terreno,venda,1384.3,1150.0,1562.0,16,,janeiro/2027
+Guarulhos,Centro,terreno,venda,4663.2,3225.0,5722.7,67,,janeiro/2027
+Guarulhos,Chácara Cabuçu,terreno,venda,868.3,647.2,1058.3,6,,janeiro/2027
+Guarulhos,Chácara das Lavras,terreno,venda,550.0,406.7,765.8,8,,janeiro/2027
+Guarulhos,Cidade Aracilia,terreno,venda,908.3,782.2,1201.1,16,,janeiro/2027
+Guarulhos,Cidade Brasil,terreno,venda,3122.2,1496.4,3516.8,12,,janeiro/2027
+Guarulhos,Cidade Industrial Satélite de São Paulo,terreno,venda,1791.7,1685.6,2079.2,7,,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,terreno,venda,2119.9,1871.9,2408.6,13,,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,terreno,venda,1769.6,1708.4,2495.5,6,,janeiro/2027
+Guarulhos,Cidade Seródio,terreno,venda,1501.7,1366.5,1530.9,6,,janeiro/2027
+Guarulhos,Cidade Soberana,terreno,venda,999.2,884.6,1150.0,21,,janeiro/2027
+Guarulhos,Cidade Tupinambá,terreno,venda,705.6,696.7,2788.7,10,,janeiro/2027
+Guarulhos,Cocaia,terreno,venda,3861.0,2584.9,4000.0,5,,janeiro/2027
+Guarulhos,Cumbica,terreno,venda,1366.1,1200.0,1959.4,16,,janeiro/2027
+Guarulhos,Gopoúva,terreno,venda,2500.0,1914.2,3464.8,59,,janeiro/2027
+Guarulhos,Guarulhos,terreno,venda,1200.0,855.6,3333.3,5,,janeiro/2027
+Guarulhos,Jardim Acácio,terreno,venda,1381.9,1185.0,1596.0,6,,janeiro/2027
+Guarulhos,Jardim Álamo,terreno,venda,1208.3,1050.0,1220.8,6,,janeiro/2027
+Guarulhos,Jardim Almeida Prado,terreno,venda,1882.0,1840.0,2037.0,5,,janeiro/2027
+Guarulhos,Jardim Barbosa,terreno,venda,6666.7,4753.0,7050.4,7,,janeiro/2027
+Guarulhos,Jardim Bela Vista,terreno,venda,1925.9,1086.2,2170.3,23,,janeiro/2027
+Guarulhos,Jardim Bom Clima,terreno,venda,2600.0,2030.3,3779.2,19,,janeiro/2027
+Guarulhos,Jardim Brasil,terreno,venda,958.1,875.4,1216.1,8,,janeiro/2027
+Guarulhos,Jardim City,terreno,venda,1744.0,1597.2,2100.0,7,,janeiro/2027
+Guarulhos,Jardim Cocaia,terreno,venda,2067.2,1723.6,2222.2,9,,janeiro/2027
+Guarulhos,Jardim Cumbica,terreno,venda,1016.1,817.1,1475.5,12,,janeiro/2027
+Guarulhos,Jardim do Papai,terreno,venda,1166.7,964.6,1573.4,5,,janeiro/2027
+Guarulhos,Jardim do Triunfo,terreno,venda,1166.7,1000.0,1548.0,9,,janeiro/2027
+Guarulhos,Jardim Dourado,terreno,venda,1545.5,1311.2,2500.0,5,,janeiro/2027
+Guarulhos,Jardim Fátima,terreno,venda,1276.9,779.6,1440.0,5,,janeiro/2027
+Guarulhos,Jardim Fortaleza,terreno,venda,826.0,659.5,1117.2,18,,janeiro/2027
+Guarulhos,Jardim Guarulhos,terreno,venda,3750.0,3010.1,4250.0,9,,janeiro/2027
+Guarulhos,Jardim Lenize,terreno,venda,1247.1,1109.7,1469.2,18,,janeiro/2027
+Guarulhos,Jardim Maria Clara,terreno,venda,1019.6,846.2,1080.0,5,,janeiro/2027
+Guarulhos,Jardim Maria de Lourdes,terreno,venda,1167.2,928.8,1275.0,10,,janeiro/2027
+Guarulhos,Jardim Munira,terreno,venda,960.0,876.0,1070.0,5,,janeiro/2027
+Guarulhos,Jardim Novo Portugal,terreno,venda,1100.0,883.3,1229.5,10,,janeiro/2027
+Guarulhos,Jardim Ottawa,terreno,venda,1973.5,1520.0,2166.7,5,,janeiro/2027
+Guarulhos,Jardim Palmira,terreno,venda,1298.7,424.0,1428.6,5,,janeiro/2027
+Guarulhos,Jardim Paraíso,terreno,venda,1340.7,1258.0,1631.9,18,,janeiro/2027
+Guarulhos,Jardim Paraventi,terreno,venda,2400.0,2108.0,2666.9,7,,janeiro/2027
+Guarulhos,Jardim Pinhal,terreno,venda,3225.8,2560.0,3920.0,9,,janeiro/2027
+Guarulhos,Jardim Ponte Alta I,terreno,venda,1008.0,1000.0,1266.7,7,,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,terreno,venda,1900.8,1565.0,2199.2,23,,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,terreno,venda,1891.9,1767.2,2500.0,13,,janeiro/2027
+Guarulhos,Jardim Santa Bárbara,terreno,venda,1953.7,1301.8,2122.1,6,,janeiro/2027
+Guarulhos,Jardim Santa Cecília,terreno,venda,1880.0,1600.0,2160.0,13,,janeiro/2027
+Guarulhos,Jardim Santa Clara,terreno,venda,2364.7,2166.7,2501.3,12,,janeiro/2027
+Guarulhos,Jardim Santa Emilia,terreno,venda,1840.0,1535.7,2166.7,7,,janeiro/2027
+Guarulhos,Jardim Santa Mena,terreno,venda,2883.1,2325.0,3770.2,26,,janeiro/2027
+Guarulhos,Jardim Santo Expedito,terreno,venda,1775.1,1200.0,3639.2,13,,janeiro/2027
+Guarulhos,Jardim São Domingos,terreno,venda,1129.6,1009.1,2036.3,7,,janeiro/2027
+Guarulhos,Jardim São Geraldo,terreno,venda,2300.0,2300.0,2775.3,9,,janeiro/2027
+Guarulhos,Jardim São João,terreno,venda,1370.1,1142.9,1981.1,29,,janeiro/2027
+Guarulhos,Jardim São Jorge,terreno,venda,5023.9,3327.8,5348.0,6,,janeiro/2027
+Guarulhos,Jardim São Paulo,terreno,venda,2963.4,2719.2,4050.0,6,,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,terreno,venda,2223.5,1770.4,2500.0,24,,janeiro/2027
+Guarulhos,Jardim Vila Galvão,terreno,venda,2321.4,2138.9,2750.0,37,,janeiro/2027
+Guarulhos,Macedo,terreno,venda,3130.2,2666.4,3893.9,35,,janeiro/2027
+Guarulhos,Mikail II,terreno,venda,613.8,416.7,943.8,24,,janeiro/2027
+Guarulhos,Nova Carmela,terreno,venda,1542.9,1541.1,1600.0,5,,janeiro/2027
+Guarulhos,Parque Cecap,terreno,venda,2100.0,2097.9,4206.5,5,,janeiro/2027
+Guarulhos,Parque Continental,terreno,venda,1400.0,1296.3,1673.1,5,,janeiro/2027
+Guarulhos,Parque Continental I,terreno,venda,2396.0,1979.2,3534.6,7,,janeiro/2027
+Guarulhos,Parque Continental II,terreno,venda,1795.2,1470.4,2200.0,20,,janeiro/2027
+Guarulhos,Parque Flamengo,terreno,venda,2045.4,1784.4,2270.0,6,,janeiro/2027
+Guarulhos,Parque Jurema,terreno,venda,1867.7,1800.0,2400.0,5,,janeiro/2027
+Guarulhos,Parque Maria Helena,terreno,venda,638.3,569.1,1124.1,7,,janeiro/2027
+Guarulhos,Parque Primavera,terreno,venda,782.5,590.3,1062.7,10,,janeiro/2027
+Guarulhos,Parque Renato Maia,terreno,venda,2806.2,2191.2,3513.5,16,,janeiro/2027
+Guarulhos,Parque Residencial Bambi,terreno,venda,927.4,798.6,1055.6,10,,janeiro/2027
+Guarulhos,Parque Santo Antônio,terreno,venda,2348.3,1783.5,3017.4,16,,janeiro/2027
+Guarulhos,Parque Santos Dumont,terreno,venda,937.1,537.5,1170.0,10,,janeiro/2027
+Guarulhos,Parque São Miguel,terreno,venda,1166.7,900.0,1435.0,5,,janeiro/2027
+Guarulhos,Parque Uirapuru,terreno,venda,2600.0,2400.0,2800.0,5,,janeiro/2027
+Guarulhos,Picanco,terreno,venda,3350.9,2184.8,4344.0,14,,janeiro/2027
+Guarulhos,Pimentas,terreno,venda,807.7,756.0,1066.1,11,,janeiro/2027
+Guarulhos,Ponte Grande,terreno,venda,2791.6,2259.2,3981.2,16,,janeiro/2027
+Guarulhos,Portal dos Gramados,terreno,venda,1066.4,836.8,1284.4,8,,janeiro/2027
+Guarulhos,Recreio São Jorge,terreno,venda,524.6,277.2,925.0,18,,janeiro/2027
+Guarulhos,São João,terreno,venda,1048.6,904.3,1278.6,11,,janeiro/2027
+Guarulhos,Sítio São Francisco,terreno,venda,860.5,638.3,940.4,5,,janeiro/2027
+Guarulhos,Taboão,terreno,venda,2915.7,1849.1,3714.2,10,,janeiro/2027
+Guarulhos,Vila Augusta,terreno,venda,2633.3,2311.0,3807.2,48,,janeiro/2027
+Guarulhos,Vila Barros,terreno,venda,2414.1,1600.0,3037.8,8,,janeiro/2027
+Guarulhos,Vila Bremen,terreno,venda,1349.8,1099.8,1465.0,6,,janeiro/2027
+Guarulhos,Vila Carmela II,terreno,venda,1261.9,1143.7,1810.0,7,,janeiro/2027
+Guarulhos,Vila das Palmeiras,terreno,venda,4000.0,2650.0,4333.3,5,,janeiro/2027
+Guarulhos,Vila Endres,terreno,venda,2468.4,1931.0,3031.2,8,,janeiro/2027
+Guarulhos,Vila Fátima,terreno,venda,3000.0,1666.7,3853.6,9,,janeiro/2027
+Guarulhos,Vila Flórida,terreno,venda,3365.4,2159.1,3932.5,18,,janeiro/2027
+Guarulhos,Vila Galvão,terreno,venda,2884.6,1847.4,3890.0,63,,janeiro/2027
+Guarulhos,Vila Itapegica,terreno,venda,2263.2,1787.0,2760.1,7,,janeiro/2027
+Guarulhos,Vila Itapoan,terreno,venda,1766.7,1575.0,1851.0,12,,janeiro/2027
+Guarulhos,Vila Leonor,terreno,venda,3470.0,2750.3,3880.6,19,,janeiro/2027
+Guarulhos,Vila Milton,terreno,venda,2577.6,2465.9,3674.9,8,,janeiro/2027
+Guarulhos,Vila Moreira,terreno,venda,2460.6,2000.0,4000.0,13,,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,terreno,venda,1462.8,1052.2,1833.3,58,,janeiro/2027
+Guarulhos,Vila Nova Cumbica,terreno,venda,1696.6,1468.4,2557.5,7,,janeiro/2027
+Guarulhos,Vila Paulista,terreno,venda,2271.1,2150.0,2500.0,8,,janeiro/2027
+Guarulhos,Vila Progresso,terreno,venda,3428.6,2477.8,4387.8,11,,janeiro/2027
+Guarulhos,Vila Renata,terreno,venda,2817.6,2300.0,3536.1,6,,janeiro/2027
+Guarulhos,Vila Rica,terreno,venda,1080.0,823.5,1200.0,5,,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,terreno,venda,1345.2,1000.8,2346.5,16,,janeiro/2027
+Guarulhos,Vila Rosália,terreno,venda,3007.4,2018.1,4038.0,36,,janeiro/2027
+Guarulhos,Vila São Rafael,terreno,venda,1359.6,1199.0,1451.6,9,,janeiro/2027
+Guarulhos,Vila Silveira,terreno,venda,2682.9,1857.1,3303.2,9,,janeiro/2027
+Guarulhos,Vila Sorocabana,terreno,venda,3710.0,3556.1,3764.7,5,,janeiro/2027
+Guarulhos,Vila Tijuco,terreno,venda,2391.4,1981.8,2700.0,12,,janeiro/2027
+Guarulhos,Centro,sala,venda,12154.9,8879.9,14854.9,83,4.63,janeiro/2027
+Guarulhos,Centro,sala,aluguel,46.9,31.6,70.9,165,4.63,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,sala,venda,2321.4,2115.4,2461.5,5,16.65,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,sala,aluguel,32.2,28.9,40.0,14,16.65,janeiro/2027
+Guarulhos,Cidade Martins,sala,aluguel,35.0,31.0,36.1,5,,janeiro/2027
+Guarulhos,Cocaia,sala,aluguel,28.8,25.0,33.9,17,,janeiro/2027
+Guarulhos,Cumbica,sala,aluguel,23.8,17.9,32.1,6,,janeiro/2027
+Guarulhos,Gopoúva,sala,venda,9813.1,9257.6,11094.7,6,7.23,janeiro/2027
+Guarulhos,Gopoúva,sala,aluguel,59.1,37.3,70.9,32,7.23,janeiro/2027
+Guarulhos,Jardim Adriana,sala,aluguel,26.7,22.0,33.3,5,,janeiro/2027
+Guarulhos,Jardim Aida,sala,venda,8750.0,6666.7,10000.0,5,8.82,janeiro/2027
+Guarulhos,Jardim Aida,sala,aluguel,64.3,50.8,65.2,8,8.82,janeiro/2027
+Guarulhos,Jardim Bom Clima,sala,aluguel,42.9,30.5,51.0,11,,janeiro/2027
+Guarulhos,Jardim Cocaia,sala,aluguel,20.5,19.2,35.2,6,,janeiro/2027
+Guarulhos,Jardim Cumbica,sala,aluguel,32.5,30.1,81.1,6,,janeiro/2027
+Guarulhos,Jardim Flor da Montanha,sala,aluguel,50.0,44.5,52.5,7,,janeiro/2027
+Guarulhos,Jardim Guarulhos,sala,venda,7294.8,3500.0,14814.8,9,6.35,janeiro/2027
+Guarulhos,Jardim Guarulhos,sala,aluguel,38.6,30.1,65.7,7,6.35,janeiro/2027
+Guarulhos,Jardim Maia,sala,venda,12495.2,12194.2,18925.0,6,,janeiro/2027
+Guarulhos,Jardim Paraíso,sala,aluguel,38.3,15.9,49.7,8,,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,sala,aluguel,45.8,38.0,48.4,6,,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,sala,aluguel,44.1,34.3,48.0,13,,janeiro/2027
+Guarulhos,Jardim Santa Edwirges,sala,aluguel,25.0,21.4,35.7,7,,janeiro/2027
+Guarulhos,Jardim Santa Mena,sala,aluguel,56.7,43.9,76.9,29,,janeiro/2027
+Guarulhos,Jardim São Jorge,sala,aluguel,47.6,44.0,60.0,9,,janeiro/2027
+Guarulhos,Jardim São Paulo,sala,aluguel,31.3,15.3,46.4,10,,janeiro/2027
+Guarulhos,Jardim Tijuco,sala,venda,9393.9,8712.1,9735.0,7,,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,sala,aluguel,32.1,29.8,45.0,15,,janeiro/2027
+Guarulhos,Jardim Vila Galvão,sala,aluguel,27.1,23.1,32.4,24,,janeiro/2027
+Guarulhos,Jardim Zaira,sala,aluguel,57.1,54.5,62.2,6,,janeiro/2027
+Guarulhos,Lavras,sala,aluguel,33.0,30.0,34.7,7,,janeiro/2027
+Guarulhos,Macedo,sala,venda,8333.3,4598.0,12142.9,13,7.4,janeiro/2027
+Guarulhos,Macedo,sala,aluguel,51.4,38.0,79.0,29,7.4,janeiro/2027
+Guarulhos,Parque Renato Maia,sala,aluguel,51.6,36.4,73.6,15,,janeiro/2027
+Guarulhos,Picanco,sala,aluguel,52.4,39.4,62.6,26,,janeiro/2027
+Guarulhos,Ponte Grande,sala,aluguel,42.5,35.7,55.0,13,,janeiro/2027
+Guarulhos,Vila Augusta,sala,venda,7076.6,6999.2,8031.5,6,7.07,janeiro/2027
+Guarulhos,Vila Augusta,sala,aluguel,41.7,35.7,68.1,25,7.07,janeiro/2027
+Guarulhos,Vila Barros,sala,aluguel,29.7,27.1,34.2,8,,janeiro/2027
+Guarulhos,Vila das Palmeiras,sala,aluguel,59.2,31.9,65.7,8,,janeiro/2027
+Guarulhos,Vila Endres,sala,aluguel,50.0,44.5,51.4,8,,janeiro/2027
+Guarulhos,Vila Flórida,sala,aluguel,45.0,33.3,45.6,5,,janeiro/2027
+Guarulhos,Vila Galvão,sala,aluguel,40.7,28.7,60.0,40,,janeiro/2027
+Guarulhos,Vila Hulda,sala,aluguel,35.4,30.3,67.5,10,,janeiro/2027
+Guarulhos,Vila Itapegica,sala,aluguel,21.4,17.2,24.2,5,,janeiro/2027
+Guarulhos,Vila Moreira,sala,venda,13252.0,11384.8,14444.4,6,5.7,janeiro/2027
+Guarulhos,Vila Moreira,sala,aluguel,63.0,47.1,74.2,8,5.7,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,sala,aluguel,34.3,28.8,41.7,8,,janeiro/2027
+Guarulhos,Vila Pedro Moreira,sala,venda,10000.0,6623.7,12466.2,27,8.57,janeiro/2027
+Guarulhos,Vila Pedro Moreira,sala,aluguel,71.4,64.9,92.8,15,8.57,janeiro/2027
+Guarulhos,Vila Progresso,sala,venda,4299.5,4250.0,7567.5,5,15.07,janeiro/2027
+Guarulhos,Vila Progresso,sala,aluguel,54.0,32.9,64.4,14,15.07,janeiro/2027
+Guarulhos,Vila Rosália,sala,aluguel,54.3,33.8,59.1,7,,janeiro/2027
+Guarulhos,Aeroporto,galpao,aluguel,34.0,27.3,45.8,9,,janeiro/2027
+Guarulhos,Água Azul,galpao,venda,2428.6,2228.6,2650.0,9,9.59,janeiro/2027
+Guarulhos,Água Azul,galpao,aluguel,19.4,14.5,26.9,6,9.59,janeiro/2027
+Guarulhos,Água Chata,galpao,venda,3125.0,1875.0,4500.0,25,12.29,janeiro/2027
+Guarulhos,Água Chata,galpao,aluguel,32.0,25.0,40.0,67,12.29,janeiro/2027
+Guarulhos,Bonsucesso,galpao,venda,4058.8,3199.0,5228.6,32,8.81,janeiro/2027
+Guarulhos,Bonsucesso,galpao,aluguel,29.8,21.4,35.0,75,8.81,janeiro/2027
+Guarulhos,Centro,galpao,venda,5000.0,3793.1,7420.0,17,11.04,janeiro/2027
+Guarulhos,Centro,galpao,aluguel,46.0,33.0,52.0,30,11.04,janeiro/2027
+Guarulhos,Cidade Aracilia,galpao,venda,3289.0,2550.6,4156.1,32,10.91,janeiro/2027
+Guarulhos,Cidade Aracilia,galpao,aluguel,29.9,23.0,35.0,40,10.91,janeiro/2027
+Guarulhos,Cidade Brasil,galpao,aluguel,32.4,26.6,47.2,7,,janeiro/2027
+Guarulhos,Cidade Industrial Satélite de São Paulo,galpao,venda,3561.8,2778.5,5000.0,82,10.58,janeiro/2027
+Guarulhos,Cidade Industrial Satélite de São Paulo,galpao,aluguel,31.4,25.4,37.4,174,10.58,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,galpao,venda,5357.1,4301.8,6264.8,7,8.2,janeiro/2027
+Guarulhos,Cidade Jardim Cumbica,galpao,aluguel,36.6,30.3,43.4,40,8.2,janeiro/2027
+Guarulhos,Cidade Maia,galpao,aluguel,60.0,53.6,64.3,5,,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,galpao,venda,2830.0,2366.7,3739.7,20,6.95,janeiro/2027
+Guarulhos,Cidade Parque Alvorada,galpao,aluguel,16.4,14.4,17.7,6,6.95,janeiro/2027
+Guarulhos,Cidade Parque Brasília,galpao,venda,3974.4,3785.7,4027.4,9,,janeiro/2027
+Guarulhos,Cidade Parque São Luiz,galpao,venda,3000.0,2229.8,3479.5,13,9.8,janeiro/2027
+Guarulhos,Cidade Parque São Luiz,galpao,aluguel,24.5,21.0,27.1,10,9.8,janeiro/2027
+Guarulhos,Cidade Tupinambá,galpao,aluguel,31.5,25.7,45.8,6,,janeiro/2027
+Guarulhos,Conjunto Residencial Paes de Barros,galpao,venda,3920.8,3444.7,4859.8,21,9.64,janeiro/2027
+Guarulhos,Conjunto Residencial Paes de Barros,galpao,aluguel,31.5,29.3,35.5,19,9.64,janeiro/2027
+Guarulhos,Cumbica,galpao,venda,3371.9,2815.4,4315.9,48,12.1,janeiro/2027
+Guarulhos,Cumbica,galpao,aluguel,34.0,28.1,40.0,171,12.1,janeiro/2027
+Guarulhos,Gopoúva,galpao,venda,4137.5,2700.0,4156.9,5,11.02,janeiro/2027
+Guarulhos,Gopoúva,galpao,aluguel,38.0,35.5,41.5,19,11.02,janeiro/2027
+Guarulhos,Itapegica,galpao,venda,5584.6,5000.0,6212.7,10,,janeiro/2027
+Guarulhos,Jardim Adriana,galpao,aluguel,30.0,24.3,34.6,12,,janeiro/2027
+Guarulhos,Jardim Álamo,galpao,venda,5827.9,4182.1,5964.0,6,,janeiro/2027
+Guarulhos,Jardim Albertina,galpao,aluguel,33.1,9.3,48.0,9,,janeiro/2027
+Guarulhos,Jardim Arapongas,galpao,aluguel,37.0,36.1,37.8,12,,janeiro/2027
+Guarulhos,Jardim Bela Vista,galpao,venda,3448.0,2441.8,4499.3,24,6.44,janeiro/2027
+Guarulhos,Jardim Bela Vista,galpao,aluguel,18.5,15.8,27.9,16,6.44,janeiro/2027
+Guarulhos,Jardim Belvedere,galpao,aluguel,36.3,36.0,38.0,5,,janeiro/2027
+Guarulhos,Jardim Bom Clima,galpao,venda,3506.7,3256.5,4836.5,12,12.22,janeiro/2027
+Guarulhos,Jardim Bom Clima,galpao,aluguel,35.7,31.7,42.2,7,12.22,janeiro/2027
+Guarulhos,Jardim Cocaia,galpao,aluguel,38.9,34.4,40.0,6,,janeiro/2027
+Guarulhos,Jardim Cumbica,galpao,venda,3440.0,2467.3,4566.0,15,11.97,janeiro/2027
+Guarulhos,Jardim Cumbica,galpao,aluguel,34.3,27.0,38.1,31,11.97,janeiro/2027
+Guarulhos,Jardim da Mamãe,galpao,venda,1915.3,1767.9,2385.5,7,,janeiro/2027
+Guarulhos,Jardim das Nações,galpao,venda,2000.0,1516.9,2117.7,5,,janeiro/2027
+Guarulhos,Jardim Dourado,galpao,aluguel,34.1,25.3,37.7,7,,janeiro/2027
+Guarulhos,Jardim Fátima,galpao,venda,3932.6,3272.7,4761.9,25,8.39,janeiro/2027
+Guarulhos,Jardim Fátima,galpao,aluguel,27.5,21.3,40.9,43,8.39,janeiro/2027
+Guarulhos,Jardim Maria de Lourdes,galpao,aluguel,36.8,30.1,37.3,9,,janeiro/2027
+Guarulhos,Jardim Maria Dirce,galpao,venda,4077.3,3518.5,5320.0,14,11.33,janeiro/2027
+Guarulhos,Jardim Maria Dirce,galpao,aluguel,38.5,34.0,38.5,5,11.33,janeiro/2027
+Guarulhos,Jardim Nossa Senhora Aparecida,galpao,venda,3636.4,3200.0,3888.9,5,,janeiro/2027
+Guarulhos,Jardim Novo Portugal,galpao,aluguel,40.0,33.0,45.0,22,,janeiro/2027
+Guarulhos,Jardim Oliveira,galpao,aluguel,20.0,20.0,33.1,6,,janeiro/2027
+Guarulhos,Jardim Ottawa,galpao,aluguel,36.4,32.9,41.6,9,,janeiro/2027
+Guarulhos,Jardim Ponte Alta I,galpao,aluguel,18.0,17.6,20.0,5,,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,galpao,venda,3585.7,2900.4,5079.8,54,10.27,janeiro/2027
+Guarulhos,Jardim Presidente Dutra,galpao,aluguel,30.7,26.8,35.9,95,10.27,janeiro/2027
+Guarulhos,Jardim Rosa de Franca,galpao,aluguel,57.1,35.4,68.1,7,,janeiro/2027
+Guarulhos,Jardim Santa Cecília,galpao,venda,3898.7,3190.4,4385.7,8,,janeiro/2027
+Guarulhos,Jardim Santa Francisca,galpao,aluguel,50.0,41.0,53.8,5,,janeiro/2027
+Guarulhos,Jardim Santa Lídia,galpao,aluguel,35.0,34.7,35.0,5,,janeiro/2027
+Guarulhos,Jardim Santa Vicência,galpao,aluguel,34.0,32.9,45.0,9,,janeiro/2027
+Guarulhos,Jardim Santo Afonso,galpao,venda,3061.2,1976.3,4273.1,13,13.33,janeiro/2027
+Guarulhos,Jardim Santo Afonso,galpao,aluguel,34.0,24.2,36.2,24,13.33,janeiro/2027
+Guarulhos,Jardim São Domingos,galpao,venda,4750.0,4472.3,4916.7,7,6.77,janeiro/2027
+Guarulhos,Jardim São Domingos,galpao,aluguel,26.8,24.1,31.1,12,6.77,janeiro/2027
+Guarulhos,Jardim São Geraldo,galpao,venda,4200.0,3361.2,6071.4,6,10.06,janeiro/2027
+Guarulhos,Jardim São Geraldo,galpao,aluguel,35.2,25.4,48.2,10,10.06,janeiro/2027
+Guarulhos,Jardim São João,galpao,aluguel,33.3,26.7,37.5,5,,janeiro/2027
+Guarulhos,Jardim São Manoel,galpao,aluguel,40.0,24.8,48.3,5,,janeiro/2027
+Guarulhos,Jardim Silvia,galpao,venda,3000.0,2730.4,4777.1,5,,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,galpao,venda,3846.2,3800.0,5000.0,9,11.36,janeiro/2027
+Guarulhos,Jardim Tranqüilidade,galpao,aluguel,36.4,30.9,45.7,6,11.36,janeiro/2027
+Guarulhos,Jardim Vila Galvão,galpao,venda,4166.7,3854.0,5955.2,6,8.47,janeiro/2027
+Guarulhos,Jardim Vila Galvão,galpao,aluguel,29.4,27.2,30.8,10,8.47,janeiro/2027
+Guarulhos,Macedo,galpao,venda,4588.9,4104.2,8462.3,10,10.02,janeiro/2027
+Guarulhos,Macedo,galpao,aluguel,38.3,26.3,45.0,30,10.02,janeiro/2027
+Guarulhos,Mato das Cobras,galpao,aluguel,40.0,40.0,42.4,6,,janeiro/2027
+Guarulhos,Parque Cecap,galpao,aluguel,34.0,31.0,37.5,5,,janeiro/2027
+Guarulhos,Parque das Nações,galpao,venda,3250.9,2230.0,3705.4,8,9.78,janeiro/2027
+Guarulhos,Parque das Nações,galpao,aluguel,26.5,25.5,31.2,5,9.78,janeiro/2027
+Guarulhos,Parque Industrial Cumbica,galpao,aluguel,25.0,23.2,30.0,5,,janeiro/2027
+Guarulhos,Parque Industrial do Jardim São Geraldo,galpao,aluguel,49.9,34.4,55.0,16,,janeiro/2027
+Guarulhos,Parque Jurema,galpao,venda,3076.9,2114.6,3974.8,7,,janeiro/2027
+Guarulhos,Parque Primavera,galpao,aluguel,36.0,34.2,36.0,5,,janeiro/2027
+Guarulhos,Parque Renato Maia,galpao,aluguel,53.6,46.5,66.0,8,,janeiro/2027
+Guarulhos,Parque Santo Agostinho,galpao,venda,6484.7,5780.6,7566.5,6,4.81,janeiro/2027
+Guarulhos,Parque Santo Agostinho,galpao,aluguel,26.0,24.7,33.3,9,4.81,janeiro/2027
+Guarulhos,Picanco,galpao,aluguel,40.9,25.9,53.2,10,,janeiro/2027
+Guarulhos,Pimentas,galpao,aluguel,33.0,30.0,39.4,7,,janeiro/2027
+Guarulhos,Ponte Grande,galpao,venda,4738.2,3315.6,5168.2,16,6.48,janeiro/2027
+Guarulhos,Ponte Grande,galpao,aluguel,25.6,18.2,40.2,11,6.48,janeiro/2027
+Guarulhos,Residencial Parque Cumbica,galpao,aluguel,33.3,33.0,38.0,17,,janeiro/2027
+Guarulhos,Taboão,galpao,aluguel,34.0,21.9,42.1,10,,janeiro/2027
+Guarulhos,Vila Aeroporto,galpao,aluguel,36.2,30.0,42.9,21,,janeiro/2027
+Guarulhos,Vila Antonieta,galpao,aluguel,36.5,34.3,43.8,5,,janeiro/2027
+Guarulhos,Vila Augusta,galpao,venda,5875.8,4000.0,6875.0,21,7.92,janeiro/2027
+Guarulhos,Vila Augusta,galpao,aluguel,38.8,30.1,51.9,30,7.92,janeiro/2027
+Guarulhos,Vila Barros,galpao,venda,3909.1,3400.0,5160.0,9,9.21,janeiro/2027
+Guarulhos,Vila Barros,galpao,aluguel,30.0,25.7,47.5,7,9.21,janeiro/2027
+Guarulhos,Vila Carmela I,galpao,aluguel,38.0,36.4,40.0,5,,janeiro/2027
+Guarulhos,Vila das Palmeiras,galpao,venda,7423.7,5247.5,9714.3,6,5.72,janeiro/2027
+Guarulhos,Vila das Palmeiras,galpao,aluguel,35.4,31.8,50.0,9,5.72,janeiro/2027
+Guarulhos,Vila Endres,galpao,venda,5332.3,4609.0,5748.2,16,9.0,janeiro/2027
+Guarulhos,Vila Endres,galpao,aluguel,40.0,36.2,53.9,43,9.0,janeiro/2027
+Guarulhos,Vila Flórida,galpao,venda,5769.2,5193.8,6979.2,5,,janeiro/2027
+Guarulhos,Vila Galvão,galpao,venda,3691.3,3200.0,4166.7,9,11.48,janeiro/2027
+Guarulhos,Vila Galvão,galpao,aluguel,35.3,28.2,44.4,29,11.48,janeiro/2027
+Guarulhos,Vila Hulda,galpao,aluguel,46.2,44.4,54.1,5,,janeiro/2027
+Guarulhos,Vila Itapegica,galpao,aluguel,23.9,21.2,33.6,7,,janeiro/2027
+Guarulhos,Vila Leda,galpao,aluguel,35.5,34.2,37.4,6,,janeiro/2027
+Guarulhos,Vila Leonor,galpao,venda,6153.8,5601.7,8000.0,7,7.51,janeiro/2027
+Guarulhos,Vila Leonor,galpao,aluguel,38.5,30.2,42.0,9,7.51,janeiro/2027
+Guarulhos,Vila Miriam,galpao,aluguel,27.0,26.0,45.0,7,,janeiro/2027
+Guarulhos,Vila Nossa Senhora de Fátima,galpao,venda,3681.2,2742.9,4703.7,5,,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,galpao,venda,4500.0,3052.1,6093.8,16,8.0,janeiro/2027
+Guarulhos,Vila Nova Bonsucesso,galpao,aluguel,30.0,24.8,34.2,95,8.0,janeiro/2027
+Guarulhos,Vila Nova Cumbica,galpao,venda,3304.6,2604.2,4232.8,14,9.91,janeiro/2027
+Guarulhos,Vila Nova Cumbica,galpao,aluguel,27.3,22.9,33.3,25,9.91,janeiro/2027
+Guarulhos,Vila Paraíso,galpao,venda,2661.4,2205.9,2877.1,9,11.41,janeiro/2027
+Guarulhos,Vila Paraíso,galpao,aluguel,25.3,23.4,29.3,10,11.41,janeiro/2027
+Guarulhos,Vila Pedro Moreira,galpao,aluguel,34.1,32.6,36.6,5,,janeiro/2027
+Guarulhos,Vila Renata,galpao,aluguel,50.0,21.9,50.0,5,,janeiro/2027
+Guarulhos,Vila Rio de Janeiro,galpao,aluguel,54.5,44.0,56.0,5,,janeiro/2027
+Guarulhos,Vila Rosália,galpao,venda,2941.0,2783.0,3136.4,6,,janeiro/2027
+Guarulhos,Vila São João,galpao,aluguel,38.8,23.1,42.7,6,,janeiro/2027
+Guarulhos,Vila São Rafael,galpao,venda,2625.0,2120.0,2785.7,13,14.49,janeiro/2027
+Guarulhos,Vila São Rafael,galpao,aluguel,31.7,20.8,43.5,20,14.49,janeiro/2027
+Guarulhos,Vila Venditti,galpao,venda,2917.9,2250.3,3474.6,6,,janeiro/2027

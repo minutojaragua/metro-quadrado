@@ -1,0 +1,38 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Aquiraz,Aquiraz,casa,venda,5053.2,3392.9,7038.8,13,,janeiro/2027
+Aquiraz,Barro Preto,casa,venda,1560.0,1363.6,2296.7,5,,janeiro/2027
+Aquiraz,Centro,casa,venda,3494.3,2979.8,4368.8,14,,janeiro/2027
+Aquiraz,Chácara da Prainha,casa,venda,3414.6,3123.8,3804.3,9,,janeiro/2027
+Aquiraz,Divineia,casa,venda,4383.0,3339.3,4660.9,6,,janeiro/2027
+Aquiraz,Jacunda,casa,venda,5885.1,5103.2,6685.1,30,,janeiro/2027
+Aquiraz,Loteamento Sol Nascente,casa,venda,3388.3,3225.8,3533.3,9,,janeiro/2027
+Aquiraz,Patacas,casa,venda,2769.2,2116.3,3333.3,5,,janeiro/2027
+Aquiraz,Porto das Dunas,casa,venda,5055.1,4085.6,7416.6,66,,janeiro/2027
+Aquiraz,Praia do Presídio,casa,venda,1700.0,1508.4,2333.3,9,,janeiro/2027
+Aquiraz,Prainha,casa,venda,3846.5,2771.2,5985.9,6,,janeiro/2027
+Aquiraz,Tapera,casa,venda,3154.8,1611.1,3998.8,5,,janeiro/2027
+Aquiraz,Vila Terra Brasilis,casa,venda,6584.0,5977.9,7398.7,12,,janeiro/2027
+Aquiraz,Aquiraz,apartamento,venda,11647.6,10226.1,12712.6,29,,janeiro/2027
+Aquiraz,Aquiraz Riviera,apartamento,venda,11621.4,10837.4,12992.9,21,,janeiro/2027
+Aquiraz,Centro,apartamento,venda,12712.6,10138.9,13343.6,13,,janeiro/2027
+Aquiraz,Japao,apartamento,venda,12400.6,11758.5,12862.5,9,,janeiro/2027
+Aquiraz,Loteamento Parque das Fontes,apartamento,venda,11144.2,8476.2,14149.2,8,,janeiro/2027
+Aquiraz,Porta das Dunas,apartamento,venda,14655.4,12994.8,18243.7,8,,janeiro/2027
+Aquiraz,Porto das Dunas,apartamento,venda,10805.2,7988.8,14984.2,258,5.63,janeiro/2027
+Aquiraz,Porto das Dunas,apartamento,aluguel,50.7,36.9,59.7,14,5.63,janeiro/2027
+Aquiraz,Praia do Japão,apartamento,venda,11538.5,10347.9,12769.2,11,,janeiro/2027
+Aquiraz,Prainha,apartamento,venda,10448.2,6228.6,14989.2,10,,janeiro/2027
+Aquiraz,Tapera,apartamento,venda,11656.4,9321.2,12483.5,15,,janeiro/2027
+Aquiraz,Aquiraz,terreno,venda,666.7,332.4,945.7,15,,janeiro/2027
+Aquiraz,Camará,terreno,venda,405.6,218.6,450.0,19,,janeiro/2027
+Aquiraz,Centro,terreno,venda,681.8,625.0,833.3,13,,janeiro/2027
+Aquiraz,Divineia,terreno,venda,850.0,625.6,850.0,5,,janeiro/2027
+Aquiraz,Jacunda,terreno,venda,928.6,788.2,1100.0,83,,janeiro/2027
+Aquiraz,Loteamento Novo,terreno,venda,570.9,401.9,1095.5,8,,janeiro/2027
+Aquiraz,Loteamento Rio Mar,terreno,venda,925.0,900.0,950.0,6,,janeiro/2027
+Aquiraz,Lt dos Bandeirantes,terreno,venda,750.0,750.0,750.0,7,,janeiro/2027
+Aquiraz,Lt Plan Novo,terreno,venda,1218.5,1126.2,1331.2,9,,janeiro/2027
+Aquiraz,Patacas,terreno,venda,184.8,92.3,403.3,7,,janeiro/2027
+Aquiraz,Porto das Dunas,terreno,venda,444.4,299.8,719.7,26,,janeiro/2027
+Aquiraz,Tapera,terreno,venda,720.0,100.8,808.1,5,,janeiro/2027
+Aquiraz,Vila Terra Brasilis,terreno,venda,695.0,632.9,878.7,58,,janeiro/2027

@@ -1,0 +1,155 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Criciúma,Ana Maria,apartamento,venda,4844.7,4160.4,5568.4,29,,janeiro/2027
+Criciúma,Argentina,apartamento,venda,4494.9,4035.0,5624.1,24,,janeiro/2027
+Criciúma,Bosque do Repouso,apartamento,aluguel,31.2,29.0,35.5,12,,janeiro/2027
+Criciúma,Brasília,apartamento,venda,6016.1,4935.3,7749.0,16,,janeiro/2027
+Criciúma,Ceará,apartamento,venda,5375.0,4625.1,6776.2,19,,janeiro/2027
+Criciúma,Centro,apartamento,venda,7108.6,5246.9,9407.1,845,5.62,janeiro/2027
+Criciúma,Centro,apartamento,aluguel,33.3,27.2,37.9,38,5.62,janeiro/2027
+Criciúma,Comerciário,apartamento,venda,5686.0,4732.2,7430.0,210,6.65,janeiro/2027
+Criciúma,Comerciário,apartamento,aluguel,31.5,25.8,37.2,7,6.65,janeiro/2027
+Criciúma,Cruzeiro do Sul,apartamento,venda,9455.0,6666.7,11982.8,65,,janeiro/2027
+Criciúma,Dos Imigrantes,apartamento,venda,5386.9,4932.4,6142.4,16,,janeiro/2027
+Criciúma,Linha Batista,apartamento,venda,4628.9,4410.1,4981.1,11,,janeiro/2027
+Criciúma,Maria Céu,apartamento,venda,4089.6,3711.8,4699.6,7,,janeiro/2027
+Criciúma,Michel,apartamento,venda,7303.9,5851.7,8992.1,158,,janeiro/2027
+Criciúma,Milanese,apartamento,venda,4542.2,3571.4,5064.8,5,,janeiro/2027
+Criciúma,Mina do Mato,apartamento,venda,5195.9,4605.1,6250.0,18,,janeiro/2027
+Criciúma,Mina União,apartamento,venda,4583.7,4172.0,5121.2,18,6.7,janeiro/2027
+Criciúma,Mina União,apartamento,aluguel,25.6,24.4,27.9,5,6.7,janeiro/2027
+Criciúma,Monte Castelo,apartamento,venda,3700.0,3606.6,4056.6,5,,janeiro/2027
+Criciúma,Nossa Senhora da Salete,apartamento,venda,4969.1,4735.6,5177.6,6,,janeiro/2027
+Criciúma,Operária Nova,apartamento,venda,3666.7,3261.9,4945.9,11,,janeiro/2027
+Criciúma,Pinheirinho,apartamento,venda,5190.7,4575.2,6277.5,40,,janeiro/2027
+Criciúma,Pio Corrêa,apartamento,venda,7321.6,5650.8,9391.9,84,,janeiro/2027
+Criciúma,Primeira Linha,apartamento,venda,4889.2,4332.7,5753.7,8,,janeiro/2027
+Criciúma,Próspera,apartamento,venda,6923.1,6274.1,8748.9,59,,janeiro/2027
+Criciúma,Quarta Linha,apartamento,venda,3315.9,2117.7,3896.9,8,,janeiro/2027
+Criciúma,Rio Maina,apartamento,venda,6181.4,4908.5,6945.6,38,,janeiro/2027
+Criciúma,Santa Augusta,apartamento,venda,4756.1,4302.2,5418.0,15,6.46,janeiro/2027
+Criciúma,Santa Augusta,apartamento,aluguel,25.6,23.9,31.9,7,6.46,janeiro/2027
+Criciúma,Santa Bárbara,apartamento,venda,6870.3,5172.2,8287.2,104,,janeiro/2027
+Criciúma,Santa Catarina,apartamento,venda,7067.7,6102.0,8437.3,39,,janeiro/2027
+Criciúma,Santa Luzia,apartamento,venda,4166.7,3694.9,4485.0,11,,janeiro/2027
+Criciúma,Santo Antônio,apartamento,venda,5283.5,4507.5,6159.8,34,5.68,janeiro/2027
+Criciúma,Santo Antônio,apartamento,aluguel,25.0,24.0,28.3,5,5.68,janeiro/2027
+Criciúma,São Cristóvão,apartamento,venda,6749.2,5349.1,7967.7,42,,janeiro/2027
+Criciúma,São Francisco,apartamento,venda,5368.5,4671.4,6148.9,19,6.95,janeiro/2027
+Criciúma,São Francisco,apartamento,aluguel,31.1,26.0,36.7,9,6.95,janeiro/2027
+Criciúma,São João,apartamento,venda,4674.9,3967.0,5296.6,20,,janeiro/2027
+Criciúma,São Luiz,apartamento,venda,5476.5,4697.8,6447.6,58,6.66,janeiro/2027
+Criciúma,São Luiz,apartamento,aluguel,30.4,29.2,31.5,6,6.66,janeiro/2027
+Criciúma,Universitário,apartamento,venda,5249.6,4524.7,6097.6,13,7.09,janeiro/2027
+Criciúma,Universitário,apartamento,aluguel,31.0,27.6,37.9,8,7.09,janeiro/2027
+Criciúma,Vera Cruz,apartamento,venda,6584.9,5428.1,8369.9,50,,janeiro/2027
+Criciúma,Vila Floresta II,apartamento,venda,5112.8,4950.9,5858.2,15,,janeiro/2027
+Criciúma,Vila Francesa,apartamento,venda,5118.3,4617.2,5648.8,6,,janeiro/2027
+Criciúma,Ana Maria,casa,venda,2844.0,1733.3,3778.9,29,,janeiro/2027
+Criciúma,Archimedes Naspolini,casa,venda,4893.9,4119.9,5134.0,18,,janeiro/2027
+Criciúma,Argentina,casa,venda,4347.8,1815.3,8044.8,15,,janeiro/2027
+Criciúma,Bosque do Repouso,casa,venda,8084.9,5337.8,9254.6,18,,janeiro/2027
+Criciúma,Brasília,casa,venda,2633.3,1409.0,3824.1,11,,janeiro/2027
+Criciúma,Ceará,casa,venda,4286.2,2808.2,5259.6,15,,janeiro/2027
+Criciúma,Centro,casa,venda,4767.9,2873.8,5618.7,31,6.02,janeiro/2027
+Criciúma,Centro,casa,aluguel,23.9,23.5,30.9,5,6.02,janeiro/2027
+Criciúma,Cidade Mineira Nova,casa,venda,3459.7,3062.5,4666.7,9,,janeiro/2027
+Criciúma,Cidade Mineira Velha,casa,venda,2410.8,2143.4,2982.5,5,,janeiro/2027
+Criciúma,Comerciário,casa,venda,4259.3,3008.0,4750.0,21,,janeiro/2027
+Criciúma,Cristo Redentor,casa,venda,2400.0,1606.1,2825.0,5,,janeiro/2027
+Criciúma,Cruzeiro do Sul,casa,venda,3666.7,3303.6,5022.2,16,,janeiro/2027
+Criciúma,Demboski,casa,venda,3600.8,3232.9,3855.2,6,,janeiro/2027
+Criciúma,Fábio Silva,casa,venda,3174.6,1502.7,4926.9,13,,janeiro/2027
+Criciúma,Jardim Angélica,casa,venda,4299.6,3333.3,6557.2,24,,janeiro/2027
+Criciúma,Jardim Maristela,casa,venda,4620.3,3122.3,5463.6,23,,janeiro/2027
+Criciúma,Laranjinha,casa,venda,4153.1,3469.5,4980.4,22,,janeiro/2027
+Criciúma,Linha Batista,casa,venda,5028.3,3717.2,6090.3,20,,janeiro/2027
+Criciúma,Maria Céu,casa,venda,3848.8,2355.0,4207.5,10,,janeiro/2027
+Criciúma,Metropol,casa,venda,3182.3,2541.7,3839.8,10,,janeiro/2027
+Criciúma,Michel,casa,venda,4181.2,3470.5,5714.3,23,,janeiro/2027
+Criciúma,Milanese,casa,venda,2547.2,1798.7,3735.7,8,,janeiro/2027
+Criciúma,Mina Brasil,casa,venda,4326.3,3145.5,6660.0,31,,janeiro/2027
+Criciúma,Mina do Mato,casa,venda,3888.9,2964.1,5250.0,33,,janeiro/2027
+Criciúma,Mina União,casa,venda,4361.1,4137.3,4869.7,8,,janeiro/2027
+Criciúma,Monte Castelo,casa,venda,3597.8,1720.7,5202.4,10,,janeiro/2027
+Criciúma,Nossa Senhora da Salete,casa,venda,3987.9,3219.7,5008.7,18,,janeiro/2027
+Criciúma,Operária Nova,casa,venda,3634.1,2240.0,4647.4,13,,janeiro/2027
+Criciúma,Pinheirinho,casa,venda,3636.4,2443.0,5697.9,35,,janeiro/2027
+Criciúma,Pio Corrêa,casa,venda,6822.1,4497.6,8297.1,35,,janeiro/2027
+Criciúma,Primeira Linha,casa,venda,7880.4,5940.8,8927.4,46,,janeiro/2027
+Criciúma,Próspera,casa,venda,4062.5,1888.9,5000.0,37,,janeiro/2027
+Criciúma,Quarta Linha,casa,venda,3401.5,1752.2,4185.2,17,,janeiro/2027
+Criciúma,Rio Maina,casa,venda,3468.8,2977.9,5280.6,22,,janeiro/2027
+Criciúma,Santa Augusta,casa,venda,4240.0,1833.3,5544.4,13,,janeiro/2027
+Criciúma,Santa Bárbara,casa,venda,3077.9,1707.7,5603.1,27,,janeiro/2027
+Criciúma,Santa Catarina,casa,venda,5503.7,4708.1,7037.5,21,,janeiro/2027
+Criciúma,Santa Luzia,casa,venda,3217.8,1740.5,3969.5,19,,janeiro/2027
+Criciúma,Santo Antônio,casa,venda,3591.5,2609.8,5909.1,33,,janeiro/2027
+Criciúma,São Cristóvão,casa,venda,4081.6,2470.6,5712.2,11,,janeiro/2027
+Criciúma,São Defende,casa,venda,5085.4,3285.5,5500.0,18,,janeiro/2027
+Criciúma,São Luiz,casa,venda,3945.0,3367.9,5062.1,18,,janeiro/2027
+Criciúma,São Sebastião,casa,venda,2524.8,1500.9,4645.6,16,,janeiro/2027
+Criciúma,São Simão,casa,venda,8601.3,4988.6,10414.2,30,,janeiro/2027
+Criciúma,Universitário,casa,venda,4155.7,1690.8,5459.2,8,,janeiro/2027
+Criciúma,Vera Cruz,casa,venda,3875.9,3040.3,4575.0,12,,janeiro/2027
+Criciúma,Vila Floresta,casa,venda,5095.5,2725.0,6858.6,12,,janeiro/2027
+Criciúma,Vila Floresta II,casa,venda,4622.1,3880.6,4955.1,7,,janeiro/2027
+Criciúma,Vila Isabel,casa,venda,4214.3,2536.6,5465.4,15,,janeiro/2027
+Criciúma,Vila Manaus,casa,venda,1978.8,1800.0,4040.4,5,,janeiro/2027
+Criciúma,Vila Nova Esperança,casa,venda,4827.6,2109.8,6119.2,7,,janeiro/2027
+Criciúma,Vila São José,casa,venda,4910.7,4583.3,4910.7,5,,janeiro/2027
+Criciúma,Vila Zuleima,casa,venda,2099.1,1893.3,3062.5,6,,janeiro/2027
+Criciúma,Ana Maria,terreno,venda,673.1,528.8,777.1,6,,janeiro/2027
+Criciúma,Archimedes Naspolini,terreno,venda,452.1,384.8,532.6,29,,janeiro/2027
+Criciúma,Argentina,terreno,venda,596.7,478.8,640.6,38,,janeiro/2027
+Criciúma,Arquimedes Naspolini,terreno,venda,389.2,388.9,433.3,5,,janeiro/2027
+Criciúma,Bosque do Repouso,terreno,venda,553.2,506.5,630.6,19,,janeiro/2027
+Criciúma,Brasília,terreno,venda,502.9,438.6,588.9,13,,janeiro/2027
+Criciúma,Buenos Aires,terreno,venda,319.3,312.3,369.2,6,,janeiro/2027
+Criciúma,Centro,terreno,venda,1232.8,899.0,1442.8,10,,janeiro/2027
+Criciúma,Coloninha Zilli,terreno,venda,474.2,430.4,661.2,17,,janeiro/2027
+Criciúma,Comerciário,terreno,venda,877.9,841.3,934.1,9,,janeiro/2027
+Criciúma,Cruzeiro do Sul,terreno,venda,1442.3,1133.2,1538.6,11,,janeiro/2027
+Criciúma,Demboski,terreno,venda,422.7,155.6,587.1,6,,janeiro/2027
+Criciúma,Jardim Angélica,terreno,venda,604.2,502.4,744.1,19,,janeiro/2027
+Criciúma,Jardim das Paineiras,terreno,venda,517.2,336.3,597.7,8,,janeiro/2027
+Criciúma,Jardim Maristela,terreno,venda,651.3,622.3,814.4,6,,janeiro/2027
+Criciúma,Laranjinha,terreno,venda,256.1,208.0,367.9,27,,janeiro/2027
+Criciúma,Linha Anta,terreno,venda,273.4,245.6,298.3,16,,janeiro/2027
+Criciúma,Linha Batista,terreno,venda,315.6,284.7,369.7,20,,janeiro/2027
+Criciúma,Maria Céu,terreno,venda,402.0,368.1,713.0,14,,janeiro/2027
+Criciúma,Metropol,terreno,venda,159.3,142.4,193.4,5,,janeiro/2027
+Criciúma,Michel,terreno,venda,1294.1,781.7,1324.2,5,,janeiro/2027
+Criciúma,Milanese,terreno,venda,359.9,200.7,425.3,6,,janeiro/2027
+Criciúma,Mina Brasil,terreno,venda,1031.2,979.3,1197.2,14,,janeiro/2027
+Criciúma,Mina do Mato,terreno,venda,458.2,408.3,560.8,31,,janeiro/2027
+Criciúma,Morro Estevão,terreno,venda,214.6,106.2,323.7,6,,janeiro/2027
+Criciúma,Naspolini,terreno,venda,559.9,438.4,784.7,8,,janeiro/2027
+Criciúma,Nossa Senhora da Salete,terreno,venda,686.7,569.3,789.2,6,,janeiro/2027
+Criciúma,Operária Nova,terreno,venda,748.7,474.9,823.0,10,,janeiro/2027
+Criciúma,Pinheirinho,terreno,venda,511.0,463.4,687.2,19,,janeiro/2027
+Criciúma,Pio Corrêa,terreno,venda,1031.0,932.3,1087.1,10,,janeiro/2027
+Criciúma,Primeira Linha,terreno,venda,565.3,419.5,777.1,95,,janeiro/2027
+Criciúma,Primeira Linha Pontilhão,terreno,venda,394.4,361.4,412.3,7,,janeiro/2027
+Criciúma,Próspera,terreno,venda,957.4,828.3,1212.2,18,,janeiro/2027
+Criciúma,Quarta Linha,terreno,venda,319.4,297.8,399.4,27,,janeiro/2027
+Criciúma,Recanto Verde,terreno,venda,362.3,295.0,401.1,7,,janeiro/2027
+Criciúma,Rio Maina,terreno,venda,414.3,380.7,451.5,24,,janeiro/2027
+Criciúma,Sangão,terreno,venda,302.4,273.6,330.1,20,,janeiro/2027
+Criciúma,Santa Bárbara,terreno,venda,1331.7,1231.5,1428.8,5,,janeiro/2027
+Criciúma,Santa Luzia,terreno,venda,364.6,343.6,443.2,17,,janeiro/2027
+Criciúma,Santo Antônio,terreno,venda,513.0,437.3,600.1,21,,janeiro/2027
+Criciúma,São Defende,terreno,venda,300.6,267.4,367.4,35,,janeiro/2027
+Criciúma,São João,terreno,venda,433.6,366.3,870.3,5,,janeiro/2027
+Criciúma,São Luiz,terreno,venda,652.4,527.9,718.9,16,,janeiro/2027
+Criciúma,São Sebastião,terreno,venda,384.4,314.6,407.1,8,,janeiro/2027
+Criciúma,São Simão,terreno,venda,873.4,566.1,1145.2,63,,janeiro/2027
+Criciúma,Verdinho,terreno,venda,65.9,47.1,193.2,6,,janeiro/2027
+Criciúma,Vila Floresta,terreno,venda,426.5,393.7,483.3,8,,janeiro/2027
+Criciúma,Vila Floresta II,terreno,venda,381.6,370.4,430.6,9,,janeiro/2027
+Criciúma,Vila Isabel,terreno,venda,494.5,449.0,515.3,5,,janeiro/2027
+Criciúma,Vila Macarini,terreno,venda,381.8,368.0,390.6,5,,janeiro/2027
+Criciúma,Vila Nova Esperança,terreno,venda,314.6,261.8,377.3,18,,janeiro/2027
+Criciúma,Argentina,sala,venda,6270.2,6037.2,6444.4,5,,janeiro/2027
+Criciúma,Centro,sala,venda,8436.2,5701.3,12262.4,70,4.82,janeiro/2027
+Criciúma,Centro,sala,aluguel,33.9,30.5,36.0,10,4.82,janeiro/2027
+Criciúma,Próspera,sala,venda,8312.2,6176.2,11077.5,5,,janeiro/2027

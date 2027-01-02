@@ -1,0 +1,52 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Lages,Centro,apartamento,venda,6282.2,4508.8,8247.9,76,,janeiro/2027
+Lages,Coral,apartamento,venda,7050.9,6073.0,7995.2,26,,janeiro/2027
+Lages,Gethal,apartamento,venda,4078.6,3987.5,5135.4,5,,janeiro/2027
+Lages,Imóveis,apartamento,venda,6821.3,6505.9,8288.5,5,,janeiro/2027
+Lages,Petrópolis,apartamento,venda,8263.8,6504.2,9066.6,12,,janeiro/2027
+Lages,Promorar,apartamento,venda,2232.1,1657.0,2711.0,5,,janeiro/2027
+Lages,Sagrado Coração de Jesus,apartamento,venda,6289.8,4509.6,7497.2,8,,janeiro/2027
+Lages,São Cristóvão,apartamento,venda,7347.1,6531.1,8123.5,22,,janeiro/2027
+Lages,Universitário,apartamento,venda,6538.5,5169.8,7561.0,5,,janeiro/2027
+Lages,Beatriz,casa,venda,2852.4,2327.3,4023.3,6,,janeiro/2027
+Lages,Brusque,casa,venda,4000.0,3650.8,4233.1,9,,janeiro/2027
+Lages,Caravágio,casa,venda,4179.4,2995.5,6801.3,6,,janeiro/2027
+Lages,Centro,casa,venda,4569.9,3601.4,5294.1,35,,janeiro/2027
+Lages,Chapada,casa,venda,4642.5,4023.0,5508.3,12,,janeiro/2027
+Lages,Conta Dinheiro,casa,venda,3525.6,3196.0,4586.8,5,,janeiro/2027
+Lages,Copacabana,casa,venda,3863.6,3125.6,4619.2,23,,janeiro/2027
+Lages,Coral,casa,venda,5426.5,4477.2,6557.8,12,,janeiro/2027
+Lages,Frei Rogério,casa,venda,4131.8,3562.9,5093.9,8,,janeiro/2027
+Lages,Gethal,casa,venda,3203.9,1875.0,3506.5,5,,janeiro/2027
+Lages,Guarujá,casa,venda,4659.1,3649.7,5223.4,23,,janeiro/2027
+Lages,Imóveis,casa,venda,3137.6,3072.6,4322.5,9,,janeiro/2027
+Lages,Jardim Panorâmico,casa,venda,4200.0,2635.7,5357.1,11,,janeiro/2027
+Lages,Penha,casa,venda,4028.3,3848.8,5236.6,7,,janeiro/2027
+Lages,Petrópolis,casa,venda,3155.8,2500.0,3271.0,5,,janeiro/2027
+Lages,Popular,casa,venda,3498.4,2897.9,4558.4,10,,janeiro/2027
+Lages,Sagrado Coração de Jesus,casa,venda,4959.4,3449.3,5718.0,22,,janeiro/2027
+Lages,Santa Catarina,casa,venda,3435.7,2363.5,4290.4,7,,janeiro/2027
+Lages,Santa Helena,casa,venda,3305.1,2705.9,5710.7,9,,janeiro/2027
+Lages,São Cristóvão,casa,venda,3612.6,2557.3,4923.3,8,,janeiro/2027
+Lages,Universitário,casa,venda,3552.0,2116.7,5002.6,11,,janeiro/2027
+Lages,Verdes Campos,casa,venda,4134.1,3873.6,4383.8,6,,janeiro/2027
+Lages,Vila Maria,casa,venda,4583.7,4319.4,5660.8,7,,janeiro/2027
+Lages,Vila Nova,casa,venda,2923.9,2132.0,4351.5,12,,janeiro/2027
+Lages,Boqueirão,terreno,venda,638.9,585.0,715.7,5,,janeiro/2027
+Lages,Centro,terreno,venda,1291.4,760.6,1605.7,13,,janeiro/2027
+Lages,Chapada,terreno,venda,472.2,387.8,569.0,31,,janeiro/2027
+Lages,Conta Dinheiro,terreno,venda,1064.8,802.3,1276.1,6,,janeiro/2027
+Lages,Copacabana,terreno,venda,1067.4,883.3,1145.8,9,,janeiro/2027
+Lages,Frei Rogério,terreno,venda,777.8,731.0,944.4,11,,janeiro/2027
+Lages,Guarujá,terreno,venda,472.2,418.9,540.5,19,,janeiro/2027
+Lages,Jardim das Camélias,terreno,venda,283.3,252.3,300.0,7,,janeiro/2027
+Lages,Jardim Panorâmico,terreno,venda,590.5,498.7,666.7,10,,janeiro/2027
+Lages,Morro do Posto,terreno,venda,491.8,450.6,525.1,7,,janeiro/2027
+Lages,Penha,terreno,venda,381.2,373.4,513.9,6,,janeiro/2027
+Lages,Petrópolis,terreno,venda,625.0,552.1,650.0,5,,janeiro/2027
+Lages,Sagrado Coração de Jesus,terreno,venda,1302.1,1088.5,1409.7,7,,janeiro/2027
+Lages,Tributo,terreno,venda,406.2,345.2,450.0,13,,janeiro/2027
+Lages,Vila Maria,terreno,venda,398.2,344.4,427.1,8,,janeiro/2027
+Lages,Vila Mariza,terreno,venda,589.8,486.1,716.0,6,,janeiro/2027
+Lages,Centro,sala,venda,4259.6,4003.4,4719.1,8,11.97,janeiro/2027
+Lages,Centro,sala,aluguel,42.5,31.1,61.1,29,11.97,janeiro/2027

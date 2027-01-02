@@ -1,0 +1,38 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Biguaçu,Alto,casa,venda,5281.7,5204.7,5757.4,5,,janeiro/2027
+Biguaçu,Bairro Deltaville,casa,venda,6450.0,5853.8,8159.5,11,,janeiro/2027
+Biguaçu,Beira Rio,casa,venda,7317.1,6630.2,8097.9,45,,janeiro/2027
+Biguaçu,Bom Viver,casa,venda,5317.5,4334.1,6051.1,18,,janeiro/2027
+Biguaçu,Centro,casa,venda,6181.7,5031.2,8810.3,22,,janeiro/2027
+Biguaçu,Deltaville,casa,venda,7388.9,6510.1,8359.7,104,,janeiro/2027
+Biguaçu,Fundos,casa,venda,5426.6,4050.0,6499.1,28,,janeiro/2027
+Biguaçu,Jardim Janaina,casa,venda,4364.8,3214.3,6333.3,21,,janeiro/2027
+Biguaçu,Praia João Rosa,casa,venda,6241.7,4618.8,8452.8,18,,janeiro/2027
+Biguaçu,Rio Caveiras,casa,venda,6124.2,4816.0,7425.7,44,,janeiro/2027
+Biguaçu,São Miguel (Guaporanga),casa,venda,7450.0,5909.1,7959.2,5,,janeiro/2027
+Biguaçu,Universitário,casa,venda,5608.3,4127.3,7022.8,6,,janeiro/2027
+Biguaçu,Vendaval,casa,venda,5886.9,4555.2,7272.4,10,,janeiro/2027
+Biguaçu,Bom Viver,apartamento,venda,5589.0,5314.9,6057.2,16,7.39,janeiro/2027
+Biguaçu,Bom Viver,apartamento,aluguel,34.4,29.3,36.6,7,7.39,janeiro/2027
+Biguaçu,Centro,apartamento,venda,8955.4,7622.8,9966.5,63,,janeiro/2027
+Biguaçu,Fundos,apartamento,venda,5712.1,5237.8,6512.5,38,6.97,janeiro/2027
+Biguaçu,Fundos,apartamento,aluguel,33.2,31.2,39.9,10,6.97,janeiro/2027
+Biguaçu,Jardim Janaina,apartamento,venda,6530.6,5698.1,7611.3,19,,janeiro/2027
+Biguaçu,Prado,apartamento,venda,5354.4,4986.7,6027.0,7,,janeiro/2027
+Biguaçu,Praia João Rosa,apartamento,venda,7212.3,5937.5,8160.1,29,,janeiro/2027
+Biguaçu,Rio Caveiras,apartamento,venda,6521.7,5565.1,7636.9,57,5.56,janeiro/2027
+Biguaçu,Rio Caveiras,apartamento,aluguel,30.2,27.7,34.4,9,5.56,janeiro/2027
+Biguaçu,Universitário,apartamento,venda,6516.9,5969.4,6864.0,7,,janeiro/2027
+Biguaçu,Vendaval,apartamento,venda,6477.9,6084.1,7109.1,18,,janeiro/2027
+Biguaçu,Alto,terreno,venda,497.3,139.9,534.2,17,,janeiro/2027
+Biguaçu,Bairro Deltaville,terreno,venda,1466.7,1283.6,1777.9,13,,janeiro/2027
+Biguaçu,Beira Rio,terreno,venda,1266.0,1053.0,1624.7,23,,janeiro/2027
+Biguaçu,Centro,terreno,venda,1446.7,1082.6,2083.7,8,,janeiro/2027
+Biguaçu,Deltaville,terreno,venda,1744.4,1490.3,2248.2,102,,janeiro/2027
+Biguaçu,Fundos,terreno,venda,727.9,519.5,930.6,19,,janeiro/2027
+Biguaçu,Jardim Janaina,terreno,venda,739.9,656.1,826.1,20,,janeiro/2027
+Biguaçu,Praia João Rosa,terreno,venda,1593.5,1421.0,1805.6,6,,janeiro/2027
+Biguaçu,Rio Caveiras,terreno,venda,1071.4,1000.0,1138.9,13,,janeiro/2027
+Biguaçu,Universitário,terreno,venda,236.2,230.2,1357.1,5,,janeiro/2027
+Biguaçu,Vendaval,terreno,venda,1111.1,1022.8,1252.1,7,,janeiro/2027
+Biguaçu,Mar das Pedras,galpao,aluguel,22.5,17.9,23.3,5,,janeiro/2027

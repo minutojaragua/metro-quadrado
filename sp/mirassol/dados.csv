@@ -1,54 +1,56 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Mirassol,Aeroporto,casa,venda,7434.2,6391.6,7964.6,16,,dezembro/2026
-Mirassol,Alphaville,casa,venda,6175.6,5309.9,6949.7,20,,dezembro/2026
-Mirassol,Centro,casa,venda,2893.2,2500.0,3676.4,18,,dezembro/2026
-Mirassol,Golden Park,casa,venda,8830.8,7134.2,9386.0,11,,dezembro/2026
-Mirassol,Golden Park Residence,casa,venda,7714.3,6666.7,9506.7,29,,dezembro/2026
-Mirassol,Jardim Alvorada,casa,venda,3666.7,2894.7,4315.8,5,,dezembro/2026
-Mirassol,Jardim Laguna,casa,venda,3871.0,3187.9,4366.8,7,,dezembro/2026
-Mirassol,Lot. Res. Setlife,casa,venda,7064.2,6209.2,7362.0,13,,dezembro/2026
-Mirassol,Loteamento Jardim Laguna,casa,venda,3780.2,3480.0,4152.1,10,,dezembro/2026
-Mirassol,Loteamento Residencial Golden Park,casa,venda,7381.0,6258.3,8123.3,10,,dezembro/2026
-Mirassol,Loteamento Residencial Regissol,casa,venda,2371.2,2033.3,2595.5,6,,dezembro/2026
-Mirassol,Loteamento Vila Aeroporto,casa,venda,7648.9,6644.5,7740.5,6,,dezembro/2026
-Mirassol,Loteamento Village,casa,venda,5294.1,5247.4,6609.2,5,,dezembro/2026
-Mirassol,Mais Parque,casa,venda,3958.3,3071.4,4588.2,13,,dezembro/2026
-Mirassol,Miravista Residencial,casa,venda,4516.3,4286.4,5073.7,12,,dezembro/2026
-Mirassol,Residencial Mais Parque,casa,venda,3951.6,3489.1,4476.1,19,,dezembro/2026
-Mirassol,Residencial Parque dos Ipês II,casa,venda,3135.6,2823.1,3303.6,5,,dezembro/2026
-Mirassol,Residencial Regissol II,casa,venda,3114.2,2876.0,3736.8,6,,dezembro/2026
-Mirassol,Set Life II,casa,venda,7185.6,6455.8,7853.6,31,,dezembro/2026
-Mirassol,Setlife,casa,venda,6881.6,6312.5,7460.1,32,,dezembro/2026
-Mirassol,Setlife 1,casa,venda,5723.6,4846.1,6208.4,6,,dezembro/2026
-Mirassol,Setlife II Residence Club,casa,venda,6025.2,5333.3,7187.5,5,,dezembro/2026
-Mirassol,Setlife Residence Club 1,casa,venda,6250.0,5726.5,6738.8,32,,dezembro/2026
-Mirassol,Setlife Residence Club 2,casa,venda,6439.3,5844.1,6869.7,42,,dezembro/2026
-Mirassol,Setlife Residence Club II,casa,venda,7187.5,6478.7,7762.2,7,,dezembro/2026
-Mirassol,Terra Vista,casa,venda,7463.2,6608.3,8029.5,18,,dezembro/2026
-Mirassol,Terra Vista Residence Club,casa,venda,7209.3,6000.0,7881.8,33,,dezembro/2026
-Mirassol,Terras Alphaville,casa,venda,6815.4,6150.0,7477.0,11,,dezembro/2026
-Mirassol,Village Damha III,casa,venda,6117.4,4673.9,7992.4,8,,dezembro/2026
-Mirassol,Village Damha IV,casa,venda,6967.7,5657.1,7500.0,13,,dezembro/2026
-Mirassol,Village Mirassol 4,casa,venda,6875.0,6490.4,7500.0,5,,dezembro/2026
-Mirassol,Village Mirassol I,casa,venda,4777.8,4720.0,5250.0,5,,dezembro/2026
-Mirassol,Village Mirassol II,casa,venda,5643.8,4900.0,6073.3,9,,dezembro/2026
-Mirassol,Village Mirassol III,casa,venda,5974.5,4458.4,6347.7,18,,dezembro/2026
-Mirassol,Alphaville,terreno,venda,569.0,525.5,642.2,26,,dezembro/2026
-Mirassol,Centro,terreno,venda,789.5,704.8,854.5,5,,dezembro/2026
-Mirassol,Golden Park Residence,terreno,venda,1218.5,1100.0,1430.8,12,,dezembro/2026
-Mirassol,Jardim Girassol,terreno,venda,393.8,389.8,414.8,5,,dezembro/2026
-Mirassol,Loteamento Residencial Golden Park,terreno,venda,1441.4,637.7,1533.1,7,,dezembro/2026
-Mirassol,Mais Parque,terreno,venda,1052.6,729.0,1100.0,8,,dezembro/2026
-Mirassol,Miravista,terreno,venda,500.8,480.7,543.8,8,,dezembro/2026
-Mirassol,Miravista Residencial,terreno,venda,528.1,501.8,597.9,14,,dezembro/2026
-Mirassol,Residencial Mais Parque,terreno,venda,513.9,493.8,570.8,8,,dezembro/2026
-Mirassol,Set Life II,terreno,venda,828.1,775.7,1048.4,8,,dezembro/2026
-Mirassol,Setlife,terreno,venda,834.8,752.4,871.2,12,,dezembro/2026
-Mirassol,Setlife I Residence Club,terreno,venda,794.5,780.0,810.3,5,,dezembro/2026
-Mirassol,Setlife Residence Club 1,terreno,venda,830.0,727.1,903.6,11,,dezembro/2026
-Mirassol,Setlife Residence Club 2,terreno,venda,805.8,758.2,865.9,8,,dezembro/2026
-Mirassol,Terra Vista Residence Club,terreno,venda,833.3,819.4,941.6,8,,dezembro/2026
-Mirassol,Terras Alphaville,terreno,venda,644.5,558.5,682.5,24,,dezembro/2026
-Mirassol,Village Damha IV,terreno,venda,692.2,690.9,784.0,5,,dezembro/2026
-Mirassol,Village Mirassol 4,terreno,venda,900.0,785.1,1300.0,7,,dezembro/2026
-Mirassol,Loteamento Residencial Regissol,sala,aluguel,41.9,41.2,44.2,5,,dezembro/2026
+Mirassol,Aeroporto,casa,venda,7791.4,6533.9,8172.9,14,,janeiro/2027
+Mirassol,Alphaville,casa,venda,6933.0,5307.3,7475.8,19,,janeiro/2027
+Mirassol,Centro,casa,venda,3167.0,2566.7,3943.2,20,,janeiro/2027
+Mirassol,Golden Park,casa,venda,7973.7,6676.8,9236.1,6,,janeiro/2027
+Mirassol,Golden Park Residence,casa,venda,7986.2,6666.7,10073.3,37,6.01,janeiro/2027
+Mirassol,Golden Park Residence,casa,aluguel,40.0,32.5,53.0,5,6.01,janeiro/2027
+Mirassol,Jardim Alvorada,casa,venda,3696.7,3087.7,4168.5,6,,janeiro/2027
+Mirassol,Jardim Laguna,casa,venda,4056.5,3910.6,4508.6,6,,janeiro/2027
+Mirassol,Jardim Renascença,casa,venda,2415.5,2034.9,2530.9,6,,janeiro/2027
+Mirassol,Lot. Res. Setlife,casa,venda,7194.5,6572.1,7561.8,8,,janeiro/2027
+Mirassol,Loteamento Jardim Laguna,casa,venda,3647.1,3173.9,4166.1,7,,janeiro/2027
+Mirassol,Loteamento Jardim Renascenca,casa,venda,1711.1,1705.9,2470.6,5,,janeiro/2027
+Mirassol,Loteamento Residencial Golden Park,casa,venda,6851.9,6187.5,8148.1,13,,janeiro/2027
+Mirassol,Loteamento Residencial Regissol,casa,venda,2418.8,2233.3,2858.6,8,,janeiro/2027
+Mirassol,Loteamento Village,casa,venda,5294.1,5247.4,6609.2,5,,janeiro/2027
+Mirassol,Loteamento Village Damha Mirassol IV,casa,venda,6756.8,6187.5,7297.3,5,,janeiro/2027
+Mirassol,Mais Parque,casa,venda,4125.0,3139.7,4414.1,11,,janeiro/2027
+Mirassol,Miravista Residencial,casa,venda,4478.1,4197.8,4901.3,10,,janeiro/2027
+Mirassol,Residencial Mais Parque,casa,venda,4163.3,3827.6,4621.2,24,,janeiro/2027
+Mirassol,Residencial Parque dos Ipês II,casa,venda,3103.2,2885.0,3254.1,6,,janeiro/2027
+Mirassol,Residencial Regissol I,casa,venda,3220.8,2800.0,3235.3,5,,janeiro/2027
+Mirassol,Residencial Regissol II,casa,venda,3228.3,3019.0,4119.8,7,,janeiro/2027
+Mirassol,Set Life II,casa,venda,7185.6,6461.5,7961.8,33,,janeiro/2027
+Mirassol,Setlife,casa,venda,6881.6,6339.6,7460.1,32,,janeiro/2027
+Mirassol,Setlife 1,casa,venda,5723.6,4846.1,6208.4,6,,janeiro/2027
+Mirassol,Setlife 2,casa,venda,6442.9,6258.9,7100.0,6,,janeiro/2027
+Mirassol,Setlife II Residence Club,casa,venda,6278.9,6250.0,7187.5,5,,janeiro/2027
+Mirassol,Setlife Residence Club 1,casa,venda,6491.7,5993.3,6944.8,16,,janeiro/2027
+Mirassol,Setlife Residence Club 2,casa,venda,6619.0,6126.2,7538.9,22,,janeiro/2027
+Mirassol,Setlife Residence Club II,casa,venda,7375.0,6827.4,7862.0,6,,janeiro/2027
+Mirassol,Terra Vista,casa,venda,7399.1,6645.1,8185.1,15,,janeiro/2027
+Mirassol,Terras Alphaville,casa,venda,6676.1,6058.3,7143.0,10,,janeiro/2027
+Mirassol,Terravista Residence Club,casa,venda,7488.2,6112.5,8016.4,34,,janeiro/2027
+Mirassol,Village Damha III,casa,venda,6605.8,5630.9,7992.4,8,,janeiro/2027
+Mirassol,Village Damha IV,casa,venda,6945.4,6189.0,7560.5,12,,janeiro/2027
+Mirassol,Village Damha Mirassol III,casa,venda,4750.0,3485.9,5914.0,5,,janeiro/2027
+Mirassol,Village Mirassol 4,casa,venda,6875.0,6490.4,7500.0,5,,janeiro/2027
+Mirassol,Village Mirassol II,casa,venda,6000.0,5271.9,6378.8,7,,janeiro/2027
+Mirassol,Village Mirassol III,casa,venda,5837.8,4298.5,6544.7,19,,janeiro/2027
+Mirassol,15130-000,terreno,venda,1100.0,1100.0,1100.0,5,,janeiro/2027
+Mirassol,Alphaville,terreno,venda,603.0,543.3,645.2,19,,janeiro/2027
+Mirassol,Centro,terreno,venda,698.1,562.0,789.5,9,,janeiro/2027
+Mirassol,Golden Park Residence,terreno,venda,1250.0,1100.0,1397.3,11,,janeiro/2027
+Mirassol,Miravista Residencial,terreno,venda,513.8,500.0,600.0,13,,janeiro/2027
+Mirassol,Residencial Mais Parque,terreno,venda,523.8,500.0,575.0,9,,janeiro/2027
+Mirassol,Set Life II,terreno,venda,828.1,775.7,970.1,8,,janeiro/2027
+Mirassol,Setlife,terreno,venda,828.7,752.9,869.6,13,,janeiro/2027
+Mirassol,Setlife Residence Club 1,terreno,venda,830.0,727.1,903.6,11,,janeiro/2027
+Mirassol,Setlife Residence Club 2,terreno,venda,813.7,768.0,865.9,8,,janeiro/2027
+Mirassol,Terras Alphaville,terreno,venda,642.9,601.8,674.6,22,,janeiro/2027
+Mirassol,Terravista Residence Club,terreno,venda,840.0,820.7,941.6,8,,janeiro/2027
+Mirassol,Village Damha IV,terreno,venda,692.2,690.9,730.5,5,,janeiro/2027
+Mirassol,Village Mirassol 4,terreno,venda,807.3,763.0,900.0,5,,janeiro/2027
+Mirassol,Village Mirassol II,terreno,venda,1500.0,1142.9,1500.0,5,,janeiro/2027
+Mirassol,Loteamento Residencial Regissol,sala,aluguel,41.9,41.2,44.2,5,,janeiro/2027

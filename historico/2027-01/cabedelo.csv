@@ -1,0 +1,39 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Cabedelo,Areia Dourada,apartamento,venda,13684.0,11267.6,16226.7,49,,janeiro/2027
+Cabedelo,Camboinha,apartamento,venda,10779.7,8747.3,13899.2,232,,janeiro/2027
+Cabedelo,Camboinha III,apartamento,venda,8040.5,5921.1,8981.8,5,,janeiro/2027
+Cabedelo,Formosa,apartamento,venda,13624.3,10590.3,17280.1,88,,janeiro/2027
+Cabedelo,Intermares,apartamento,venda,9558.8,7432.1,13082.7,455,9.21,janeiro/2027
+Cabedelo,Intermares,apartamento,aluguel,73.4,52.3,95.2,19,9.21,janeiro/2027
+Cabedelo,Jardim Atlantica,apartamento,venda,12491.6,10632.8,13538.0,8,,janeiro/2027
+Cabedelo,Jardim Brasília,apartamento,venda,13309.2,10777.7,14693.5,12,,janeiro/2027
+Cabedelo,Jardim Camboinha,apartamento,venda,8158.2,6247.9,10140.4,15,,janeiro/2027
+Cabedelo,Jardim Jerico,apartamento,venda,8392.9,6667.0,8727.3,5,,janeiro/2027
+Cabedelo,Loteamento Bela Vista,apartamento,venda,9163.6,8451.3,9879.3,15,,janeiro/2027
+Cabedelo,Loteamento Leonor,apartamento,venda,9071.8,6481.4,10231.7,5,,janeiro/2027
+Cabedelo,Monte Castelo,apartamento,venda,11971.2,9441.4,15146.5,16,,janeiro/2027
+Cabedelo,P. Areia Dourada,apartamento,venda,14462.4,13659.5,16148.9,13,,janeiro/2027
+Cabedelo,Poço,apartamento,venda,10144.2,7745.5,12367.6,138,,janeiro/2027
+Cabedelo,Ponta de Campina,apartamento,venda,13621.9,9160.8,17353.3,241,4.95,janeiro/2027
+Cabedelo,Ponta de Campina,apartamento,aluguel,56.2,49.8,82.8,14,4.95,janeiro/2027
+Cabedelo,Ponta de Matos,apartamento,venda,13279.7,8614.5,16991.0,56,,janeiro/2027
+Cabedelo,Praia do Poço,apartamento,venda,9114.4,8180.3,21889.0,9,,janeiro/2027
+Cabedelo,Praia Formosa,apartamento,venda,15190.6,12167.3,17868.3,68,,janeiro/2027
+Cabedelo,Santa Catarina,apartamento,venda,11841.9,9779.2,13731.8,8,,janeiro/2027
+Cabedelo,Vila Sao Joao,apartamento,venda,11058.2,10057.7,16128.6,27,,janeiro/2027
+Cabedelo,Amazônia Park,casa,venda,9519.8,6875.0,10745.8,17,,janeiro/2027
+Cabedelo,Camboinha,casa,venda,6495.1,4362.4,10241.0,13,,janeiro/2027
+Cabedelo,Intermares,casa,venda,8020.1,6778.5,10146.3,71,6.24,janeiro/2027
+Cabedelo,Intermares,casa,aluguel,41.7,40.0,47.3,5,6.24,janeiro/2027
+Cabedelo,Jacaré,casa,venda,9023.0,7526.3,11752.3,14,,janeiro/2027
+Cabedelo,Loteamento Bela Vista,casa,venda,9039.5,8587.7,11299.4,5,,janeiro/2027
+Cabedelo,Poço,casa,venda,6428.6,4765.6,9706.1,15,,janeiro/2027
+Cabedelo,Ponta de Campina,casa,venda,10566.1,6810.3,12580.6,19,,janeiro/2027
+Cabedelo,Portal do Poço,casa,venda,7446.4,5897.6,8082.8,10,,janeiro/2027
+Cabedelo,Amazônia Park,terreno,venda,2083.3,1986.7,2162.8,6,,janeiro/2027
+Cabedelo,Intermares,terreno,venda,2221.1,1823.2,3229.2,16,,janeiro/2027
+Cabedelo,Jacaré,terreno,venda,3995.0,3995.0,3995.0,5,,janeiro/2027
+Cabedelo,Morada Nova,terreno,venda,2412.5,2251.4,2722.5,7,,janeiro/2027
+Cabedelo,Poço,terreno,venda,3570.1,2646.4,3603.6,6,,janeiro/2027
+Cabedelo,Ponta de Campina,terreno,venda,3707.8,3565.8,3953.3,14,,janeiro/2027
+Cabedelo,Portal do Poço,terreno,venda,3108.4,1633.5,3789.0,7,,janeiro/2027

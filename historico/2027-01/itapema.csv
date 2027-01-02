@@ -1,0 +1,54 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Itapema,Alto São Bento,apartamento,venda,11556.5,9366.0,13240.9,64,4.85,janeiro/2027
+Itapema,Alto São Bento,apartamento,aluguel,46.7,43.5,49.2,9,4.85,janeiro/2027
+Itapema,Andorinha,apartamento,venda,15086.9,12906.6,17688.4,60,,janeiro/2027
+Itapema,Canto da Praia,apartamento,venda,18421.1,15560.6,25000.0,107,,janeiro/2027
+Itapema,Casa Branca,apartamento,venda,10515.6,8632.2,13007.7,46,,janeiro/2027
+Itapema,Castelo Branco,apartamento,venda,15686.3,13751.8,18558.4,207,,janeiro/2027
+Itapema,Centro,apartamento,venda,18599.4,14150.2,24722.3,726,3.18,janeiro/2027
+Itapema,Centro,apartamento,aluguel,49.3,37.5,65.0,25,3.18,janeiro/2027
+Itapema,Estreito,apartamento,venda,30585.3,21461.0,36535.9,10,,janeiro/2027
+Itapema,Ilhota,apartamento,venda,22747.5,16322.8,30189.9,46,,janeiro/2027
+Itapema,Itapema,apartamento,venda,13454.5,9960.3,18535.8,27,,janeiro/2027
+Itapema,Itapema Centro,apartamento,venda,18402.0,17782.7,18882.2,5,,janeiro/2027
+Itapema,Jardim Praia Mar,apartamento,venda,12857.1,10432.9,14287.3,75,,janeiro/2027
+Itapema,Meia Praia,apartamento,venda,16235.6,11607.1,22727.3,1712,3.28,janeiro/2027
+Itapema,Meia Praia,apartamento,aluguel,44.4,22.1,56.2,211,3.28,janeiro/2027
+Itapema,Morretes,apartamento,venda,12092.9,9641.2,15140.1,344,4.96,janeiro/2027
+Itapema,Morretes,apartamento,aluguel,50.0,40.8,56.0,28,4.96,janeiro/2027
+Itapema,Morretes - Zona 3,apartamento,venda,15026.0,10976.6,16498.6,14,,janeiro/2027
+Itapema,Sertão do Trombudo,apartamento,venda,10514.9,9696.5,16635.7,10,,janeiro/2027
+Itapema,Sertãozinho,apartamento,venda,11475.2,11211.1,11952.4,8,,janeiro/2027
+Itapema,Tabuleiro dos Oliveiras,apartamento,venda,13042.0,10634.9,16285.7,77,4.73,janeiro/2027
+Itapema,Tabuleiro dos Oliveiras,apartamento,aluguel,51.4,45.9,57.6,8,4.73,janeiro/2027
+Itapema,Varzea,apartamento,venda,12931.0,11133.2,15121.4,51,,janeiro/2027
+Itapema,Alto São Bento,casa,venda,7051.3,4998.3,8871.9,26,,janeiro/2027
+Itapema,Canto da Praia,casa,venda,17201.3,15082.9,21067.1,22,,janeiro/2027
+Itapema,Casa Branca,casa,venda,17279.2,9950.0,24512.6,39,,janeiro/2027
+Itapema,Centro,casa,venda,10826.5,9168.0,11854.2,16,,janeiro/2027
+Itapema,Ilhota,casa,venda,14314.4,8777.8,21962.0,14,,janeiro/2027
+Itapema,Meia Praia,casa,venda,11605.4,7050.2,15016.7,27,,janeiro/2027
+Itapema,Morretes,casa,venda,7439.8,6019.2,8495.5,75,6.45,janeiro/2027
+Itapema,Morretes,casa,aluguel,40.0,37.8,58.3,7,6.45,janeiro/2027
+Itapema,Residenciais Fazenda,casa,venda,9375.0,8129.0,9956.7,11,,janeiro/2027
+Itapema,Sertão do Trombudo,casa,venda,8000.0,4181.3,9121.8,15,,janeiro/2027
+Itapema,Tabuleiro dos Oliveiras,casa,venda,7308.8,4835.6,8518.5,6,,janeiro/2027
+Itapema,Varzea,casa,venda,6372.5,4251.1,11250.0,17,,janeiro/2027
+Itapema,Alto São Bento,terreno,venda,1675.5,1449.3,1892.7,9,,janeiro/2027
+Itapema,Canto da Praia,terreno,venda,4327.3,3305.6,6474.8,6,,janeiro/2027
+Itapema,Casa Branca,terreno,venda,2000.0,1428.6,2420.0,13,,janeiro/2027
+Itapema,Ilhota,terreno,venda,1859.0,1241.0,6030.8,14,,janeiro/2027
+Itapema,Meia Praia,terreno,venda,2833.3,2166.7,6718.9,9,,janeiro/2027
+Itapema,Morretes,terreno,venda,3216.4,2777.8,4704.5,30,,janeiro/2027
+Itapema,Sertão do Trombudo,terreno,venda,1428.6,1365.9,2000.0,17,,janeiro/2027
+Itapema,Sertãozinho,terreno,venda,2093.0,2045.5,2839.5,5,,janeiro/2027
+Itapema,Tabuleiro dos Oliveiras,terreno,venda,3307.4,1793.7,5402.7,7,,janeiro/2027
+Itapema,Varzea,terreno,venda,2472.5,1784.6,3612.1,6,,janeiro/2027
+Itapema,Castelo Branco,sala,venda,11882.8,10974.3,13573.9,6,,janeiro/2027
+Itapema,Centro,sala,venda,20985.9,18433.0,22399.9,7,4.65,janeiro/2027
+Itapema,Centro,sala,aluguel,81.4,70.3,103.2,20,4.65,janeiro/2027
+Itapema,Ilhota,sala,venda,18705.9,17696.1,21053.1,11,,janeiro/2027
+Itapema,Meia Praia,sala,venda,17250.0,12695.9,23638.6,63,4.8,janeiro/2027
+Itapema,Meia Praia,sala,aluguel,69.0,56.2,92.2,74,4.8,janeiro/2027
+Itapema,Morretes,sala,venda,13637.7,12252.2,14219.2,30,5.8,janeiro/2027
+Itapema,Morretes,sala,aluguel,65.9,55.7,74.6,18,5.8,janeiro/2027

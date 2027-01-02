@@ -1,0 +1,42 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Ubatuba,Acaraú,apartamento,venda,9345.8,8431.4,10937.5,17,,janeiro/2027
+Ubatuba,Barra da Lagoa,apartamento,venda,10231.7,9060.2,12114.6,8,,janeiro/2027
+Ubatuba,Centro,apartamento,venda,9927.1,7833.3,12000.0,41,7.41,janeiro/2027
+Ubatuba,Centro,apartamento,aluguel,61.3,45.6,69.9,6,7.41,janeiro/2027
+Ubatuba,Enseada,apartamento,venda,16065.6,12692.3,20270.3,5,,janeiro/2027
+Ubatuba,Itaguá,apartamento,venda,9655.3,7937.4,11795.1,118,6.62,janeiro/2027
+Ubatuba,Itaguá,apartamento,aluguel,53.3,32.5,65.7,9,6.62,janeiro/2027
+Ubatuba,Jardim Carolina,apartamento,venda,9068.9,9068.9,9185.8,10,,janeiro/2027
+Ubatuba,Lagoinha,apartamento,venda,9318.2,7881.3,9794.4,7,,janeiro/2027
+Ubatuba,Maranduba,apartamento,venda,6377.8,5102.0,7857.1,33,,janeiro/2027
+Ubatuba,Perequê-Açu,apartamento,venda,9171.9,8529.4,10000.0,17,,janeiro/2027
+Ubatuba,Perequê-Mirim,apartamento,venda,7446.8,6988.0,8454.5,9,,janeiro/2027
+Ubatuba,Praia das Toninhas,apartamento,venda,13500.0,9589.4,16250.0,13,,janeiro/2027
+Ubatuba,Praia de Itaguá,apartamento,venda,12215.6,10451.4,13023.4,10,,janeiro/2027
+Ubatuba,Praia do Sapê,apartamento,venda,7481.7,6416.7,10547.0,13,,janeiro/2027
+Ubatuba,Praia do Tenório,apartamento,venda,13219.2,8265.6,18592.0,5,,janeiro/2027
+Ubatuba,Praia Grande,apartamento,venda,11478.7,8835.0,13607.9,62,,janeiro/2027
+Ubatuba,Praia Maranduba,apartamento,venda,7222.2,6334.0,7990.1,7,,janeiro/2027
+Ubatuba,Saco da Ribeira,apartamento,venda,6191.8,5290.5,7362.0,12,,janeiro/2027
+Ubatuba,Sapé,apartamento,venda,6578.9,6142.9,8409.1,9,,janeiro/2027
+Ubatuba,Tenório,apartamento,venda,8788.1,7941.3,9952.3,8,,janeiro/2027
+Ubatuba,Toninhas,apartamento,venda,10859.4,8500.0,12792.5,69,9.28,janeiro/2027
+Ubatuba,Toninhas,apartamento,aluguel,84.0,48.9,92.3,6,9.28,janeiro/2027
+Ubatuba,Umuarama,apartamento,venda,8315.1,7635.9,9191.4,8,,janeiro/2027
+Ubatuba,Centro,casa,venda,5666.7,4383.3,6777.8,14,,janeiro/2027
+Ubatuba,Enseada,casa,venda,5263.2,3378.8,6265.1,5,,janeiro/2027
+Ubatuba,Horto Florestal,casa,venda,7619.0,5680.2,8055.6,19,,janeiro/2027
+Ubatuba,Itaguá,casa,venda,7633.6,5666.7,12437.5,13,,janeiro/2027
+Ubatuba,Lagoinha,casa,venda,9014.5,6901.4,12215.8,30,,janeiro/2027
+Ubatuba,Maranduba,casa,venda,5600.0,4500.0,7407.9,21,,janeiro/2027
+Ubatuba,Pedra Verde (Domingas Dias),casa,venda,10723.9,8833.3,12334.2,6,,janeiro/2027
+Ubatuba,Perequê-Açu,casa,venda,6363.6,4900.0,7083.3,23,,janeiro/2027
+Ubatuba,Perequê-Mirim,casa,venda,5409.4,4681.2,5687.0,6,,janeiro/2027
+Ubatuba,Praia do Sapê,casa,venda,7499.5,5050.6,21755.9,7,,janeiro/2027
+Ubatuba,Praia Dura,casa,venda,8333.3,5000.0,12195.9,13,,janeiro/2027
+Ubatuba,Prumirim,casa,venda,10457.5,9826.6,11000.0,5,,janeiro/2027
+Ubatuba,Ressaca,casa,venda,6904.4,6540.4,7452.9,6,,janeiro/2027
+Ubatuba,Toninhas,casa,venda,6501.5,5769.7,8430.1,22,,janeiro/2027
+Ubatuba,Ubatuba,casa,venda,10000.0,6500.0,10833.3,5,,janeiro/2027
+Ubatuba,Ubatumirim,casa,venda,5082.4,4388.9,7208.3,6,,janeiro/2027
+Ubatuba,Centro,sala,aluguel,70.0,62.5,100.0,5,,janeiro/2027

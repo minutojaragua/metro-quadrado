@@ -1,0 +1,173 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+João Pessoa,Altiplano,casa,venda,8568.6,6656.5,12064.1,19,,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,casa,venda,7281.8,5116.2,8892.0,50,6.89,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,casa,aluguel,41.8,37.3,47.3,6,6.89,janeiro/2027
+João Pessoa,Anatólia,casa,venda,3283.3,2466.7,3560.0,5,,janeiro/2027
+João Pessoa,Bairro dos Estados,casa,venda,4166.7,3495.0,4902.0,29,7.4,janeiro/2027
+João Pessoa,Bairro dos Estados,casa,aluguel,25.7,24.2,71.2,7,7.4,janeiro/2027
+João Pessoa,Bancários,casa,venda,5418.9,3294.6,10193.9,34,,janeiro/2027
+João Pessoa,Barra de Gramame,casa,venda,8580.6,4552.9,9049.1,20,,janeiro/2027
+João Pessoa,Bessa,casa,venda,5339.4,4011.2,6721.3,38,,janeiro/2027
+João Pessoa,Brisamar,casa,venda,4326.9,2583.3,8695.6,9,5.3,janeiro/2027
+João Pessoa,Brisamar,casa,aluguel,19.1,18.2,19.9,6,5.3,janeiro/2027
+João Pessoa,Cabo Branco,casa,venda,7246.3,6372.4,9854.5,10,,janeiro/2027
+João Pessoa,Castelo Branco,casa,venda,2250.0,1880.0,2638.0,7,,janeiro/2027
+João Pessoa,Centro,casa,venda,2474.8,1587.2,3665.1,20,,janeiro/2027
+João Pessoa,Cidade dos Colibris,casa,venda,4360.5,2682.9,5188.7,17,,janeiro/2027
+João Pessoa,Colinas do Sul,casa,venda,2095.5,2000.2,2212.5,6,,janeiro/2027
+João Pessoa,Cristo Redentor,casa,venda,2516.7,1612.9,3664.6,58,,janeiro/2027
+João Pessoa,Cruz das Armas,casa,venda,2692.3,2000.0,3750.0,17,,janeiro/2027
+João Pessoa,Cuiá,casa,venda,3422.2,2212.5,4520.2,18,,janeiro/2027
+João Pessoa,Ernani Sátiro,casa,venda,2666.7,2625.0,4000.0,5,,janeiro/2027
+João Pessoa,Ernesto Geisel,casa,venda,3295.2,2515.6,4518.0,46,,janeiro/2027
+João Pessoa,Expedicionários,casa,venda,3767.1,2541.0,4800.0,31,,janeiro/2027
+João Pessoa,Funcionários,casa,venda,2107.1,1333.3,3458.6,15,,janeiro/2027
+João Pessoa,Gramame,casa,venda,3545.5,2462.5,4352.9,65,,janeiro/2027
+João Pessoa,Indústrias,casa,venda,2829.2,1175.0,3416.0,12,,janeiro/2027
+João Pessoa,Jaguaribe,casa,venda,2356.0,2030.3,3430.6,23,,janeiro/2027
+João Pessoa,Jardim Cidade Universitária,casa,venda,4703.0,3296.3,7638.9,57,,janeiro/2027
+João Pessoa,Jardim Oceania,casa,venda,5915.2,5242.1,8127.4,12,9.64,janeiro/2027
+João Pessoa,Jardim Oceania,casa,aluguel,47.5,38.4,64.5,7,9.64,janeiro/2027
+João Pessoa,Jardim São Paulo,casa,venda,3636.4,2333.3,5266.7,9,,janeiro/2027
+João Pessoa,João Paulo II,casa,venda,3890.1,2765.3,4850.0,24,,janeiro/2027
+João Pessoa,José Américo de Almeida,casa,venda,4118.3,2853.4,5231.6,70,,janeiro/2027
+João Pessoa,Manaíra,casa,venda,4760.5,3875.0,6868.3,30,10.59,janeiro/2027
+João Pessoa,Manaíra,casa,aluguel,42.0,35.6,51.5,9,10.59,janeiro/2027
+João Pessoa,Mangabeira,casa,venda,2950.8,2177.1,4464.3,59,,janeiro/2027
+João Pessoa,Miramar,casa,venda,4347.8,3396.4,5416.3,11,,janeiro/2027
+João Pessoa,Muçumagro,casa,venda,6834.1,5009.0,8193.3,138,,janeiro/2027
+João Pessoa,Paratibe,casa,venda,3684.2,2923.1,4333.3,21,,janeiro/2027
+João Pessoa,Pedro Gondim,casa,venda,3546.1,2517.2,5310.8,9,,janeiro/2027
+João Pessoa,Planalto Boa Esperança,casa,venda,3636.4,2917.8,4211.9,7,,janeiro/2027
+João Pessoa,Ponta do Seixas,casa,venda,9720.3,8727.2,11400.0,6,,janeiro/2027
+João Pessoa,Portal do Sol,casa,venda,7866.6,5953.5,9852.9,104,7.63,janeiro/2027
+João Pessoa,Portal do Sol,casa,aluguel,50.0,30.0,54.1,9,7.63,janeiro/2027
+João Pessoa,Tambaú,casa,venda,7000.0,6461.5,8503.2,7,,janeiro/2027
+João Pessoa,Tambauzinho,casa,venda,3643.9,2956.5,5200.0,25,,janeiro/2027
+João Pessoa,Torre,casa,venda,2927.9,2320.0,4000.0,25,,janeiro/2027
+João Pessoa,Treze de Maio,casa,venda,2950.0,1619.1,4199.2,11,,janeiro/2027
+João Pessoa,Valentina de Figueiredo,casa,venda,2799.6,1608.7,4191.2,39,,janeiro/2027
+João Pessoa,Aeroclube,apartamento,venda,8928.6,6911.0,11428.6,337,6.52,janeiro/2027
+João Pessoa,Aeroclube,apartamento,aluguel,48.5,33.7,59.6,21,6.52,janeiro/2027
+João Pessoa,Água Fria,apartamento,venda,6195.6,4631.2,6875.6,38,11.54,janeiro/2027
+João Pessoa,Água Fria,apartamento,aluguel,59.6,29.5,60.5,6,11.54,janeiro/2027
+João Pessoa,Altiplano,apartamento,venda,12006.0,7714.3,14145.0,73,,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,apartamento,venda,11764.3,8008.9,14487.9,454,5.68,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,apartamento,aluguel,55.7,44.9,71.7,32,5.68,janeiro/2027
+João Pessoa,Alto do Céu,apartamento,venda,4664.6,4262.0,4985.4,16,,janeiro/2027
+João Pessoa,Alto do Mateus,apartamento,venda,3051.9,2534.0,3609.1,16,,janeiro/2027
+João Pessoa,Anatólia,apartamento,venda,5231.9,4244.1,7136.0,18,,janeiro/2027
+João Pessoa,Bairro dos Estados,apartamento,venda,7459.7,6130.8,9733.0,178,9.2,janeiro/2027
+João Pessoa,Bairro dos Estados,apartamento,aluguel,57.2,46.9,62.4,13,9.2,janeiro/2027
+João Pessoa,Bancários,apartamento,venda,6566.7,5281.7,7980.0,205,6.34,janeiro/2027
+João Pessoa,Bancários,apartamento,aluguel,34.7,31.8,38.5,17,6.34,janeiro/2027
+João Pessoa,Bessa,apartamento,venda,9837.9,7004.7,14472.1,739,6.93,janeiro/2027
+João Pessoa,Bessa,apartamento,aluguel,56.8,45.3,70.8,80,6.93,janeiro/2027
+João Pessoa,Brisamar,apartamento,venda,9203.6,7045.8,10638.8,160,7.22,janeiro/2027
+João Pessoa,Brisamar,apartamento,aluguel,55.4,45.2,66.8,14,7.22,janeiro/2027
+João Pessoa,Cabo Branco,apartamento,venda,13787.4,9666.7,18741.8,649,6.33,janeiro/2027
+João Pessoa,Cabo Branco,apartamento,aluguel,72.7,56.5,88.9,73,6.33,janeiro/2027
+João Pessoa,Castelo Branco,apartamento,venda,5416.7,4680.6,6318.7,15,,janeiro/2027
+João Pessoa,Centro,apartamento,venda,4313.7,2222.2,5000.0,5,,janeiro/2027
+João Pessoa,Cidade dos Colibris,apartamento,venda,4872.0,3960.2,5499.4,78,,janeiro/2027
+João Pessoa,Colinas do Sul,apartamento,venda,3384.6,3060.0,3626.4,9,,janeiro/2027
+João Pessoa,Conjunto Pedro Gondim,apartamento,venda,8685.1,7707.9,9762.0,12,,janeiro/2027
+João Pessoa,Cristo Redentor,apartamento,venda,4625.0,3911.4,5283.9,95,,janeiro/2027
+João Pessoa,Cruz das Armas,apartamento,venda,4166.5,3554.0,4298.5,7,,janeiro/2027
+João Pessoa,Cuiá,apartamento,venda,3637.5,2820.9,4229.8,40,,janeiro/2027
+João Pessoa,Ernani Sátiro,apartamento,venda,2500.0,2068.3,3021.7,15,,janeiro/2027
+João Pessoa,Ernesto Geisel,apartamento,venda,4111.0,3085.2,4865.0,68,,janeiro/2027
+João Pessoa,Expedicionários,apartamento,venda,6045.2,4966.2,7489.1,52,8.79,janeiro/2027
+João Pessoa,Expedicionários,apartamento,aluguel,44.3,40.5,52.7,6,8.79,janeiro/2027
+João Pessoa,Funcionários,apartamento,venda,3514.7,3194.1,3725.8,11,,janeiro/2027
+João Pessoa,Gramame,apartamento,venda,3184.2,2436.8,3984.8,103,7.54,janeiro/2027
+João Pessoa,Gramame,apartamento,aluguel,20.0,17.5,23.2,8,7.54,janeiro/2027
+João Pessoa,Gramame - Novo Geisel,apartamento,venda,3640.0,2838.9,4063.5,11,,janeiro/2027
+João Pessoa,Indústrias,apartamento,venda,3095.2,2698.9,3554.3,15,,janeiro/2027
+João Pessoa,Ipês,apartamento,venda,4681.5,3987.3,5355.6,14,,janeiro/2027
+João Pessoa,Jaguaribe,apartamento,venda,4865.1,4286.0,5638.9,19,,janeiro/2027
+João Pessoa,Jardim Cidade Universitária,apartamento,venda,5912.3,4544.5,7157.4,210,9.05,janeiro/2027
+João Pessoa,Jardim Cidade Universitária,apartamento,aluguel,44.6,29.7,50.4,11,9.05,janeiro/2027
+João Pessoa,Jardim Luna,apartamento,venda,9371.4,7216.7,10849.5,55,,janeiro/2027
+João Pessoa,Jardim Oceania,apartamento,venda,11752.7,8736.3,15910.9,915,6.57,janeiro/2027
+João Pessoa,Jardim Oceania,apartamento,aluguel,64.3,47.2,76.6,78,6.57,janeiro/2027
+João Pessoa,Jardim São Paulo,apartamento,venda,5773.8,4339.4,7901.3,66,,janeiro/2027
+João Pessoa,Jardim Veneza,apartamento,venda,3367.3,3215.9,3791.7,5,,janeiro/2027
+João Pessoa,João Agripino,apartamento,venda,9257.2,8270.5,10210.1,26,,janeiro/2027
+João Pessoa,João Paulo II,apartamento,venda,3714.8,2980.8,4429.3,49,,janeiro/2027
+João Pessoa,José Américo de Almeida,apartamento,venda,4142.2,3293.2,5113.4,52,,janeiro/2027
+João Pessoa,Manaíra,apartamento,venda,8558.6,5941.3,12077.5,648,7.82,janeiro/2027
+João Pessoa,Manaíra,apartamento,aluguel,55.8,42.6,69.6,108,7.82,janeiro/2027
+João Pessoa,Mandacaru,apartamento,venda,4282.3,3612.3,4647.2,13,,janeiro/2027
+João Pessoa,Mangabeira,apartamento,venda,4434.8,3892.8,5282.9,83,,janeiro/2027
+João Pessoa,Miramar,apartamento,venda,9513.8,6895.5,13443.0,224,4.98,janeiro/2027
+João Pessoa,Miramar,apartamento,aluguel,39.5,31.8,50.7,17,4.98,janeiro/2027
+João Pessoa,Muçumagro,apartamento,venda,2969.6,2568.2,3693.6,52,,janeiro/2027
+João Pessoa,Novo Geisel,apartamento,venda,3781.7,3510.9,4062.5,10,,janeiro/2027
+João Pessoa,Paratibe,apartamento,venda,3372.1,2900.0,3863.6,49,,janeiro/2027
+João Pessoa,Pedro Gondim,apartamento,venda,8281.2,6809.9,9737.9,35,,janeiro/2027
+João Pessoa,Planalto Boa Esperança,apartamento,venda,3461.6,2879.7,3976.1,46,,janeiro/2027
+João Pessoa,Ponta de Campina,apartamento,venda,13355.3,11778.2,15550.3,8,,janeiro/2027
+João Pessoa,Ponta do Seixas,apartamento,venda,16122.9,14217.9,19529.3,64,4.76,janeiro/2027
+João Pessoa,Ponta do Seixas,apartamento,aluguel,64.0,51.4,70.4,6,4.76,janeiro/2027
+João Pessoa,Portal do Sol,apartamento,venda,6118.7,4772.7,7866.2,101,8.14,janeiro/2027
+João Pessoa,Portal do Sol,apartamento,aluguel,41.5,38.6,49.0,13,8.14,janeiro/2027
+João Pessoa,Rangel,apartamento,venda,4193.0,3601.0,5030.4,6,,janeiro/2027
+João Pessoa,Tambaú,apartamento,venda,10947.0,7278.3,14391.7,395,6.41,janeiro/2027
+João Pessoa,Tambaú,apartamento,aluguel,58.5,46.2,82.3,84,6.41,janeiro/2027
+João Pessoa,Tambauzinho,apartamento,venda,8231.9,6617.8,10013.7,106,7.86,janeiro/2027
+João Pessoa,Tambauzinho,apartamento,aluguel,53.9,43.3,57.4,20,7.86,janeiro/2027
+João Pessoa,Tambiá,apartamento,venda,5319.3,2973.9,5725.8,14,,janeiro/2027
+João Pessoa,Torre,apartamento,venda,5676.3,5000.0,6772.5,54,,janeiro/2027
+João Pessoa,Treze de Maio,apartamento,venda,7002.9,4604.3,7783.3,24,,janeiro/2027
+João Pessoa,Valentina de Figueiredo,apartamento,venda,3798.5,3009.7,4808.2,74,,janeiro/2027
+João Pessoa,Varjão,apartamento,venda,4900.0,4116.9,5416.7,17,,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,terreno,venda,3554.3,2458.3,4600.0,19,,janeiro/2027
+João Pessoa,Bairro dos Estados,terreno,venda,2112.7,1583.3,2626.9,19,,janeiro/2027
+João Pessoa,Bancários,terreno,venda,2472.2,2222.2,2604.2,13,,janeiro/2027
+João Pessoa,Barra de Gramame,terreno,venda,1250.0,490.2,1604.5,25,,janeiro/2027
+João Pessoa,Bessa,terreno,venda,2666.7,1766.3,3360.2,13,,janeiro/2027
+João Pessoa,Cabo Branco,terreno,venda,911.5,688.5,2039.9,7,,janeiro/2027
+João Pessoa,Centro,terreno,venda,1666.7,1518.7,1952.7,11,,janeiro/2027
+João Pessoa,Cristo Redentor,terreno,venda,1000.0,745.8,1621.9,10,,janeiro/2027
+João Pessoa,Cuiá,terreno,venda,1110.6,812.6,1408.9,6,,janeiro/2027
+João Pessoa,Ernesto Geisel,terreno,venda,1206.1,1127.7,1617.2,8,,janeiro/2027
+João Pessoa,Expedicionários,terreno,venda,1747.3,1066.7,2592.6,5,,janeiro/2027
+João Pessoa,Gramame,terreno,venda,1040.3,1000.0,1495.0,9,,janeiro/2027
+João Pessoa,Indústrias,terreno,venda,375.0,325.0,450.0,9,,janeiro/2027
+João Pessoa,Jaguaribe,terreno,venda,1035.7,983.9,1329.6,8,,janeiro/2027
+João Pessoa,Jardim Cidade Universitária,terreno,venda,1406.2,937.5,1740.5,8,,janeiro/2027
+João Pessoa,Manaíra,terreno,venda,3571.4,2460.3,4588.2,9,,janeiro/2027
+João Pessoa,Mangabeira,terreno,venda,2200.0,1656.6,4308.2,11,,janeiro/2027
+João Pessoa,Muçumagro,terreno,venda,1100.0,336.7,1350.0,13,,janeiro/2027
+João Pessoa,Paratibe,terreno,venda,698.8,423.6,860.2,6,,janeiro/2027
+João Pessoa,Portal do Sol,terreno,venda,1380.2,1200.7,2720.0,43,,janeiro/2027
+João Pessoa,Tambauzinho,terreno,venda,3866.7,1666.7,4375.0,5,,janeiro/2027
+João Pessoa,Torre,terreno,venda,1616.3,1443.3,2418.4,16,,janeiro/2027
+João Pessoa,Valentina de Figueiredo,terreno,venda,939.4,645.9,1666.7,9,,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,sala,venda,15000.0,11741.9,16916.7,21,8.46,janeiro/2027
+João Pessoa,Altiplano Cabo Branco,sala,aluguel,105.7,101.8,110.5,7,8.46,janeiro/2027
+João Pessoa,Bairro dos Estados,sala,venda,7396.3,5617.2,10506.4,14,12.05,janeiro/2027
+João Pessoa,Bairro dos Estados,sala,aluguel,74.3,58.3,81.8,12,12.05,janeiro/2027
+João Pessoa,Bancários,sala,venda,10902.8,10156.8,13812.5,11,8.1,janeiro/2027
+João Pessoa,Bancários,sala,aluguel,73.6,58.8,96.1,8,8.1,janeiro/2027
+João Pessoa,Bessa,sala,venda,15529.5,11117.8,17172.4,7,,janeiro/2027
+João Pessoa,Brisamar,sala,venda,13581.1,10243.1,15660.4,8,9.63,janeiro/2027
+João Pessoa,Brisamar,sala,aluguel,109.0,100.0,137.5,22,9.63,janeiro/2027
+João Pessoa,Cabo Branco,sala,venda,14444.4,14062.5,15218.8,5,,janeiro/2027
+João Pessoa,Centro,sala,venda,3541.7,2682.9,4864.9,45,13.82,janeiro/2027
+João Pessoa,Centro,sala,aluguel,40.8,33.1,48.8,16,13.82,janeiro/2027
+João Pessoa,Jardim Luna,sala,aluguel,100.0,90.1,128.6,5,,janeiro/2027
+João Pessoa,Jardim Oceania,sala,venda,15689.7,12592.6,18378.4,25,7.73,janeiro/2027
+João Pessoa,Jardim Oceania,sala,aluguel,101.1,81.8,121.3,7,7.73,janeiro/2027
+João Pessoa,Manaíra,sala,venda,12228.6,8181.8,17779.4,49,9.31,janeiro/2027
+João Pessoa,Manaíra,sala,aluguel,94.9,79.0,129.6,36,9.31,janeiro/2027
+João Pessoa,Miramar,sala,venda,11213.0,9495.2,15825.3,15,11.68,janeiro/2027
+João Pessoa,Miramar,sala,aluguel,109.1,95.4,135.0,9,11.68,janeiro/2027
+João Pessoa,Tambaú,sala,venda,9699.6,7450.0,15000.0,16,13.53,janeiro/2027
+João Pessoa,Tambaú,sala,aluguel,109.4,70.3,145.2,19,13.53,janeiro/2027
+João Pessoa,Tambauzinho,sala,venda,8181.8,7343.8,9400.0,5,,janeiro/2027
+João Pessoa,Torre,sala,venda,4222.2,3625.0,5567.8,15,11.37,janeiro/2027
+João Pessoa,Torre,sala,aluguel,40.0,34.1,61.0,17,11.37,janeiro/2027
+João Pessoa,Distrito Industrial,galpao,aluguel,15.0,13.5,23.0,14,,janeiro/2027
+João Pessoa,Indústrias,galpao,aluguel,25.0,12.2,26.0,5,,janeiro/2027

@@ -1,0 +1,133 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Palhoça,Alto Aririu,apartamento,venda,5492.1,5275.9,5922.6,6,,janeiro/2027
+Palhoça,Aririu,apartamento,venda,5394.4,4837.1,6092.4,58,7.05,janeiro/2027
+Palhoça,Aririu,apartamento,aluguel,31.7,26.4,39.9,35,7.05,janeiro/2027
+Palhoça,Aririú da Formiga,apartamento,venda,4543.9,4173.3,5052.1,11,6.84,janeiro/2027
+Palhoça,Aririú da Formiga,apartamento,aluguel,25.9,24.1,30.4,9,6.84,janeiro/2027
+Palhoça,Balneário Ponta do Papagaio,apartamento,venda,7763.1,6654.8,8816.5,6,,janeiro/2027
+Palhoça,Balneário Ponta do Papagaio (Ens Brito),apartamento,venda,7692.3,7654.3,7800.0,5,,janeiro/2027
+Palhoça,Barra do Aririú,apartamento,venda,4869.9,4275.4,5781.1,58,7.98,janeiro/2027
+Palhoça,Barra do Aririú,apartamento,aluguel,32.4,30.4,40.7,21,7.98,janeiro/2027
+Palhoça,Bela Vista,apartamento,venda,5354.6,4736.2,6301.9,80,7.26,janeiro/2027
+Palhoça,Bela Vista,apartamento,aluguel,32.4,29.4,38.8,32,7.26,janeiro/2027
+Palhoça,Caminho Novo,apartamento,venda,5888.9,5119.0,6481.5,29,7.4,janeiro/2027
+Palhoça,Caminho Novo,apartamento,aluguel,36.3,31.6,38.7,17,7.4,janeiro/2027
+Palhoça,Centro,apartamento,venda,7007.9,5954.6,8361.7,132,6.39,janeiro/2027
+Palhoça,Centro,apartamento,aluguel,37.3,32.4,44.3,26,6.39,janeiro/2027
+Palhoça,Cidade Universitária Pedra Branca,apartamento,venda,10237.0,8286.3,12034.6,66,4.9,janeiro/2027
+Palhoça,Cidade Universitária Pedra Branca,apartamento,aluguel,41.8,36.1,60.6,13,4.9,janeiro/2027
+Palhoça,Enseada da Pinheira,apartamento,venda,8833.3,7456.0,9876.5,7,,janeiro/2027
+Palhoça,Enseada de Brito,apartamento,venda,8356.4,8018.2,8686.1,10,,janeiro/2027
+Palhoça,Guarda do Cubatão,apartamento,venda,5048.1,4202.3,5898.8,48,7.23,janeiro/2027
+Palhoça,Guarda do Cubatão,apartamento,aluguel,30.4,25.3,33.3,12,7.23,janeiro/2027
+Palhoça,Jardim Eldorado,apartamento,venda,7162.2,5806.5,8347.0,25,6.32,janeiro/2027
+Palhoça,Jardim Eldorado,apartamento,aluguel,37.7,33.1,40.7,14,6.32,janeiro/2027
+Palhoça,Madri,apartamento,venda,5727.3,3250.0,6545.5,5,6.73,janeiro/2027
+Palhoça,Madri,apartamento,aluguel,32.1,27.7,36.1,10,6.73,janeiro/2027
+Palhoça,Nova,apartamento,venda,6875.0,6244.1,7365.2,20,,janeiro/2027
+Palhoça,Nova Palhoça,apartamento,venda,5928.5,5182.8,6934.1,79,6.88,janeiro/2027
+Palhoça,Nova Palhoça,apartamento,aluguel,34.0,30.7,40.8,27,6.88,janeiro/2027
+Palhoça,Pachecos,apartamento,venda,5225.4,4828.1,5984.9,22,7.14,janeiro/2027
+Palhoça,Pachecos,apartamento,aluguel,31.1,28.3,33.3,17,7.14,janeiro/2027
+Palhoça,Pagani,apartamento,venda,7661.5,6333.3,9298.2,301,6.25,janeiro/2027
+Palhoça,Pagani,apartamento,aluguel,39.9,30.9,49.4,71,6.25,janeiro/2027
+Palhoça,Passa Vinte,apartamento,venda,6989.4,5870.3,8489.4,104,6.94,janeiro/2027
+Palhoça,Passa Vinte,apartamento,aluguel,40.4,36.4,49.9,26,6.94,janeiro/2027
+Palhoça,Pedra Branca,apartamento,venda,10617.2,8031.9,13376.4,585,5.75,janeiro/2027
+Palhoça,Pedra Branca,apartamento,aluguel,50.9,41.6,60.3,139,5.75,janeiro/2027
+Palhoça,Pinheira,apartamento,venda,7975.0,6414.2,9600.2,66,6.8,janeiro/2027
+Palhoça,Pinheira,apartamento,aluguel,45.2,42.4,46.0,6,6.8,janeiro/2027
+Palhoça,Pinheira (Ens Brito),apartamento,venda,9166.7,7101.4,11016.9,9,,janeiro/2027
+Palhoça,Ponte do Imaruim,apartamento,venda,6316.4,5580.4,7509.6,66,7.2,janeiro/2027
+Palhoça,Ponte do Imaruim,apartamento,aluguel,37.9,32.8,41.9,36,7.2,janeiro/2027
+Palhoça,Praia de Fora,apartamento,venda,6183.0,5256.3,7283.5,38,5.47,janeiro/2027
+Palhoça,Praia de Fora,apartamento,aluguel,28.2,25.0,32.7,13,5.47,janeiro/2027
+Palhoça,Praia do Sonho,apartamento,venda,8053.8,6572.2,10653.3,27,,janeiro/2027
+Palhoça,Rio Grande,apartamento,venda,6112.2,5293.8,6911.5,10,,janeiro/2027
+Palhoça,São Sebastião,apartamento,venda,5089.9,4448.9,6027.8,74,7.1,janeiro/2027
+Palhoça,São Sebastião,apartamento,aluguel,30.1,26.2,35.5,34,7.1,janeiro/2027
+Palhoça,Alto Aririu,casa,venda,6183.5,4032.7,7451.7,46,,janeiro/2027
+Palhoça,Aririu,casa,venda,5126.1,4014.6,6603.8,57,,janeiro/2027
+Palhoça,Aririú da Formiga,casa,venda,5807.3,4798.7,6845.0,8,,janeiro/2027
+Palhoça,Balneário Ponta do Papagaio (Ens Brito),casa,venda,5863.8,4738.5,6690.8,6,,janeiro/2027
+Palhoça,Barra do Aririú,casa,venda,5595.5,4252.5,6939.5,110,7.46,janeiro/2027
+Palhoça,Barra do Aririú,casa,aluguel,34.8,27.8,41.7,13,7.46,janeiro/2027
+Palhoça,Bela Vista,casa,venda,5645.2,4090.9,7187.5,261,9.31,janeiro/2027
+Palhoça,Bela Vista,casa,aluguel,43.8,37.3,50.1,27,9.31,janeiro/2027
+Palhoça,Caminho Novo,casa,venda,5000.0,3518.5,6684.2,41,,janeiro/2027
+Palhoça,Centro,casa,venda,5868.1,4771.1,8017.9,60,6.97,janeiro/2027
+Palhoça,Centro,casa,aluguel,34.1,24.3,35.8,15,6.97,janeiro/2027
+Palhoça,Cidade Universitária Pedra Branca,casa,venda,9574.5,7623.5,12908.3,35,6.0,janeiro/2027
+Palhoça,Cidade Universitária Pedra Branca,casa,aluguel,47.9,36.6,61.2,8,6.0,janeiro/2027
+Palhoça,Enseada de Brito,casa,venda,5188.6,3557.1,7530.1,28,,janeiro/2027
+Palhoça,Enseada do Brito (Ens Brito),casa,venda,4062.5,2602.2,6000.0,9,,janeiro/2027
+Palhoça,Green Village,casa,venda,9537.2,9336.3,9916.7,6,,janeiro/2027
+Palhoça,Guarda do Cubatão,casa,venda,5769.2,3815.8,6900.0,89,5.84,janeiro/2027
+Palhoça,Guarda do Cubatão,casa,aluguel,28.1,25.6,40.1,7,5.84,janeiro/2027
+Palhoça,Jardim das Palmeiras,casa,venda,3065.0,2750.0,3333.3,5,,janeiro/2027
+Palhoça,Jardim Eldorado,casa,venda,5083.3,3991.9,6447.7,36,,janeiro/2027
+Palhoça,Madri,casa,venda,5900.0,4359.8,6957.8,59,8.28,janeiro/2027
+Palhoça,Madri,casa,aluguel,40.7,32.3,47.2,7,8.28,janeiro/2027
+Palhoça,Nova,casa,venda,6846.5,6012.5,7876.1,22,,janeiro/2027
+Palhoça,Nova Palhoça,casa,venda,5849.9,4301.7,7300.0,105,,janeiro/2027
+Palhoça,Pachecos,casa,venda,4933.3,3813.6,7200.0,21,8.42,janeiro/2027
+Palhoça,Pachecos,casa,aluguel,34.6,30.0,41.2,5,8.42,janeiro/2027
+Palhoça,Pagani,casa,venda,7225.8,5057.0,8290.8,46,9.02,janeiro/2027
+Palhoça,Pagani,casa,aluguel,54.3,29.9,73.6,14,9.02,janeiro/2027
+Palhoça,Passa Vinte,casa,venda,5454.5,4333.3,7500.0,45,7.96,janeiro/2027
+Palhoça,Passa Vinte,casa,aluguel,36.2,29.6,44.7,7,7.96,janeiro/2027
+Palhoça,Passagem de Maciambú (Ens Brito),casa,venda,3660.9,1793.8,4480.4,6,,janeiro/2027
+Palhoça,Passagem do Massiambú,casa,venda,3603.4,2571.6,6446.9,26,,janeiro/2027
+Palhoça,Pedra Branca,casa,venda,10300.9,8162.7,13108.1,252,5.45,janeiro/2027
+Palhoça,Pedra Branca,casa,aluguel,46.8,39.2,63.8,41,5.45,janeiro/2027
+Palhoça,Pinheira,casa,venda,4666.7,3055.6,6125.0,49,,janeiro/2027
+Palhoça,Ponta do Papagaio,casa,venda,5388.9,4557.3,10126.6,5,,janeiro/2027
+Palhoça,Ponte do Imaruim,casa,venda,5925.9,4027.8,7476.4,56,7.01,janeiro/2027
+Palhoça,Ponte do Imaruim,casa,aluguel,34.6,31.4,44.0,11,7.01,janeiro/2027
+Palhoça,Praia de Fora,casa,venda,6187.4,4488.8,7561.8,84,6.3,janeiro/2027
+Palhoça,Praia de Fora,casa,aluguel,32.5,22.4,37.2,10,6.3,janeiro/2027
+Palhoça,Praia do Pontal,casa,venda,3030.3,2272.3,4843.8,5,,janeiro/2027
+Palhoça,Praia do Sonho,casa,venda,6256.3,4801.0,7708.9,46,,janeiro/2027
+Palhoça,Rio Grande,casa,venda,4772.7,3309.7,7234.0,26,,janeiro/2027
+Palhoça,São Sebastião,casa,venda,5913.0,4067.1,7966.3,112,5.97,janeiro/2027
+Palhoça,São Sebastião,casa,aluguel,29.4,19.0,29.7,5,5.97,janeiro/2027
+Palhoça,Vale Verde,casa,venda,6645.6,5980.0,7550.0,11,,janeiro/2027
+Palhoça,Alto Aririu,terreno,venda,479.0,264.3,677.7,19,,janeiro/2027
+Palhoça,Aririu,terreno,venda,1167.4,999.3,1407.2,42,,janeiro/2027
+Palhoça,Barra do Aririú,terreno,venda,925.0,741.5,1078.6,28,,janeiro/2027
+Palhoça,Bela Vista,terreno,venda,1030.8,840.0,1261.0,77,,janeiro/2027
+Palhoça,Caminho Novo,terreno,venda,1153.8,1093.8,1616.1,11,,janeiro/2027
+Palhoça,Centro,terreno,venda,2064.5,1609.9,3093.8,19,,janeiro/2027
+Palhoça,Cidade Universitária Pedra Branca,terreno,venda,1944.4,1597.1,2450.0,15,,janeiro/2027
+Palhoça,Enseada de Brito,terreno,venda,883.7,722.2,1190.5,13,,janeiro/2027
+Palhoça,Enseada do Brito (Ens Brito),terreno,venda,611.1,531.0,668.9,7,,janeiro/2027
+Palhoça,Guarda do Cubatão,terreno,venda,764.1,537.6,878.4,36,,janeiro/2027
+Palhoça,Jardim Eldorado,terreno,venda,1479.2,1383.3,1880.0,6,,janeiro/2027
+Palhoça,Nova Palhoça,terreno,venda,1301.6,1171.3,1471.5,22,,janeiro/2027
+Palhoça,Pachecos,terreno,venda,957.7,828.9,1157.1,22,,janeiro/2027
+Palhoça,Pagani,terreno,venda,1850.3,1713.6,2625.3,43,,janeiro/2027
+Palhoça,Passa Vinte,terreno,venda,1519.5,1223.5,2286.3,26,,janeiro/2027
+Palhoça,Passagem de Maciambú (Ens Brito),terreno,venda,972.2,383.3,1000.0,5,,janeiro/2027
+Palhoça,Passagem do Massiambú,terreno,venda,1235.0,1118.6,1321.6,5,,janeiro/2027
+Palhoça,Passagem Maciambú,terreno,venda,723.1,656.1,939.8,5,,janeiro/2027
+Palhoça,Pedra Branca,terreno,venda,2387.8,1548.2,3267.3,191,,janeiro/2027
+Palhoça,Pinheira,terreno,venda,1310.3,1095.7,1862.6,39,,janeiro/2027
+Palhoça,Ponte do Imaruim,terreno,venda,1805.6,1707.7,2321.4,13,,janeiro/2027
+Palhoça,Praia de Fora,terreno,venda,1000.0,828.0,1151.4,30,,janeiro/2027
+Palhoça,Praia do Sonho,terreno,venda,1500.0,1316.5,1733.3,11,,janeiro/2027
+Palhoça,São Sebastião,terreno,venda,1074.5,729.8,1199.5,30,,janeiro/2027
+Palhoça,Aririu,sala,aluguel,66.4,58.9,95.0,9,,janeiro/2027
+Palhoça,Caminho Novo,sala,aluguel,52.5,49.3,64.9,6,,janeiro/2027
+Palhoça,Centro,sala,venda,9222.8,5952.4,11000.0,9,6.57,janeiro/2027
+Palhoça,Centro,sala,aluguel,50.5,39.3,71.7,21,6.57,janeiro/2027
+Palhoça,Jardim Eldorado,sala,aluguel,54.3,42.4,60.1,7,,janeiro/2027
+Palhoça,Nova Palhoça,sala,venda,5260.9,4880.4,6362.6,11,,janeiro/2027
+Palhoça,Pagani,sala,venda,8977.3,7801.5,10675.0,35,9.6,janeiro/2027
+Palhoça,Pagani,sala,aluguel,71.8,49.1,81.2,23,9.6,janeiro/2027
+Palhoça,Passa Vinte,sala,venda,7538.8,6343.1,8679.3,6,11.94,janeiro/2027
+Palhoça,Passa Vinte,sala,aluguel,75.0,64.4,83.2,8,11.94,janeiro/2027
+Palhoça,Pedra Branca,sala,venda,12659.9,7434.8,14331.0,18,7.71,janeiro/2027
+Palhoça,Pedra Branca,sala,aluguel,81.3,73.1,87.6,8,7.71,janeiro/2027
+Palhoça,Ponte do Imaruim,sala,aluguel,46.8,36.5,81.6,14,,janeiro/2027
+Palhoça,Bela Vista,galpao,venda,2467.5,1519.3,2829.2,6,,janeiro/2027
+Palhoça,Pachecos,galpao,aluguel,26.9,25.3,31.6,10,,janeiro/2027

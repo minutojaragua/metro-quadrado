@@ -1,0 +1,424 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Cuiabá,Alphaville,casa,venda,11643.1,10598.9,12835.4,35,4.8,janeiro/2027
+Cuiabá,Alphaville,casa,aluguel,46.6,45.7,71.9,5,4.8,janeiro/2027
+Cuiabá,Alphaville II,casa,venda,12198.0,10246.6,12269.3,5,,janeiro/2027
+Cuiabá,Altos do Coxipó,casa,venda,3181.8,2391.4,4896.9,31,,janeiro/2027
+Cuiabá,Alvorada,casa,venda,3648.6,2569.1,5288.5,19,,janeiro/2027
+Cuiabá,Araés,casa,venda,3703.7,2786.5,5577.1,35,,janeiro/2027
+Cuiabá,Areão,casa,venda,3529.4,2486.3,4824.2,31,6.9,janeiro/2027
+Cuiabá,Areão,casa,aluguel,20.3,15.3,27.3,5,6.9,janeiro/2027
+Cuiabá,Bandeirantes,casa,venda,2900.0,2436.1,4865.6,8,,janeiro/2027
+Cuiabá,Barra do Pari,casa,venda,3750.0,2971.7,4985.0,33,,janeiro/2027
+Cuiabá,Baú,casa,venda,2608.7,2175.3,3666.7,13,,janeiro/2027
+Cuiabá,Bela Marina,casa,venda,3538.3,2609.4,3774.1,7,,janeiro/2027
+Cuiabá,Boa Esperança,casa,venda,3265.6,2149.9,4149.4,126,5.77,janeiro/2027
+Cuiabá,Boa Esperança,casa,aluguel,15.7,15.1,17.2,8,5.77,janeiro/2027
+Cuiabá,Bosque da Saúde,casa,venda,3755.7,3087.6,6120.7,12,,janeiro/2027
+Cuiabá,Cachoeira das Garças,casa,venda,4157.6,3562.5,4582.5,6,,janeiro/2027
+Cuiabá,Campo Velho,casa,venda,2600.0,2333.3,3300.5,5,,janeiro/2027
+Cuiabá,Canjica,casa,venda,2251.1,1954.9,2600.9,9,,janeiro/2027
+Cuiabá,Centro,casa,venda,4672.9,2400.0,5421.7,5,,janeiro/2027
+Cuiabá,Centro Norte,casa,venda,3653.4,2223.7,4937.5,38,7.03,janeiro/2027
+Cuiabá,Centro Norte,casa,aluguel,21.4,19.7,22.0,5,7.03,janeiro/2027
+Cuiabá,Centro Político Administrativo,casa,venda,6250.0,5625.0,7480.9,9,,janeiro/2027
+Cuiabá,Centro Sul,casa,venda,3294.8,2720.9,3918.0,26,,janeiro/2027
+Cuiabá,Chácara dos Pinheiros,casa,venda,4120.9,3250.0,6666.7,5,,janeiro/2027
+Cuiabá,Cidade Alta,casa,venda,3595.6,2619.6,5308.0,82,,janeiro/2027
+Cuiabá,Cohab São Gonçalo,casa,venda,2047.2,1342.3,2863.3,7,,janeiro/2027
+Cuiabá,Coophamil,casa,venda,2250.0,1896.6,3103.1,13,,janeiro/2027
+Cuiabá,Coophema,casa,venda,4281.2,3275.0,4895.2,34,,janeiro/2027
+Cuiabá,Coxipó,casa,venda,4200.0,2287.5,5925.0,18,,janeiro/2027
+Cuiabá,Coxipó da Ponte,casa,venda,4739.6,3955.0,6215.6,10,,janeiro/2027
+Cuiabá,Cpa I,casa,venda,3793.1,2201.7,4867.6,12,,janeiro/2027
+Cuiabá,Cpa II,casa,venda,2645.8,1977.5,3356.1,42,,janeiro/2027
+Cuiabá,Cpa III,casa,venda,2038.9,1516.3,2623.7,36,,janeiro/2027
+Cuiabá,Cpa IV,casa,venda,2445.2,1898.1,2935.0,35,,janeiro/2027
+Cuiabá,Despraiado,casa,venda,5711.1,4577.9,8316.8,126,8.11,janeiro/2027
+Cuiabá,Despraiado,casa,aluguel,38.6,27.3,41.3,7,8.11,janeiro/2027
+Cuiabá,Distrito Industrial,casa,venda,3182.7,1865.0,3981.9,62,10.26,janeiro/2027
+Cuiabá,Distrito Industrial,casa,aluguel,27.2,18.2,28.2,6,10.26,janeiro/2027
+Cuiabá,Dom Aquino,casa,venda,2931.0,2353.0,4578.2,31,,janeiro/2027
+Cuiabá,Dom Bosco,casa,venda,3859.9,2500.0,5555.6,25,,janeiro/2027
+Cuiabá,Doutor Fábio Leite,casa,venda,2198.6,1924.2,2479.4,6,,janeiro/2027
+Cuiabá,Duque de Caxias,casa,venda,3783.8,3234.6,4985.6,11,,janeiro/2027
+Cuiabá,Duque de Caxias I,casa,venda,4375.0,4176.3,4437.9,5,,janeiro/2027
+Cuiabá,Florais do Parque,casa,venda,11074.1,9848.5,12543.1,9,,janeiro/2027
+Cuiabá,Florais do Valle,casa,venda,11234.0,10793.9,12387.1,6,,janeiro/2027
+Cuiabá,Goiabeiras,casa,venda,3681.4,2693.7,4566.4,34,,janeiro/2027
+Cuiabá,Grande Terceiro,casa,venda,2624.2,2122.3,3872.6,12,,janeiro/2027
+Cuiabá,Jardim Aclimação,casa,venda,4914.5,4146.8,5838.7,6,,janeiro/2027
+Cuiabá,Jardim Bom Clima,casa,venda,5166.7,4395.8,6433.4,20,,janeiro/2027
+Cuiabá,Jardim Califórnia,casa,venda,3400.0,2728.0,4718.8,55,,janeiro/2027
+Cuiabá,Jardim Comodoro,casa,venda,2289.0,1900.0,2840.9,9,,janeiro/2027
+Cuiabá,Jardim Cuiabá,casa,venda,4672.9,3769.1,6078.7,50,8.17,janeiro/2027
+Cuiabá,Jardim Cuiabá,casa,aluguel,31.8,27.3,42.9,11,8.17,janeiro/2027
+Cuiabá,Jardim das Américas,casa,venda,6044.7,4565.1,8276.4,27,5.8,janeiro/2027
+Cuiabá,Jardim das Américas,casa,aluguel,29.2,27.7,32.7,7,5.8,janeiro/2027
+Cuiabá,Jardim das Palmeiras,casa,venda,3881.5,2579.9,5692.2,18,,janeiro/2027
+Cuiabá,Jardim dos Ipês,casa,venda,2239.1,1458.3,4381.9,10,,janeiro/2027
+Cuiabá,Jardim Europa,casa,venda,2200.0,1833.3,3142.9,21,,janeiro/2027
+Cuiabá,Jardim Florianópolis,casa,venda,5541.7,3666.7,5900.0,9,,janeiro/2027
+Cuiabá,Jardim Gramado,casa,venda,3625.4,2075.6,4870.5,18,,janeiro/2027
+Cuiabá,Jardim Guanabara,casa,venda,3000.0,2342.3,4354.3,9,8.8,janeiro/2027
+Cuiabá,Jardim Guanabara,casa,aluguel,22.0,20.2,30.1,8,8.8,janeiro/2027
+Cuiabá,Jardim Imperial,casa,venda,6896.6,4934.2,9183.7,309,7.92,janeiro/2027
+Cuiabá,Jardim Imperial,casa,aluguel,45.5,25.8,50.0,20,7.92,janeiro/2027
+Cuiabá,Jardim Imperial II,casa,venda,7690.8,6875.0,9405.2,8,,janeiro/2027
+Cuiabá,Jardim Industriário,casa,venda,2235.3,1769.2,3600.0,17,,janeiro/2027
+Cuiabá,Jardim Itália,casa,venda,10033.6,6782.5,12607.8,180,5.37,janeiro/2027
+Cuiabá,Jardim Itália,casa,aluguel,44.9,29.9,64.4,14,5.37,janeiro/2027
+Cuiabá,Jardim Jockey Club,casa,venda,4250.0,2187.5,11425.7,21,,janeiro/2027
+Cuiabá,Jardim Leblon,casa,venda,6608.5,4285.7,7142.9,5,,janeiro/2027
+Cuiabá,Jardim Mariana,casa,venda,4481.9,3164.8,5512.8,18,,janeiro/2027
+Cuiabá,Jardim Monte Líbano,casa,venda,4668.2,3170.3,5992.3,8,,janeiro/2027
+Cuiabá,Jardim Mossoró,casa,venda,5000.0,2737.3,6060.8,15,,janeiro/2027
+Cuiabá,Jardim Nossa Senhora Aparecida,casa,venda,3484.8,2370.9,4270.4,10,,janeiro/2027
+Cuiabá,Jardim Paulista,casa,venda,2231.2,1701.9,2960.8,30,,janeiro/2027
+Cuiabá,Jardim Petrópolis,casa,venda,3260.9,2750.0,4093.3,25,,janeiro/2027
+Cuiabá,Jardim Presidente,casa,venda,2340.0,1909.8,4180.3,7,,janeiro/2027
+Cuiabá,Jardim Primavera,casa,venda,3055.6,2111.1,4545.5,33,,janeiro/2027
+Cuiabá,Jardim Santa Amália,casa,venda,3000.0,2276.3,4325.4,22,,janeiro/2027
+Cuiabá,Jardim Santa Marta,casa,venda,4378.1,2856.7,6008.1,9,,janeiro/2027
+Cuiabá,Jardim Shangri-La,casa,venda,3605.6,2638.9,4807.7,57,,janeiro/2027
+Cuiabá,Jardim Tropical,casa,venda,3066.0,2450.7,3879.8,40,,janeiro/2027
+Cuiabá,Jardim Universitário,casa,venda,4459.8,3159.1,5516.1,86,,janeiro/2027
+Cuiabá,Jardim Vitória,casa,venda,4137.9,3140.9,5611.1,23,,janeiro/2027
+Cuiabá,Lixeira,casa,venda,2527.3,1984.8,3047.9,20,,janeiro/2027
+Cuiabá,Locacao Casa,casa,venda,6824.3,4166.7,9295.3,6,,janeiro/2027
+Cuiabá,Loteamento Bom Jesus,casa,venda,4790.1,2197.3,5575.1,8,,janeiro/2027
+Cuiabá,Loteamento Residencial Mirante do Parque,casa,venda,3920.2,1450.0,4400.1,15,,janeiro/2027
+Cuiabá,Loteamento Salvador Costa Marques,casa,venda,7089.6,3000.0,8871.0,17,,janeiro/2027
+Cuiabá,Morada da Serra,casa,venda,2341.5,1891.9,3222.2,109,,janeiro/2027
+Cuiabá,Morada do Ouro,casa,venda,3533.2,2221.0,5266.4,66,,janeiro/2027
+Cuiabá,Morada do Ouro II,casa,venda,3197.7,3148.1,3540.1,5,,janeiro/2027
+Cuiabá,Morada dos Nobres,casa,venda,10851.9,9722.1,12786.2,104,5.09,janeiro/2027
+Cuiabá,Morada dos Nobres,casa,aluguel,46.0,40.9,65.2,10,5.09,janeiro/2027
+Cuiabá,Nossa Senhora Aparecida,casa,venda,3306.5,2026.0,4319.9,22,,janeiro/2027
+Cuiabá,Nova Conquista,casa,venda,3174.6,1848.6,4366.6,31,,janeiro/2027
+Cuiabá,Nova Esperança,casa,venda,2333.3,1433.3,3578.1,13,,janeiro/2027
+Cuiabá,Novo Paraíso,casa,venda,4814.8,4258.1,6035.7,13,,janeiro/2027
+Cuiabá,Novo Terceiro,casa,venda,2000.0,1522.8,2000.0,5,,janeiro/2027
+Cuiabá,Núcleo Habitacional Sucuri,casa,venda,12215.0,11724.1,13214.3,21,,janeiro/2027
+Cuiabá,Osmar Cabral,casa,venda,3410.3,2225.0,4927.9,8,,janeiro/2027
+Cuiabá,Parque Amperco,casa,venda,11650.0,9510.1,12970.7,29,,janeiro/2027
+Cuiabá,Parque Atalaia,casa,venda,4634.7,3521.1,5480.8,29,8.03,janeiro/2027
+Cuiabá,Parque Atalaia,casa,aluguel,31.0,28.6,36.3,5,8.03,janeiro/2027
+Cuiabá,Parque Cuiabá,casa,venda,2396.3,1625.0,3078.1,64,,janeiro/2027
+Cuiabá,Parque das Nações,casa,venda,5392.4,4750.0,6856.2,10,,janeiro/2027
+Cuiabá,Parque Georgia,casa,venda,4843.8,3300.0,6098.8,44,,janeiro/2027
+Cuiabá,Parque Ohara,casa,venda,3105.6,2133.3,4259.3,21,,janeiro/2027
+Cuiabá,Parque Residencial das Nações Indígenas,casa,venda,5183.5,4370.9,6311.8,42,,janeiro/2027
+Cuiabá,Parque Residencial Tropical Ville,casa,venda,4687.5,2678.6,6595.7,41,,janeiro/2027
+Cuiabá,Parque Universitário,casa,venda,5588.2,4502.9,6434.8,21,,janeiro/2027
+Cuiabá,Pascoal Ramos,casa,venda,3255.8,2444.4,4411.8,45,,janeiro/2027
+Cuiabá,Pedra 90,casa,venda,3255.8,1680.0,4666.7,49,,janeiro/2027
+Cuiabá,Planalto,casa,venda,2736.8,2428.8,3166.7,7,,janeiro/2027
+Cuiabá,Poção,casa,venda,2200.0,1878.6,3170.7,17,,janeiro/2027
+Cuiabá,Popular,casa,venda,3973.7,3552.9,4801.9,8,,janeiro/2027
+Cuiabá,Porto,casa,venda,2944.4,1562.5,4475.3,21,,janeiro/2027
+Cuiabá,Praeiro,casa,venda,3693.2,968.7,3764.0,5,,janeiro/2027
+Cuiabá,Primeiro de Março,casa,venda,5222.2,2833.5,6562.5,8,,janeiro/2027
+Cuiabá,Primor das Torres,casa,venda,8191.0,8000.0,8290.2,9,,janeiro/2027
+Cuiabá,Quilombo,casa,venda,3972.3,2586.5,5672.0,42,,janeiro/2027
+Cuiabá,Real Parque,casa,venda,2393.7,1753.1,2951.6,8,,janeiro/2027
+Cuiabá,Recanto dos Pássaros,casa,venda,5645.2,3463.8,9089.0,83,,janeiro/2027
+Cuiabá,Residencial Altos do Parque I,casa,venda,3166.7,2772.8,4100.6,10,,janeiro/2027
+Cuiabá,Residencial Altos do Parque II,casa,venda,3451.6,1895.8,4496.1,18,,janeiro/2027
+Cuiabá,Residencial Bela Marina,casa,venda,1805.6,1219.3,2660.7,7,,janeiro/2027
+Cuiabá,Residencial Coxipó,casa,venda,2625.0,1646.4,3441.4,39,,janeiro/2027
+Cuiabá,Residencial Paiaguás,casa,venda,4000.0,3166.7,4322.1,5,,janeiro/2027
+Cuiabá,Residencial Santa Terezinha,casa,venda,1689.2,1533.3,3272.7,5,,janeiro/2027
+Cuiabá,Residencial Santorini,casa,venda,4276.1,3783.2,4500.0,5,,janeiro/2027
+Cuiabá,Residencial São José,casa,venda,2319.6,1849.0,2879.9,11,,janeiro/2027
+Cuiabá,Residencial Solar da Chapada,casa,venda,6000.0,4943.8,7875.0,5,,janeiro/2027
+Cuiabá,Ribeirão da Ponte,casa,venda,4494.9,2435.3,10508.5,11,,janeiro/2027
+Cuiabá,Ribeirão do Lipa,casa,venda,9128.1,7002.0,11233.5,270,5.09,janeiro/2027
+Cuiabá,Ribeirão do Lipa,casa,aluguel,38.7,32.3,45.8,10,5.09,janeiro/2027
+Cuiabá,Rodoviária Parque,casa,venda,4613.1,3549.2,5444.7,24,,janeiro/2027
+Cuiabá,Santa Amália,casa,venda,1920.0,1600.0,3116.2,5,,janeiro/2027
+Cuiabá,Santa Cruz,casa,venda,4615.4,3451.2,5756.4,103,9.05,janeiro/2027
+Cuiabá,Santa Cruz,casa,aluguel,34.8,29.5,43.0,11,9.05,janeiro/2027
+Cuiabá,Santa Cruz 2,casa,venda,4194.0,4102.7,5983.9,6,,janeiro/2027
+Cuiabá,Santa Cruz II,casa,venda,4568.1,3648.7,5827.8,96,,janeiro/2027
+Cuiabá,Santa Helena,casa,venda,3431.2,2822.7,4594.1,11,,janeiro/2027
+Cuiabá,Santa Rosa,casa,venda,4666.7,3603.3,5829.4,111,6.27,janeiro/2027
+Cuiabá,Santa Rosa,casa,aluguel,24.4,18.8,29.9,11,6.27,janeiro/2027
+Cuiabá,Santa Terezinha (1ª Etapa),casa,venda,4423.1,2122.4,5367.6,15,,janeiro/2027
+Cuiabá,São Francisco,casa,venda,4900.0,2935.4,5958.7,11,,janeiro/2027
+Cuiabá,São João Del Rei,casa,venda,7951.9,6910.8,8546.4,62,,janeiro/2027
+Cuiabá,São Joao Del Rey,casa,venda,5277.8,3976.1,7998.6,7,,janeiro/2027
+Cuiabá,São Sebastião,casa,venda,7348.5,4283.3,9434.9,27,,janeiro/2027
+Cuiabá,Shangrila,casa,venda,4210.5,3766.7,4732.5,7,,janeiro/2027
+Cuiabá,Tancredo Neves,casa,venda,2291.7,944.4,4156.9,5,,janeiro/2027
+Cuiabá,Tijucal,casa,venda,2565.2,1684.0,5178.1,65,,janeiro/2027
+Cuiabá,Três Barras,casa,venda,1368.8,1046.9,3680.2,6,,janeiro/2027
+Cuiabá,Village Flamboyant,casa,venda,2974.4,2400.0,4136.3,21,,janeiro/2027
+Cuiabá,Alvorada,apartamento,venda,5454.5,3940.0,7443.1,135,6.71,janeiro/2027
+Cuiabá,Alvorada,apartamento,aluguel,30.5,21.1,45.3,21,6.71,janeiro/2027
+Cuiabá,Araés,apartamento,venda,4389.9,3478.3,5844.8,100,9.21,janeiro/2027
+Cuiabá,Araés,apartamento,aluguel,33.7,29.4,38.0,17,9.21,janeiro/2027
+Cuiabá,Areão,apartamento,venda,6035.4,4487.2,7800.0,45,,janeiro/2027
+Cuiabá,Bandeirantes,apartamento,venda,5364.0,4320.8,6447.6,22,,janeiro/2027
+Cuiabá,Baú,apartamento,venda,3520.8,2907.0,4500.0,21,,janeiro/2027
+Cuiabá,Bela Marina,apartamento,venda,6210.1,5645.6,7118.5,18,,janeiro/2027
+Cuiabá,Bela Vista,apartamento,venda,6428.6,3372.5,7339.7,7,,janeiro/2027
+Cuiabá,Boa Esperança,apartamento,venda,6167.9,5025.0,7056.4,23,8.6,janeiro/2027
+Cuiabá,Boa Esperança,apartamento,aluguel,44.2,37.4,54.3,18,8.6,janeiro/2027
+Cuiabá,Borda da Chapada,apartamento,venda,2833.3,2500.0,2900.0,5,,janeiro/2027
+Cuiabá,Bosque da Saúde,apartamento,venda,6113.1,4605.8,7698.1,138,7.91,janeiro/2027
+Cuiabá,Bosque da Saúde,apartamento,aluguel,40.3,32.2,51.4,26,7.91,janeiro/2027
+Cuiabá,Cachoeira das Garças,apartamento,venda,4375.0,3733.3,5833.3,19,,janeiro/2027
+Cuiabá,Canjica,apartamento,venda,5413.6,3965.8,6931.8,14,,janeiro/2027
+Cuiabá,Carumbé,apartamento,venda,4883.6,3910.4,6237.5,46,10.54,janeiro/2027
+Cuiabá,Carumbé,apartamento,aluguel,42.9,35.0,52.2,10,10.54,janeiro/2027
+Cuiabá,Centro,apartamento,venda,3809.5,3307.7,4421.8,9,,janeiro/2027
+Cuiabá,Centro América,apartamento,venda,5877.4,4880.3,6350.3,6,,janeiro/2027
+Cuiabá,Centro Norte,apartamento,venda,4245.3,3107.4,6670.0,71,8.99,janeiro/2027
+Cuiabá,Centro Norte,apartamento,aluguel,31.8,24.7,45.8,11,8.99,janeiro/2027
+Cuiabá,Centro Político Administrativo,apartamento,venda,6992.1,6163.9,7799.2,12,6.61,janeiro/2027
+Cuiabá,Centro Político Administrativo,apartamento,aluguel,38.5,37.2,44.8,7,6.61,janeiro/2027
+Cuiabá,Centro Sul,apartamento,venda,4273.5,3111.1,6424.0,32,12.07,janeiro/2027
+Cuiabá,Centro Sul,apartamento,aluguel,43.0,26.4,50.6,12,12.07,janeiro/2027
+Cuiabá,Chácara dos Pinheiros,apartamento,venda,4823.5,4497.5,5357.1,25,,janeiro/2027
+Cuiabá,Cidade Alta,apartamento,venda,6646.3,4038.5,8837.2,85,7.55,janeiro/2027
+Cuiabá,Cidade Alta,apartamento,aluguel,41.8,37.3,56.3,15,7.55,janeiro/2027
+Cuiabá,Consil,apartamento,venda,4803.3,3981.7,6312.5,32,7.97,janeiro/2027
+Cuiabá,Consil,apartamento,aluguel,31.9,28.2,38.1,5,7.97,janeiro/2027
+Cuiabá,Coophamil,apartamento,venda,2927.8,2607.1,3383.4,12,,janeiro/2027
+Cuiabá,Coophema,apartamento,venda,5000.0,4460.8,5635.9,60,10.44,janeiro/2027
+Cuiabá,Coophema,apartamento,aluguel,43.5,41.8,51.2,11,10.44,janeiro/2027
+Cuiabá,Coxipó,apartamento,venda,5292.2,4758.2,5806.2,30,10.77,janeiro/2027
+Cuiabá,Coxipó,apartamento,aluguel,47.5,40.6,56.4,10,10.77,janeiro/2027
+Cuiabá,Despraiado,apartamento,venda,6857.1,5227.3,8250.0,113,9.05,janeiro/2027
+Cuiabá,Despraiado,apartamento,aluguel,51.7,39.8,67.4,17,9.05,janeiro/2027
+Cuiabá,Dom Aquino,apartamento,venda,5278.6,4288.2,6277.8,42,11.87,janeiro/2027
+Cuiabá,Dom Aquino,apartamento,aluguel,52.2,37.1,61.5,11,11.87,janeiro/2027
+Cuiabá,Duque de Caxias,apartamento,venda,8403.4,6493.5,11000.0,193,7.33,janeiro/2027
+Cuiabá,Duque de Caxias,apartamento,aluguel,51.3,43.8,58.6,30,7.33,janeiro/2027
+Cuiabá,Duque de Caxias I,apartamento,venda,8564.5,6756.7,10016.3,58,6.5,janeiro/2027
+Cuiabá,Duque de Caxias I,apartamento,aluguel,46.4,38.3,67.2,15,6.5,janeiro/2027
+Cuiabá,Duque de Caxias II,apartamento,venda,6823.1,5138.9,8579.7,80,7.72,janeiro/2027
+Cuiabá,Duque de Caxias II,apartamento,aluguel,43.9,39.3,56.4,8,7.72,janeiro/2027
+Cuiabá,Eldorado,apartamento,venda,9799.5,7708.9,10459.3,7,,janeiro/2027
+Cuiabá,Goiabeiras,apartamento,venda,6274.5,4545.5,9022.6,189,9.62,janeiro/2027
+Cuiabá,Goiabeiras,apartamento,aluguel,50.3,39.6,60.0,36,9.62,janeiro/2027
+Cuiabá,Grande Terceiro,apartamento,venda,8666.7,6963.9,10243.8,51,4.96,janeiro/2027
+Cuiabá,Grande Terceiro,apartamento,aluguel,35.8,28.9,42.3,10,4.96,janeiro/2027
+Cuiabá,Jardim Aclimação,apartamento,venda,8871.0,7600.0,11742.4,153,5.88,janeiro/2027
+Cuiabá,Jardim Aclimação,apartamento,aluguel,43.5,36.0,63.5,35,5.88,janeiro/2027
+Cuiabá,Jardim Alvorada,apartamento,venda,4857.1,3714.3,6363.6,9,7.54,janeiro/2027
+Cuiabá,Jardim Alvorada,apartamento,aluguel,30.5,28.7,36.1,16,7.54,janeiro/2027
+Cuiabá,Jardim Bom Clima,apartamento,venda,8671.0,6340.4,10711.3,18,,janeiro/2027
+Cuiabá,Jardim Califórnia,apartamento,venda,6572.5,5075.0,7586.3,18,,janeiro/2027
+Cuiabá,Jardim Cuiabá,apartamento,venda,10074.7,8895.6,12259.4,36,7.12,janeiro/2027
+Cuiabá,Jardim Cuiabá,apartamento,aluguel,59.8,52.6,74.6,11,7.12,janeiro/2027
+Cuiabá,Jardim das Américas,apartamento,venda,9553.6,7140.9,12172.3,168,5.98,janeiro/2027
+Cuiabá,Jardim das Américas,apartamento,aluguel,47.6,38.8,62.6,31,5.98,janeiro/2027
+Cuiabá,Jardim das Palmeiras,apartamento,venda,5820.9,5097.4,6507.6,27,8.76,janeiro/2027
+Cuiabá,Jardim das Palmeiras,apartamento,aluguel,42.5,34.9,48.6,8,8.76,janeiro/2027
+Cuiabá,Jardim Eldorado,apartamento,venda,6684.9,4721.3,7316.7,16,6.61,janeiro/2027
+Cuiabá,Jardim Eldorado,apartamento,aluguel,36.8,30.6,46.2,5,6.61,janeiro/2027
+Cuiabá,Jardim Europa,apartamento,venda,9474.4,8864.3,10412.6,14,,janeiro/2027
+Cuiabá,Jardim Florianópolis,apartamento,venda,6568.4,4181.8,8277.4,21,,janeiro/2027
+Cuiabá,Jardim Guanabara,apartamento,venda,6800.0,4364.4,7860.0,15,,janeiro/2027
+Cuiabá,Jardim Imperial,apartamento,venda,6023.3,5017.1,6993.4,38,9.62,janeiro/2027
+Cuiabá,Jardim Imperial,apartamento,aluguel,48.3,44.6,60.9,8,9.62,janeiro/2027
+Cuiabá,Jardim Imperial II,apartamento,venda,5909.1,5277.0,6411.2,11,,janeiro/2027
+Cuiabá,Jardim Independência,apartamento,venda,10710.3,10294.1,12831.9,5,,janeiro/2027
+Cuiabá,Jardim Itália,apartamento,venda,7746.5,7358.8,8819.8,5,,janeiro/2027
+Cuiabá,Jardim Kennedy,apartamento,venda,7880.1,5556.4,8881.9,18,,janeiro/2027
+Cuiabá,Jardim Leblon,apartamento,venda,10628.8,8454.8,12215.7,50,6.59,janeiro/2027
+Cuiabá,Jardim Leblon,apartamento,aluguel,58.4,56.2,61.5,13,6.59,janeiro/2027
+Cuiabá,Jardim Leblon II,apartamento,venda,12247.2,11236.0,13076.9,5,,janeiro/2027
+Cuiabá,Jardim Mariana,apartamento,venda,7051.4,5528.6,8700.2,82,7.95,janeiro/2027
+Cuiabá,Jardim Mariana,apartamento,aluguel,46.7,37.8,56.3,36,7.95,janeiro/2027
+Cuiabá,Jardim Monte Líbano,apartamento,venda,6122.4,5080.4,8205.1,7,,janeiro/2027
+Cuiabá,Jardim Petrópolis,apartamento,venda,8333.3,6375.0,9883.7,57,6.7,janeiro/2027
+Cuiabá,Jardim Petrópolis,apartamento,aluguel,46.5,41.7,57.2,6,6.7,janeiro/2027
+Cuiabá,Jardim Primavera,apartamento,venda,7422.7,6515.2,9693.9,9,,janeiro/2027
+Cuiabá,Jardim Santa Isabel,apartamento,venda,5553.7,4977.3,5888.9,7,,janeiro/2027
+Cuiabá,Jardim Santa Marta,apartamento,venda,8333.3,6692.7,9265.0,35,7.04,janeiro/2027
+Cuiabá,Jardim Santa Marta,apartamento,aluguel,48.9,38.9,80.7,17,7.04,janeiro/2027
+Cuiabá,Jardim Shangri-La,apartamento,venda,6000.0,4139.5,7536.2,5,,janeiro/2027
+Cuiabá,Jardim Tropical,apartamento,venda,3732.1,3046.5,4547.8,16,,janeiro/2027
+Cuiabá,Jardim Ubirajara,apartamento,venda,6363.4,5463.0,7483.0,29,,janeiro/2027
+Cuiabá,Jardim Universitário,apartamento,venda,4725.6,4186.5,5000.0,8,,janeiro/2027
+Cuiabá,Jardim Vitória,apartamento,venda,8756.3,4990.5,13435.4,8,,janeiro/2027
+Cuiabá,Lixeira,apartamento,venda,2686.6,2573.5,3296.4,11,,janeiro/2027
+Cuiabá,Miguel Sutil,apartamento,venda,4571.4,3649.3,5426.5,35,7.82,janeiro/2027
+Cuiabá,Miguel Sutil,apartamento,aluguel,29.8,25.5,39.8,5,7.82,janeiro/2027
+Cuiabá,Morada da Serra,apartamento,venda,5777.8,4186.0,7272.7,13,,janeiro/2027
+Cuiabá,Morada do Ouro,apartamento,venda,6751.9,5735.8,7831.5,84,10.04,janeiro/2027
+Cuiabá,Morada do Ouro,apartamento,aluguel,56.5,50.2,66.3,34,10.04,janeiro/2027
+Cuiabá,Morada do Ouro - Setor Oeste,apartamento,venda,6181.8,4750.9,6514.0,7,,janeiro/2027
+Cuiabá,Morada do Ouro II,apartamento,venda,6032.8,4100.8,6793.9,18,10.7,janeiro/2027
+Cuiabá,Morada do Ouro II,apartamento,aluguel,53.8,45.3,60.9,8,10.7,janeiro/2027
+Cuiabá,Morada do Sol,apartamento,venda,6887.1,5223.9,10924.9,24,,janeiro/2027
+Cuiabá,Novo Colorado,apartamento,venda,6718.6,5858.4,7435.9,9,,janeiro/2027
+Cuiabá,Paiaguas,apartamento,venda,7076.0,3475.4,8786.4,28,10.04,janeiro/2027
+Cuiabá,Paiaguas,apartamento,aluguel,59.2,53.6,80.9,5,10.04,janeiro/2027
+Cuiabá,Parque Cuiabá,apartamento,venda,5469.9,5252.3,6144.6,9,,janeiro/2027
+Cuiabá,Parque Georgia,apartamento,venda,5004.0,4361.4,5588.7,12,11.03,janeiro/2027
+Cuiabá,Parque Georgia,apartamento,aluguel,46.0,43.3,50.2,5,11.03,janeiro/2027
+Cuiabá,Parque Ohara,apartamento,venda,5000.0,4248.3,6057.6,51,9.77,janeiro/2027
+Cuiabá,Parque Ohara,apartamento,aluguel,40.7,27.0,47.0,6,9.77,janeiro/2027
+Cuiabá,Parque Residencial das Nações Indígenas,apartamento,venda,4115.9,3611.1,4418.6,21,10.35,janeiro/2027
+Cuiabá,Parque Residencial das Nações Indígenas,apartamento,aluguel,35.5,31.7,37.2,9,10.35,janeiro/2027
+Cuiabá,Parque Residencial Tropical Ville,apartamento,venda,4654.9,3629.7,5813.7,10,,janeiro/2027
+Cuiabá,Pico do Amor,apartamento,venda,7183.6,6010.8,9315.8,40,6.36,janeiro/2027
+Cuiabá,Pico do Amor,apartamento,aluguel,38.1,36.8,40.7,6,6.36,janeiro/2027
+Cuiabá,Poção,apartamento,venda,4612.9,4100.7,5161.7,24,8.25,janeiro/2027
+Cuiabá,Poção,apartamento,aluguel,31.7,26.7,34.7,6,8.25,janeiro/2027
+Cuiabá,Popular,apartamento,venda,5061.5,3761.6,6573.2,80,,janeiro/2027
+Cuiabá,Porto,apartamento,venda,5136.4,3816.7,6716.4,101,9.02,janeiro/2027
+Cuiabá,Porto,apartamento,aluguel,38.6,34.8,53.0,13,9.02,janeiro/2027
+Cuiabá,Praeirinho,apartamento,venda,6595.4,5922.7,7062.5,6,,janeiro/2027
+Cuiabá,Quilombo,apartamento,venda,6854.8,5037.0,10483.9,205,6.86,janeiro/2027
+Cuiabá,Quilombo,apartamento,aluguel,39.2,33.7,52.2,18,6.86,janeiro/2027
+Cuiabá,Residencial Bela Marina,apartamento,venda,6170.2,5442.3,7025.6,19,9.35,janeiro/2027
+Cuiabá,Residencial Bela Marina,apartamento,aluguel,48.1,39.1,64.1,6,9.35,janeiro/2027
+Cuiabá,Residencial Coxipó,apartamento,venda,5420.2,4887.6,5927.3,19,,janeiro/2027
+Cuiabá,Residencial Itamarati,apartamento,venda,5957.4,4441.6,6964.3,7,,janeiro/2027
+Cuiabá,Residencial Paiaguás,apartamento,venda,7627.1,5363.6,9218.8,37,7.22,janeiro/2027
+Cuiabá,Residencial Paiaguás,apartamento,aluguel,45.9,37.2,59.4,10,7.22,janeiro/2027
+Cuiabá,Residencial Santa Inês,apartamento,venda,2884.6,2223.6,3038.5,11,,janeiro/2027
+Cuiabá,Residencial São Carlos,apartamento,venda,4568.2,2689.7,6484.1,6,,janeiro/2027
+Cuiabá,Ribeirão da Ponte,apartamento,venda,7794.9,6388.9,9006.4,14,,janeiro/2027
+Cuiabá,Ribeirão do Lipa,apartamento,venda,7966.3,5714.3,10219.3,109,7.53,janeiro/2027
+Cuiabá,Ribeirão do Lipa,apartamento,aluguel,50.0,44.2,56.1,29,7.53,janeiro/2027
+Cuiabá,Rodoviária Parque,apartamento,venda,6055.6,4550.4,7184.1,36,,janeiro/2027
+Cuiabá,Santa Cruz II,apartamento,venda,6580.1,5121.2,6904.1,8,,janeiro/2027
+Cuiabá,Santa Helena,apartamento,venda,5193.8,4208.8,7387.1,24,9.91,janeiro/2027
+Cuiabá,Santa Helena,apartamento,aluguel,42.9,29.3,50.0,5,9.91,janeiro/2027
+Cuiabá,Santa Izabel,apartamento,venda,6090.9,4965.9,6738.6,6,,janeiro/2027
+Cuiabá,Santa Marta,apartamento,venda,8881.4,8142.3,9604.2,10,,janeiro/2027
+Cuiabá,Santa Rosa,apartamento,venda,7914.1,6366.3,10958.3,62,7.29,janeiro/2027
+Cuiabá,Santa Rosa,apartamento,aluguel,48.1,41.5,75.0,13,7.29,janeiro/2027
+Cuiabá,São Francisco,apartamento,venda,15025.9,14396.7,15979.8,7,,janeiro/2027
+Cuiabá,São Mateus,apartamento,venda,4634.1,4277.8,6321.8,5,,janeiro/2027
+Cuiabá,São Sebastião,apartamento,venda,6109.5,5504.1,6925.7,6,,janeiro/2027
+Cuiabá,Senhor dos Passos,apartamento,venda,4750.0,4111.1,4942.5,9,,janeiro/2027
+Cuiabá,Terceiro,apartamento,venda,6309.5,5375.0,7627.1,9,,janeiro/2027
+Cuiabá,Terra Nova,apartamento,venda,4410.3,3631.5,8333.3,42,12.68,janeiro/2027
+Cuiabá,Terra Nova,apartamento,aluguel,46.6,29.1,50.0,9,12.68,janeiro/2027
+Cuiabá,Vista Alegre,apartamento,venda,5526.3,5000.0,5579.1,5,,janeiro/2027
+Cuiabá,Altos da Serra I,terreno,venda,333.3,300.0,400.0,5,,janeiro/2027
+Cuiabá,Altos do Coxipó,terreno,venda,1183.3,961.5,1351.6,22,,janeiro/2027
+Cuiabá,Alvorada,terreno,venda,1500.0,794.4,1735.0,11,,janeiro/2027
+Cuiabá,Araés,terreno,venda,1122.1,694.9,1461.6,26,,janeiro/2027
+Cuiabá,Areão,terreno,venda,910.1,733.6,1506.9,7,,janeiro/2027
+Cuiabá,Bandeirantes,terreno,venda,1216.8,832.8,1486.5,6,,janeiro/2027
+Cuiabá,Barra do Pari,terreno,venda,752.3,640.0,810.2,5,,janeiro/2027
+Cuiabá,Bela Vista,terreno,venda,406.2,348.2,721.6,5,,janeiro/2027
+Cuiabá,Boa Esperança,terreno,venda,833.3,555.6,1350.5,29,,janeiro/2027
+Cuiabá,Bosque da Saúde,terreno,venda,1250.0,733.1,1511.8,11,,janeiro/2027
+Cuiabá,Campo Velho,terreno,venda,743.2,608.1,1010.1,5,,janeiro/2027
+Cuiabá,Centro,terreno,venda,1246.5,920.0,2189.8,9,,janeiro/2027
+Cuiabá,Centro Norte,terreno,venda,1085.5,808.0,1805.3,31,,janeiro/2027
+Cuiabá,Centro Sul,terreno,venda,1279.2,1017.4,2025.3,25,,janeiro/2027
+Cuiabá,Cidade Alta,terreno,venda,1145.4,1009.3,1507.6,22,,janeiro/2027
+Cuiabá,Coophema,terreno,venda,618.1,500.0,1375.0,5,,janeiro/2027
+Cuiabá,Coxipó,terreno,venda,391.6,311.4,508.2,8,,janeiro/2027
+Cuiabá,Coxipó da Ponte,terreno,venda,997.3,524.6,1639.3,21,,janeiro/2027
+Cuiabá,Despraiado,terreno,venda,788.4,630.1,986.1,15,,janeiro/2027
+Cuiabá,Distrito Industrial,terreno,venda,497.4,272.5,642.1,15,,janeiro/2027
+Cuiabá,Dom Aquino,terreno,venda,851.9,542.4,1320.3,14,,janeiro/2027
+Cuiabá,Dom Bosco,terreno,venda,441.1,381.9,494.6,19,,janeiro/2027
+Cuiabá,Doutor Fábio Leite II,terreno,venda,310.8,282.1,567.3,6,,janeiro/2027
+Cuiabá,Duque de Caxias,terreno,venda,1825.0,1618.5,2216.2,16,,janeiro/2027
+Cuiabá,Duque de Caxias I,terreno,venda,2259.9,1571.4,2580.0,6,,janeiro/2027
+Cuiabá,Florais do Cerrado,terreno,venda,1144.3,600.0,1300.0,5,,janeiro/2027
+Cuiabá,Florais Esmeralda,terreno,venda,1175.0,922.7,1312.7,8,,janeiro/2027
+Cuiabá,Florais Safira,terreno,venda,1767.9,1612.8,1846.5,10,,janeiro/2027
+Cuiabá,Goiabeiras,terreno,venda,1442.0,1222.2,1801.0,16,,janeiro/2027
+Cuiabá,Jardim Califórnia,terreno,venda,643.9,576.9,688.5,17,,janeiro/2027
+Cuiabá,Jardim Cuiabá,terreno,venda,1649.3,1366.7,1785.7,9,,janeiro/2027
+Cuiabá,Jardim das Américas,terreno,venda,1889.5,333.3,1909.1,5,,janeiro/2027
+Cuiabá,Jardim Imperial,terreno,venda,1162.0,976.5,1471.5,46,,janeiro/2027
+Cuiabá,Jardim Imperial II,terreno,venda,1100.0,1010.0,1325.3,11,,janeiro/2027
+Cuiabá,Jardim Industriário,terreno,venda,376.3,285.0,498.3,8,,janeiro/2027
+Cuiabá,Jardim Itália,terreno,venda,2206.4,1834.8,2573.0,42,,janeiro/2027
+Cuiabá,Jardim Jockey Club,terreno,venda,2130.4,1457.0,2402.9,7,,janeiro/2027
+Cuiabá,Jardim Leblon,terreno,venda,1481.5,830.7,1953.1,9,,janeiro/2027
+Cuiabá,Jardim Mariana,terreno,venda,666.7,450.0,1350.2,9,,janeiro/2027
+Cuiabá,Jardim Petrópolis,terreno,venda,1250.0,1181.2,1375.0,6,,janeiro/2027
+Cuiabá,Jardim Santa Marta,terreno,venda,958.3,842.4,1542.8,7,,janeiro/2027
+Cuiabá,Jardim Shangri-La,terreno,venda,757.6,681.8,856.1,7,,janeiro/2027
+Cuiabá,Jardim Universitário,terreno,venda,449.9,406.2,604.2,11,,janeiro/2027
+Cuiabá,Jardim Vitória,terreno,venda,556.5,236.6,1134.5,6,,janeiro/2027
+Cuiabá,Loteamento Residencial Mirante do Parque,terreno,venda,425.0,400.0,500.0,5,,janeiro/2027
+Cuiabá,Loteamento Salvador Costa Marques,terreno,venda,1205.3,1188.3,1350.0,8,,janeiro/2027
+Cuiabá,Morada do Ouro,terreno,venda,1661.1,835.3,2135.7,7,,janeiro/2027
+Cuiabá,Morada dos Nobres,terreno,venda,1730.2,890.9,2019.1,20,,janeiro/2027
+Cuiabá,Nossa Senhora da Guia,terreno,venda,240.0,64.8,471.6,7,,janeiro/2027
+Cuiabá,Nova Esperança,terreno,venda,497.4,163.4,599.0,11,,janeiro/2027
+Cuiabá,Núcleo Habitacional Sucuri,terreno,venda,1737.5,1490.0,1820.0,29,,janeiro/2027
+Cuiabá,Parque Amperco,terreno,venda,1796.2,1749.7,1865.6,12,,janeiro/2027
+Cuiabá,Parque Atalaia,terreno,venda,358.3,200.5,456.3,8,,janeiro/2027
+Cuiabá,Parque Cuiabá,terreno,venda,341.7,250.2,435.0,8,,janeiro/2027
+Cuiabá,Parque Georgia,terreno,venda,369.9,349.2,408.3,7,,janeiro/2027
+Cuiabá,Parque Ohara,terreno,venda,1551.0,427.5,2000.0,12,,janeiro/2027
+Cuiabá,Parque Residencial das Nações Indígenas,terreno,venda,840.0,640.0,1111.1,5,,janeiro/2027
+Cuiabá,Parque Residencial Tropical Ville,terreno,venda,433.3,333.3,650.0,37,,janeiro/2027
+Cuiabá,Parque Universitário,terreno,venda,1068.1,479.3,1153.4,7,,janeiro/2027
+Cuiabá,Pascoal Ramos,terreno,venda,383.3,341.7,538.5,6,,janeiro/2027
+Cuiabá,Pedra 90,terreno,venda,218.4,132.4,415.6,14,,janeiro/2027
+Cuiabá,Porto,terreno,venda,1058.3,915.6,1425.0,16,,janeiro/2027
+Cuiabá,Primor das Torres,terreno,venda,1009.6,968.9,1203.7,16,,janeiro/2027
+Cuiabá,Quilombo,terreno,venda,1088.7,941.5,1511.5,19,,janeiro/2027
+Cuiabá,Recanto dos Pássaros,terreno,venda,1187.5,970.1,1332.9,14,,janeiro/2027
+Cuiabá,Residencial Coxipó,terreno,venda,400.0,348.6,440.0,9,,janeiro/2027
+Cuiabá,Ribeirão da Ponte,terreno,venda,833.3,634.9,1666.7,9,,janeiro/2027
+Cuiabá,Ribeirão do Lipa,terreno,venda,1651.4,1404.0,1920.3,158,,janeiro/2027
+Cuiabá,Santa Cruz,terreno,venda,597.2,528.6,691.0,18,,janeiro/2027
+Cuiabá,Santa Cruz II,terreno,venda,648.6,548.0,973.8,16,,janeiro/2027
+Cuiabá,Santa Rosa,terreno,venda,1000.0,717.5,1466.7,63,,janeiro/2027
+Cuiabá,São Francisco,terreno,venda,1075.0,850.0,1375.0,15,,janeiro/2027
+Cuiabá,São João Del Rei,terreno,venda,1024.3,967.6,1135.0,20,,janeiro/2027
+Cuiabá,São Sebastião,terreno,venda,1179.2,1080.0,1454.5,21,,janeiro/2027
+Cuiabá,Tijucal,terreno,venda,1186.0,920.1,1363.7,18,,janeiro/2027
+Cuiabá,Village Bordeaux,terreno,venda,1792.8,1520.0,1895.5,13,,janeiro/2027
+Cuiabá,Vinhedos Oliveiras,terreno,venda,1800.0,1666.7,1898.3,5,,janeiro/2027
+Cuiabá,Alvorada,sala,venda,11729.2,9727.1,13140.3,22,6.67,janeiro/2027
+Cuiabá,Alvorada,sala,aluguel,65.2,41.4,85.0,15,6.67,janeiro/2027
+Cuiabá,Araés,sala,aluguel,57.1,51.3,70.2,8,,janeiro/2027
+Cuiabá,Bandeirantes,sala,venda,5263.2,5062.5,6138.7,11,,janeiro/2027
+Cuiabá,Baú,sala,venda,4864.9,4272.7,5750.0,7,11.62,janeiro/2027
+Cuiabá,Baú,sala,aluguel,47.1,40.7,52.3,6,11.62,janeiro/2027
+Cuiabá,Boa Esperança,sala,aluguel,92.4,64.4,110.8,6,,janeiro/2027
+Cuiabá,Bosque da Saúde,sala,venda,7855.2,6666.7,9674.3,18,8.72,janeiro/2027
+Cuiabá,Bosque da Saúde,sala,aluguel,57.1,35.4,80.0,21,8.72,janeiro/2027
+Cuiabá,Centro Norte,sala,venda,4683.3,3504.5,5863.5,16,9.51,janeiro/2027
+Cuiabá,Centro Norte,sala,aluguel,37.1,27.5,57.3,20,9.51,janeiro/2027
+Cuiabá,Centro Sul,sala,venda,4919.4,3464.5,5506.5,12,8.66,janeiro/2027
+Cuiabá,Centro Sul,sala,aluguel,35.5,26.5,68.8,17,8.66,janeiro/2027
+Cuiabá,Dom Aquino,sala,aluguel,49.5,27.1,62.2,7,,janeiro/2027
+Cuiabá,Duque de Caxias,sala,aluguel,104.6,70.0,132.1,8,,janeiro/2027
+Cuiabá,Goiabeiras,sala,venda,6481.5,5763.0,8148.1,7,,janeiro/2027
+Cuiabá,Jardim Aclimação,sala,venda,9488.9,7223.8,13604.4,8,,janeiro/2027
+Cuiabá,Jardim Cuiabá,sala,venda,14752.5,12570.8,19052.3,11,11.7,janeiro/2027
+Cuiabá,Jardim Cuiabá,sala,aluguel,143.8,98.0,177.8,9,11.7,janeiro/2027
+Cuiabá,Jardim das Américas,sala,aluguel,64.8,52.5,74.0,5,,janeiro/2027
+Cuiabá,Jardim Itália,sala,aluguel,82.4,76.1,103.8,7,,janeiro/2027
+Cuiabá,Jardim Paulista,sala,aluguel,135.0,62.5,147.0,6,,janeiro/2027
+Cuiabá,Jardim Petrópolis,sala,aluguel,70.1,51.2,86.3,7,,janeiro/2027
+Cuiabá,Morada da Serra,sala,aluguel,35.8,28.9,80.4,7,,janeiro/2027
+Cuiabá,Paiaguas,sala,aluguel,98.0,76.0,108.3,7,,janeiro/2027
+Cuiabá,Pico do Amor,sala,aluguel,45.0,35.0,75.0,7,,janeiro/2027
+Cuiabá,Popular,sala,venda,5168.4,5091.1,8438.6,7,14.19,janeiro/2027
+Cuiabá,Popular,sala,aluguel,61.1,46.7,72.1,7,14.19,janeiro/2027
+Cuiabá,Quilombo,sala,venda,11581.4,11169.1,13170.9,6,6.84,janeiro/2027
+Cuiabá,Quilombo,sala,aluguel,66.0,46.5,85.4,19,6.84,janeiro/2027
+Cuiabá,Residencial Paiaguás,sala,venda,14234.7,13885.4,17256.3,16,7.09,janeiro/2027
+Cuiabá,Residencial Paiaguás,sala,aluguel,84.1,70.2,98.6,12,7.09,janeiro/2027
+Cuiabá,Santa Cruz,sala,aluguel,107.4,32.1,125.1,6,,janeiro/2027
+Cuiabá,Santa Rosa,sala,venda,12741.0,11401.8,14000.0,6,9.57,janeiro/2027
+Cuiabá,Santa Rosa,sala,aluguel,101.6,69.4,170.0,12,9.57,janeiro/2027
+Cuiabá,Altos do Coxipó,galpao,venda,4375.0,4062.5,6032.6,6,,janeiro/2027
+Cuiabá,Distrito Industrial,galpao,venda,1520.0,1107.2,3072.2,16,15.95,janeiro/2027
+Cuiabá,Distrito Industrial,galpao,aluguel,20.2,17.8,25.0,36,15.95,janeiro/2027
+Cuiabá,Dom Aquino,galpao,venda,2432.4,1926.6,3011.5,7,,janeiro/2027
+Cuiabá,Porto,galpao,venda,6149.0,2910.6,8337.9,8,5.07,janeiro/2027
+Cuiabá,Porto,galpao,aluguel,26.0,21.9,32.2,7,5.07,janeiro/2027
+Cuiabá,São Francisco,galpao,venda,2709.1,2673.8,2890.8,5,,janeiro/2027
+Cuiabá,São José,galpao,venda,4444.4,3004.9,7082.9,8,,janeiro/2027

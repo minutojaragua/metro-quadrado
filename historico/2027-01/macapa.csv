@@ -1,0 +1,35 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Macapá,Alvorada,casa,venda,3804.8,3521.1,6666.7,5,,janeiro/2027
+Macapá,Brasil Novo,casa,venda,5510.0,4676.0,5872.2,8,,janeiro/2027
+Macapá,Cabralzinho,casa,venda,4612.5,4218.2,5275.4,39,,janeiro/2027
+Macapá,Central,casa,venda,4288.5,3541.2,5856.8,32,7.39,janeiro/2027
+Macapá,Central,casa,aluguel,26.4,20.5,28.1,7,7.39,janeiro/2027
+Macapá,Fazendinha,casa,venda,5000.0,4287.8,5762.2,11,,janeiro/2027
+Macapá,Infraero,casa,venda,3155.3,2585.0,3750.0,5,,janeiro/2027
+Macapá,Jardim Equatorial,casa,venda,5636.9,5164.3,6793.7,7,,janeiro/2027
+Macapá,Jardim Felicidade,casa,venda,3052.2,2184.6,3113.8,6,,janeiro/2027
+Macapá,Jardim Marco Zero,casa,venda,3400.0,2366.0,4553.5,21,,janeiro/2027
+Macapá,Marabaixo,casa,venda,4125.0,2700.0,4620.0,23,,janeiro/2027
+Macapá,Pacoval,casa,venda,3051.6,2208.6,4866.5,7,,janeiro/2027
+Macapá,Renascer,casa,venda,3520.0,2039.4,5450.0,15,,janeiro/2027
+Macapá,Santa Rita,casa,venda,3714.3,2833.3,4885.7,17,,janeiro/2027
+Macapá,São José,casa,venda,5005.4,4651.2,5302.6,28,,janeiro/2027
+Macapá,Trem,casa,venda,2888.9,1711.1,3527.1,7,,janeiro/2027
+Macapá,Universidade,casa,venda,4690.6,2960.9,5777.8,29,4.6,janeiro/2027
+Macapá,Universidade,casa,aluguel,18.0,12.4,20.1,7,4.6,janeiro/2027
+Macapá,Buritizal,apartamento,venda,5262.5,5000.0,6666.7,5,,janeiro/2027
+Macapá,Central,apartamento,venda,8935.9,7958.7,10230.8,12,2.73,janeiro/2027
+Macapá,Central,apartamento,aluguel,20.3,17.9,25.9,6,2.73,janeiro/2027
+Macapá,Jardim Marco Zero,apartamento,venda,6405.2,4973.4,8015.3,7,,janeiro/2027
+Macapá,Trem,apartamento,venda,12003.5,10338.2,13472.1,17,,janeiro/2027
+Macapá,Universidade,apartamento,venda,4633.7,3799.5,6781.0,6,,janeiro/2027
+Macapá,Brasil Novo,terreno,venda,1078.8,280.2,1164.3,8,,janeiro/2027
+Macapá,Cabralzinho,terreno,venda,492.5,333.3,632.5,8,,janeiro/2027
+Macapá,Fazendinha,terreno,venda,365.7,245.8,679.5,8,,janeiro/2027
+Macapá,Jardim Marco Zero,terreno,venda,1005.2,712.0,1279.5,6,,janeiro/2027
+Macapá,Marabaixo,terreno,venda,473.4,399.4,890.2,12,,janeiro/2027
+Macapá,Santa Rita,terreno,venda,1497.7,1000.0,2888.9,5,,janeiro/2027
+Macapá,São José,terreno,venda,560.0,462.1,681.1,7,,janeiro/2027
+Macapá,Universidade,terreno,venda,333.3,320.3,513.2,7,,janeiro/2027
+Macapá,Central,sala,aluguel,77.8,44.2,100.0,35,,janeiro/2027
+Macapá,Central,galpao,aluguel,29.2,27.8,38.1,5,,janeiro/2027

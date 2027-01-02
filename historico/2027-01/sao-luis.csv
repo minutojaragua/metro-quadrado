@@ -1,0 +1,105 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São Luís,Alto do Calhau,apartamento,venda,8871.0,7611.9,9629.6,21,,janeiro/2027
+São Luís,Angelim,apartamento,venda,6249.8,5716.1,7108.4,11,,janeiro/2027
+São Luís,Araçagi,apartamento,venda,5937.2,5500.8,7229.3,14,,janeiro/2027
+São Luís,Calhau,apartamento,venda,9831.5,8070.2,12300.9,105,7.58,janeiro/2027
+São Luís,Calhau,apartamento,aluguel,62.1,51.2,77.3,43,7.58,janeiro/2027
+São Luís,Centro,apartamento,venda,10615.4,8653.8,11194.0,5,4.27,janeiro/2027
+São Luís,Centro,apartamento,aluguel,37.8,19.0,42.9,6,4.27,janeiro/2027
+São Luís,Chácara Brasil,apartamento,venda,3695.7,3524.5,4928.2,11,,janeiro/2027
+São Luís,Cohab Anil IV,apartamento,venda,3824.7,2417.6,5626.2,6,,janeiro/2027
+São Luís,Cohafuma,apartamento,venda,5005.1,4456.0,7027.6,14,,janeiro/2027
+São Luís,Cohajap,apartamento,venda,5361.6,4249.2,8889.6,14,,janeiro/2027
+São Luís,Cohama,apartamento,venda,8318.5,7084.4,9387.6,48,7.18,janeiro/2027
+São Luís,Cohama,apartamento,aluguel,49.8,39.5,60.0,18,7.18,janeiro/2027
+São Luís,Cutim Anil,apartamento,venda,3714.2,3164.4,4191.6,10,,janeiro/2027
+São Luís,Jaracaty,apartamento,venda,9285.7,8377.2,9634.5,11,8.31,janeiro/2027
+São Luís,Jaracaty,apartamento,aluguel,64.3,62.7,69.0,6,8.31,janeiro/2027
+São Luís,Jardim Eldorado,apartamento,venda,8333.3,7359.0,9182.7,27,5.99,janeiro/2027
+São Luís,Jardim Eldorado,apartamento,aluguel,41.6,35.0,47.6,8,5.99,janeiro/2027
+São Luís,Jardim Renascença,apartamento,venda,9202.5,7329.4,11258.8,151,7.29,janeiro/2027
+São Luís,Jardim Renascença,apartamento,aluguel,55.9,44.5,67.2,98,7.29,janeiro/2027
+São Luís,Jardim São Cristóvão,apartamento,venda,10297.6,8300.9,13873.3,8,,janeiro/2027
+São Luís,Jardim São Francisco,apartamento,venda,6517.2,4280.3,8697.7,12,,janeiro/2027
+São Luís,Olho d'Água,apartamento,venda,9873.4,8112.4,12955.3,38,6.68,janeiro/2027
+São Luís,Olho d'Água,apartamento,aluguel,55.0,36.0,62.5,9,6.68,janeiro/2027
+São Luís,Parque Atlântico,apartamento,venda,10010.0,9377.0,11968.5,8,,janeiro/2027
+São Luís,Parque Shalon,apartamento,venda,8643.6,8361.1,9710.7,6,,janeiro/2027
+São Luís,Ponta Dareia,apartamento,venda,13297.9,11057.2,15895.7,147,6.24,janeiro/2027
+São Luís,Ponta Dareia,apartamento,aluguel,69.1,58.3,92.3,76,6.24,janeiro/2027
+São Luís,Ponta do Farol,apartamento,venda,12328.8,10397.8,14210.9,71,6.82,janeiro/2027
+São Luís,Ponta do Farol,apartamento,aluguel,70.1,57.9,80.1,35,6.82,janeiro/2027
+São Luís,Pontal da Ilha,apartamento,venda,11557.4,11088.1,13139.1,6,,janeiro/2027
+São Luís,Quintas do Calhau,apartamento,venda,8421.5,6075.8,11095.6,8,,janeiro/2027
+São Luís,Quitandinha,apartamento,venda,9649.1,8821.4,10774.0,7,7.25,janeiro/2027
+São Luís,Quitandinha,apartamento,aluguel,58.3,49.4,60.9,6,7.25,janeiro/2027
+São Luís,Recanto dos Vinhais,apartamento,venda,6991.7,6037.5,8511.6,10,,janeiro/2027
+São Luís,Renascença,apartamento,venda,9239.1,7317.1,10847.8,69,6.87,janeiro/2027
+São Luís,Renascença,apartamento,aluguel,52.9,46.1,66.4,21,6.87,janeiro/2027
+São Luís,São Francisco,apartamento,venda,4878.0,3369.8,6899.2,16,,janeiro/2027
+São Luís,São Marcos,apartamento,venda,13124.5,12197.5,14803.7,24,4.71,janeiro/2027
+São Luís,São Marcos,apartamento,aluguel,51.5,50.0,83.8,5,4.71,janeiro/2027
+São Luís,Turu,apartamento,venda,6615.4,4863.8,8883.3,107,7.33,janeiro/2027
+São Luís,Turu,apartamento,aluguel,40.4,28.3,51.9,33,7.33,janeiro/2027
+São Luís,Vila Vicente Fialho,apartamento,venda,7538.5,5000.0,8448.3,9,,janeiro/2027
+São Luís,Vinhais,apartamento,venda,8085.9,7025.0,10696.0,16,7.06,janeiro/2027
+São Luís,Vinhais,apartamento,aluguel,47.6,39.2,69.2,5,7.06,janeiro/2027
+São Luís,Alto do Calhau,casa,venda,8918.6,7500.0,10654.1,13,,janeiro/2027
+São Luís,Araçagi,casa,venda,4790.0,3669.4,6269.1,34,11.27,janeiro/2027
+São Luís,Araçagi,casa,aluguel,45.0,36.6,61.0,6,11.27,janeiro/2027
+São Luís,Calhau,casa,venda,5000.0,3687.5,7402.6,49,8.52,janeiro/2027
+São Luís,Calhau,casa,aluguel,35.5,19.5,47.7,8,8.52,janeiro/2027
+São Luís,Centro,casa,venda,2197.6,1199.2,3287.9,16,,janeiro/2027
+São Luís,Chácara Brasil,casa,venda,3541.7,3020.0,4634.0,10,,janeiro/2027
+São Luís,Cidade Operária,casa,venda,2538.5,1750.0,3246.8,9,,janeiro/2027
+São Luís,Cohafuma,casa,venda,4564.8,3595.1,5636.7,8,,janeiro/2027
+São Luís,Cohajap,casa,venda,5892.9,4805.6,6149.1,11,,janeiro/2027
+São Luís,Cohama,casa,venda,5708.6,4270.8,8129.5,43,7.4,janeiro/2027
+São Luís,Cohama,casa,aluguel,35.2,22.2,61.4,9,7.4,janeiro/2027
+São Luís,Cohaserma,casa,venda,3881.0,2420.5,5252.3,8,,janeiro/2027
+São Luís,Cohatrac,casa,venda,2986.1,2625.0,8627.8,7,,janeiro/2027
+São Luís,Cohatrac IV,casa,venda,2055.6,1950.0,3701.3,7,,janeiro/2027
+São Luís,Forquilha,casa,venda,2333.3,1920.0,3000.0,5,,janeiro/2027
+São Luís,Jardim Eldorado,casa,venda,5933.3,3170.7,7212.5,36,,janeiro/2027
+São Luís,Jardim Renascença,casa,venda,4980.8,2916.7,5600.0,21,8.7,janeiro/2027
+São Luís,Jardim Renascença,casa,aluguel,36.1,25.4,47.8,10,8.7,janeiro/2027
+São Luís,Jardim São Cristóvão,casa,venda,2571.4,2006.0,4736.1,7,,janeiro/2027
+São Luís,Jardim São Francisco,casa,venda,2777.8,1866.8,3162.8,7,,janeiro/2027
+São Luís,Olho d'Água,casa,venda,5164.0,3081.5,7555.9,60,3.88,janeiro/2027
+São Luís,Olho d'Água,casa,aluguel,16.7,7.7,58.6,5,3.88,janeiro/2027
+São Luís,Parque Athenas,casa,venda,3194.4,3000.0,3880.0,5,7.93,janeiro/2027
+São Luís,Parque Athenas,casa,aluguel,21.1,15.6,27.8,5,7.93,janeiro/2027
+São Luís,Planalto Vinhais I,casa,venda,4800.0,4000.0,7419.4,5,,janeiro/2027
+São Luís,Planalto Vinhais II,casa,venda,4177.8,3375.0,4347.2,7,,janeiro/2027
+São Luís,Ponta Dareia,casa,venda,6613.2,5296.3,8231.7,18,,janeiro/2027
+São Luís,Ponta do Farol,casa,venda,6111.1,2541.7,7857.1,15,,janeiro/2027
+São Luís,Quintas do Calhau,casa,venda,4790.5,3311.6,6943.4,24,,janeiro/2027
+São Luís,Recanto dos Vinhais,casa,venda,3611.1,2466.7,6400.0,11,,janeiro/2027
+São Luís,Renascença,casa,venda,2300.0,2065.5,4166.7,9,,janeiro/2027
+São Luís,São Francisco,casa,venda,1416.7,1250.0,2232.1,5,,janeiro/2027
+São Luís,Turu,casa,venda,4500.0,3025.5,6912.7,87,8.27,janeiro/2027
+São Luís,Turu,casa,aluguel,31.0,26.3,50.7,16,8.27,janeiro/2027
+São Luís,Vinhais,casa,venda,3361.1,2436.2,5030.0,14,,janeiro/2027
+São Luís,Calhau,terreno,venda,1077.8,625.0,1552.5,12,,janeiro/2027
+São Luís,Jardim Renascença,terreno,venda,669.4,548.5,750.0,8,,janeiro/2027
+São Luís,Jardim São Cristóvão,terreno,venda,789.2,259.8,2525.3,5,,janeiro/2027
+São Luís,Olho d'Água,terreno,venda,625.0,468.2,836.1,21,,janeiro/2027
+São Luís,Ponta Dareia,terreno,venda,1199.9,920.0,1286.8,7,,janeiro/2027
+São Luís,Quintas do Calhau,terreno,venda,1245.8,1106.2,1395.8,12,,janeiro/2027
+São Luís,Turu,terreno,venda,561.8,228.6,1077.6,19,,janeiro/2027
+São Luís,Calhau,sala,venda,10432.2,5630.7,11354.2,8,10.35,janeiro/2027
+São Luís,Calhau,sala,aluguel,90.0,72.9,100.0,19,10.35,janeiro/2027
+São Luís,Cohama,sala,venda,11030.4,10521.4,11778.7,8,9.6,janeiro/2027
+São Luís,Cohama,sala,aluguel,88.2,69.7,111.8,7,9.6,janeiro/2027
+São Luís,Jardim Renascença,sala,venda,7272.7,5008.3,9351.7,11,13.2,janeiro/2027
+São Luís,Jardim Renascença,sala,aluguel,80.0,63.1,90.7,18,13.2,janeiro/2027
+São Luís,Ponta Dareia,sala,aluguel,100.0,93.2,111.0,10,,janeiro/2027
+São Luís,Renascença,sala,aluguel,71.4,57.9,90.0,9,,janeiro/2027
+São Luís,São Francisco,sala,aluguel,65.5,48.5,117.6,5,,janeiro/2027
+São Luís,Calhau,galpao,aluguel,19.8,13.2,27.1,12,,janeiro/2027
+São Luís,Centro,galpao,aluguel,10.0,9.4,46.9,7,,janeiro/2027
+São Luís,Jardim Renascença,galpao,aluguel,6.8,5.3,17.2,10,,janeiro/2027
+São Luís,Jardim São Cristóvão,galpao,aluguel,20.8,17.8,25.4,12,,janeiro/2027
+São Luís,Maracanã,galpao,aluguel,15.8,10.9,20.4,6,,janeiro/2027
+São Luís,Ponta do Farol,galpao,aluguel,9.6,4.6,15.1,8,,janeiro/2027
+São Luís,Turu,galpao,aluguel,20.0,14.0,30.0,5,,janeiro/2027

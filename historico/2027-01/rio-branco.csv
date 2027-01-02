@@ -1,0 +1,23 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Rio Branco,Aviário,casa,venda,2556.1,1920.0,3000.0,5,,janeiro/2027
+Rio Branco,Baixa da Colina,casa,venda,1638.9,1484.0,2022.0,5,,janeiro/2027
+Rio Branco,Bosque,casa,venda,1920.0,1770.8,2222.2,9,,janeiro/2027
+Rio Branco,Conjunto Guiomard Santos,casa,venda,1527.8,1497.3,1875.2,5,,janeiro/2027
+Rio Branco,Conjunto Universitário,casa,venda,2076.3,2069.0,2133.1,5,,janeiro/2027
+Rio Branco,Estação Experimental,casa,venda,2857.1,2714.3,3846.2,5,,janeiro/2027
+Rio Branco,Floresta Sul,casa,venda,2865.2,2325.9,4794.6,7,,janeiro/2027
+Rio Branco,Isaura Parente,casa,venda,2317.2,1998.2,2596.6,6,,janeiro/2027
+Rio Branco,Jardim Europa,casa,venda,3699.0,2540.0,4903.2,12,,janeiro/2027
+Rio Branco,Jardim Tropical,casa,venda,1091.3,1000.0,1942.9,5,,janeiro/2027
+Rio Branco,Morada do Sol,casa,venda,2268.8,1927.7,3316.0,8,,janeiro/2027
+Rio Branco,Nova Esperança,casa,venda,2305.9,1688.7,3175.0,8,,janeiro/2027
+Rio Branco,Portal da Amazônia,casa,venda,4139.6,3406.2,7205.9,16,,janeiro/2027
+Rio Branco,Raimundo Melo,casa,venda,2000.0,1809.5,2220.0,6,,janeiro/2027
+Rio Branco,São Francisco,casa,venda,3846.2,2119.7,4441.9,7,,janeiro/2027
+Rio Branco,Floresta Sul,apartamento,venda,6078.1,5408.2,6209.7,5,,janeiro/2027
+Rio Branco,Morada do Sol,apartamento,venda,5380.4,5190.8,5660.4,5,,janeiro/2027
+Rio Branco,Bosque,terreno,venda,963.5,799.1,1007.6,8,,janeiro/2027
+Rio Branco,Isaura Parente,terreno,venda,821.8,755.6,1156.6,5,,janeiro/2027
+Rio Branco,Portal da Amazônia,terreno,venda,521.6,480.8,581.6,8,,janeiro/2027
+Rio Branco,Bosque,sala,aluguel,47.8,36.5,58.1,10,,janeiro/2027
+Rio Branco,Centro,sala,aluguel,41.4,36.8,60.8,8,,janeiro/2027

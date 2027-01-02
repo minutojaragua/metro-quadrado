@@ -1,0 +1,544 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Porto Alegre,Aberta dos Morros,casa,venda,4060.4,3197.6,5259.9,264,8.87,janeiro/2027
+Porto Alegre,Aberta dos Morros,casa,aluguel,30.0,24.4,35.6,47,8.87,janeiro/2027
+Porto Alegre,Agronomia,casa,venda,4217.0,3300.8,5986.0,59,9.22,janeiro/2027
+Porto Alegre,Agronomia,casa,aluguel,32.4,17.7,45.9,6,9.22,janeiro/2027
+Porto Alegre,Alphaville,casa,venda,8591.3,7452.5,8854.3,41,,janeiro/2027
+Porto Alegre,Anchieta,casa,venda,3217.6,2025.5,4719.3,14,,janeiro/2027
+Porto Alegre,Arquipélago,casa,venda,4305.6,2772.9,6461.2,28,,janeiro/2027
+Porto Alegre,Auxiliadora,casa,venda,6575.1,4739.6,8166.4,28,6.62,janeiro/2027
+Porto Alegre,Auxiliadora,casa,aluguel,36.3,27.9,44.2,23,6.62,janeiro/2027
+Porto Alegre,Azenha,casa,venda,4201.5,3464.8,5545.1,40,8.77,janeiro/2027
+Porto Alegre,Azenha,casa,aluguel,30.7,20.8,33.4,11,8.77,janeiro/2027
+Porto Alegre,Bela Vista,casa,venda,6452.9,4793.0,10051.9,28,6.19,janeiro/2027
+Porto Alegre,Bela Vista,casa,aluguel,33.3,29.9,34.4,7,6.19,janeiro/2027
+Porto Alegre,Belém Novo,casa,venda,5731.3,3533.3,8883.2,105,3.94,janeiro/2027
+Porto Alegre,Belém Novo,casa,aluguel,18.8,17.5,20.0,5,3.94,janeiro/2027
+Porto Alegre,Belém Velho,casa,venda,2990.0,1762.1,4540.2,43,,janeiro/2027
+Porto Alegre,Boa Vista,casa,venda,5938.7,4485.7,7432.9,54,6.73,janeiro/2027
+Porto Alegre,Boa Vista,casa,aluguel,33.3,24.9,49.6,25,6.73,janeiro/2027
+Porto Alegre,Boa Vista do Sul,casa,venda,2844.6,2222.5,3626.5,11,,janeiro/2027
+Porto Alegre,Bom Fim,casa,venda,7150.0,5520.8,8562.5,8,,janeiro/2027
+Porto Alegre,Bom Jesus,casa,venda,2697.5,2351.7,3358.0,32,8.36,janeiro/2027
+Porto Alegre,Bom Jesus,casa,aluguel,18.8,14.6,26.4,13,8.36,janeiro/2027
+Porto Alegre,Camaquã,casa,venda,3902.4,3200.0,4772.7,61,7.96,janeiro/2027
+Porto Alegre,Camaquã,casa,aluguel,25.9,21.1,32.0,38,7.96,janeiro/2027
+Porto Alegre,Campo Novo,casa,venda,4204.1,3168.3,5400.0,45,7.88,janeiro/2027
+Porto Alegre,Campo Novo,casa,aluguel,27.6,24.2,30.9,15,7.88,janeiro/2027
+Porto Alegre,Cascata,casa,venda,2894.7,1795.5,4063.1,75,,janeiro/2027
+Porto Alegre,Cavalhada,casa,venda,3884.9,2868.4,4831.6,155,6.67,janeiro/2027
+Porto Alegre,Cavalhada,casa,aluguel,21.6,17.9,34.9,18,6.67,janeiro/2027
+Porto Alegre,Central Parque,casa,venda,7171.9,6000.1,11850.2,6,,janeiro/2027
+Porto Alegre,Centro Histórico,casa,venda,4511.6,3573.1,6472.3,36,8.78,janeiro/2027
+Porto Alegre,Centro Histórico,casa,aluguel,33.0,25.4,51.4,19,8.78,janeiro/2027
+Porto Alegre,Chácara das Pedras,casa,venda,5967.0,4622.1,6975.0,141,7.44,janeiro/2027
+Porto Alegre,Chácara das Pedras,casa,aluguel,37.0,25.0,50.0,37,7.44,janeiro/2027
+Porto Alegre,Chapéu do Sol,casa,venda,6409.1,4048.0,7905.0,35,5.99,janeiro/2027
+Porto Alegre,Chapéu do Sol,casa,aluguel,32.0,25.7,50.8,7,5.99,janeiro/2027
+Porto Alegre,Cidade Baixa,casa,venda,4517.2,2970.6,6399.4,43,7.46,janeiro/2027
+Porto Alegre,Cidade Baixa,casa,aluguel,28.1,22.4,42.1,14,7.46,janeiro/2027
+Porto Alegre,Coronel Aparício Borges,casa,venda,3333.3,2230.8,4347.8,53,8.93,janeiro/2027
+Porto Alegre,Coronel Aparício Borges,casa,aluguel,24.8,22.2,27.0,5,8.93,janeiro/2027
+Porto Alegre,Costa e Silva,casa,venda,2814.5,2310.4,3926.8,44,,janeiro/2027
+Porto Alegre,Cristal,casa,venda,3981.0,3115.8,5390.7,79,7.23,janeiro/2027
+Porto Alegre,Cristal,casa,aluguel,24.0,19.8,34.3,20,7.23,janeiro/2027
+Porto Alegre,Cristo Redentor,casa,venda,4151.9,3281.9,4740.8,28,6.73,janeiro/2027
+Porto Alegre,Cristo Redentor,casa,aluguel,23.3,19.2,29.9,14,6.73,janeiro/2027
+Porto Alegre,Ecoville,casa,venda,6139.0,5328.7,6852.1,44,9.25,janeiro/2027
+Porto Alegre,Ecoville,casa,aluguel,47.3,40.5,51.2,7,9.25,janeiro/2027
+Porto Alegre,Espírito Santo,casa,venda,3501.7,2830.9,4288.4,172,7.88,janeiro/2027
+Porto Alegre,Espírito Santo,casa,aluguel,23.0,17.0,30.9,61,7.88,janeiro/2027
+Porto Alegre,Extrema,casa,venda,1287.9,1200.0,2285.7,5,,janeiro/2027
+Porto Alegre,Farrapos,casa,venda,2746.0,2128.9,3539.3,34,11.93,janeiro/2027
+Porto Alegre,Farrapos,casa,aluguel,27.3,21.6,39.7,7,11.93,janeiro/2027
+Porto Alegre,Farroupilha,casa,venda,4992.6,4211.5,6041.1,8,,janeiro/2027
+Porto Alegre,Floresta,casa,venda,3432.9,2512.6,5195.1,42,6.85,janeiro/2027
+Porto Alegre,Floresta,casa,aluguel,19.6,17.5,27.6,23,6.85,janeiro/2027
+Porto Alegre,Glória,casa,venda,3204.5,2375.2,4525.8,90,9.77,janeiro/2027
+Porto Alegre,Glória,casa,aluguel,26.1,17.2,33.0,14,9.77,janeiro/2027
+Porto Alegre,Guarujá,casa,venda,3291.1,2666.2,4227.7,163,7.55,janeiro/2027
+Porto Alegre,Guarujá,casa,aluguel,20.7,17.2,27.3,49,7.55,janeiro/2027
+Porto Alegre,Higienópolis,casa,venda,4846.0,3540.6,5910.3,32,8.57,janeiro/2027
+Porto Alegre,Higienópolis,casa,aluguel,34.6,24.6,41.1,20,8.57,janeiro/2027
+Porto Alegre,Hípica,casa,venda,4304.9,3324.2,5443.5,395,8.42,janeiro/2027
+Porto Alegre,Hípica,casa,aluguel,30.2,24.4,37.3,55,8.42,janeiro/2027
+Porto Alegre,Humaitá,casa,venda,4326.9,3776.6,5005.6,27,7.1,janeiro/2027
+Porto Alegre,Humaitá,casa,aluguel,25.6,20.8,27.9,15,7.1,janeiro/2027
+Porto Alegre,Independência,casa,venda,5600.0,4035.7,8780.0,7,6.43,janeiro/2027
+Porto Alegre,Independência,casa,aluguel,30.0,26.5,34.2,11,6.43,janeiro/2027
+Porto Alegre,Ipanema,casa,venda,3674.4,2946.0,4681.2,240,8.82,janeiro/2027
+Porto Alegre,Ipanema,casa,aluguel,27.0,22.0,35.1,100,8.82,janeiro/2027
+Porto Alegre,Jardim Botânico,casa,venda,4291.1,3440.8,5205.8,32,9.96,janeiro/2027
+Porto Alegre,Jardim Botânico,casa,aluguel,35.6,28.7,42.1,7,9.96,janeiro/2027
+Porto Alegre,Jardim Carvalho,casa,venda,3538.5,2232.5,6658.9,55,13.57,janeiro/2027
+Porto Alegre,Jardim Carvalho,casa,aluguel,40.0,22.9,45.6,25,13.57,janeiro/2027
+Porto Alegre,Jardim do Salso,casa,venda,3866.7,3181.8,4407.0,25,8.75,janeiro/2027
+Porto Alegre,Jardim do Salso,casa,aluguel,28.2,22.3,32.0,12,8.75,janeiro/2027
+Porto Alegre,Jardim Europa,casa,venda,4491.6,3791.7,6794.3,7,,janeiro/2027
+Porto Alegre,Jardim Floresta,casa,venda,3447.2,2678.9,4806.0,60,9.12,janeiro/2027
+Porto Alegre,Jardim Floresta,casa,aluguel,26.2,16.3,30.2,8,9.12,janeiro/2027
+Porto Alegre,Jardim Isabel,casa,venda,4318.2,3481.7,5285.7,91,7.03,janeiro/2027
+Porto Alegre,Jardim Isabel,casa,aluguel,25.3,24.2,34.1,5,7.03,janeiro/2027
+Porto Alegre,Jardim Itu,casa,venda,4153.4,3358.3,5200.0,137,8.58,janeiro/2027
+Porto Alegre,Jardim Itu,casa,aluguel,29.7,24.4,36.9,25,8.58,janeiro/2027
+Porto Alegre,Jardim Itu Sabará,casa,venda,4158.0,3151.4,5180.6,90,7.59,janeiro/2027
+Porto Alegre,Jardim Itu Sabará,casa,aluguel,26.3,21.5,33.4,23,7.59,janeiro/2027
+Porto Alegre,Jardim Leopoldina,casa,venda,3559.1,2780.8,4938.1,31,8.7,janeiro/2027
+Porto Alegre,Jardim Leopoldina,casa,aluguel,25.8,21.0,29.5,6,8.7,janeiro/2027
+Porto Alegre,Jardim Lindóia,casa,venda,4493.0,3672.8,5446.0,56,8.41,janeiro/2027
+Porto Alegre,Jardim Lindóia,casa,aluguel,31.5,26.5,42.7,24,8.41,janeiro/2027
+Porto Alegre,Jardim Planalto,casa,venda,4320.7,3493.2,5066.0,46,8.75,janeiro/2027
+Porto Alegre,Jardim Planalto,casa,aluguel,31.5,30.5,33.7,6,8.75,janeiro/2027
+Porto Alegre,Jardim Sabará,casa,venda,3736.6,3057.7,4922.5,88,9.06,janeiro/2027
+Porto Alegre,Jardim Sabará,casa,aluguel,28.2,21.1,33.5,16,9.06,janeiro/2027
+Porto Alegre,Jardim São Pedro,casa,venda,3338.1,2688.0,4029.9,52,8.99,janeiro/2027
+Porto Alegre,Jardim São Pedro,casa,aluguel,25.0,23.6,27.2,5,8.99,janeiro/2027
+Porto Alegre,Lageado,casa,venda,2505.3,1886.3,3580.0,31,,janeiro/2027
+Porto Alegre,Lagos de Nova Ipanema,casa,venda,4781.9,4271.4,5575.5,17,,janeiro/2027
+Porto Alegre,Lami,casa,venda,1880.3,1714.0,2947.2,18,,janeiro/2027
+Porto Alegre,Lomba Pínheiro,casa,venda,4292.9,2374.4,5686.5,88,6.35,janeiro/2027
+Porto Alegre,Lomba Pínheiro,casa,aluguel,22.7,17.6,31.1,10,6.35,janeiro/2027
+Porto Alegre,Mário Quintana,casa,venda,4440.0,3300.0,5416.7,101,7.11,janeiro/2027
+Porto Alegre,Mário Quintana,casa,aluguel,26.3,21.3,29.5,9,7.11,janeiro/2027
+Porto Alegre,Medianeira,casa,venda,3279.1,2578.3,4474.6,100,7.98,janeiro/2027
+Porto Alegre,Medianeira,casa,aluguel,21.8,18.5,29.1,25,7.98,janeiro/2027
+Porto Alegre,Menino Deus,casa,venda,4580.6,3400.0,6044.9,90,7.91,janeiro/2027
+Porto Alegre,Menino Deus,casa,aluguel,30.2,23.1,46.0,52,7.91,janeiro/2027
+Porto Alegre,Moinhos de Vento,casa,venda,5888.5,4799.2,9582.6,18,8.54,janeiro/2027
+Porto Alegre,Moinhos de Vento,casa,aluguel,41.9,28.5,63.3,18,8.54,janeiro/2027
+Porto Alegre,Mont Serrat,casa,venda,8983.1,7857.9,9697.0,9,3.91,janeiro/2027
+Porto Alegre,Mont Serrat,casa,aluguel,29.3,26.7,33.6,8,3.91,janeiro/2027
+Porto Alegre,Morro Santana,casa,venda,3457.3,2937.5,4507.0,60,9.41,janeiro/2027
+Porto Alegre,Morro Santana,casa,aluguel,27.1,20.0,35.7,14,9.41,janeiro/2027
+Porto Alegre,Navegantes,casa,venda,3500.0,2549.3,4559.9,23,7.78,janeiro/2027
+Porto Alegre,Navegantes,casa,aluguel,22.7,21.0,34.7,9,7.78,janeiro/2027
+Porto Alegre,Nonoai,casa,venda,3432.7,2639.8,4705.9,125,8.67,janeiro/2027
+Porto Alegre,Nonoai,casa,aluguel,24.8,16.1,29.6,32,8.67,janeiro/2027
+Porto Alegre,Parque dos Maias,casa,venda,2867.4,2504.6,3913.1,14,,janeiro/2027
+Porto Alegre,Parque Santa Fé,casa,venda,3244.4,2581.4,3997.3,112,6.18,janeiro/2027
+Porto Alegre,Parque Santa Fé,casa,aluguel,16.7,16.1,17.4,6,6.18,janeiro/2027
+Porto Alegre,Partenon,casa,venda,3500.0,2751.2,4571.4,117,7.68,janeiro/2027
+Porto Alegre,Partenon,casa,aluguel,22.4,19.3,26.8,25,7.68,janeiro/2027
+Porto Alegre,Passo da Areia,casa,venda,4312.5,3171.1,5256.4,56,10.46,janeiro/2027
+Porto Alegre,Passo da Areia,casa,aluguel,37.6,27.5,42.9,21,10.46,janeiro/2027
+Porto Alegre,Passo das Pedras,casa,venda,3045.6,2282.5,4789.7,60,10.2,janeiro/2027
+Porto Alegre,Passo das Pedras,casa,aluguel,25.9,20.7,29.2,16,10.2,janeiro/2027
+Porto Alegre,Pedra Redonda,casa,venda,5659.1,4553.0,8476.1,72,10.67,janeiro/2027
+Porto Alegre,Pedra Redonda,casa,aluguel,50.3,40.8,55.0,18,10.67,janeiro/2027
+Porto Alegre,Petrópolis,casa,venda,4790.4,3858.4,6545.9,102,6.81,janeiro/2027
+Porto Alegre,Petrópolis,casa,aluguel,27.2,21.7,31.7,44,6.81,janeiro/2027
+Porto Alegre,Poa,casa,venda,3750.0,2681.8,4500.0,5,,janeiro/2027
+Porto Alegre,Ponta Grossa,casa,venda,3441.5,2314.3,4378.5,72,8.02,janeiro/2027
+Porto Alegre,Ponta Grossa,casa,aluguel,23.0,17.5,27.1,15,8.02,janeiro/2027
+Porto Alegre,Praia de Belas,casa,venda,7569.7,7000.0,8100.0,5,,janeiro/2027
+Porto Alegre,Protásio Alves,casa,venda,3769.8,2643.2,4937.0,49,,janeiro/2027
+Porto Alegre,Restinga,casa,venda,2935.0,2201.9,4925.9,90,,janeiro/2027
+Porto Alegre,Rio Branco,casa,venda,6285.7,5266.3,7801.4,29,6.28,janeiro/2027
+Porto Alegre,Rio Branco,casa,aluguel,32.9,28.0,43.3,16,6.28,janeiro/2027
+Porto Alegre,Rubem Berta,casa,venda,2480.8,1832.8,3055.8,68,11.75,janeiro/2027
+Porto Alegre,Rubem Berta,casa,aluguel,24.3,15.7,26.2,12,11.75,janeiro/2027
+Porto Alegre,Santa Cecília,casa,venda,3990.0,3524.9,5290.0,13,11.82,janeiro/2027
+Porto Alegre,Santa Cecília,casa,aluguel,39.3,34.3,59.3,7,11.82,janeiro/2027
+Porto Alegre,Santa Fé,casa,venda,3125.0,2644.8,3624.9,7,,janeiro/2027
+Porto Alegre,Santa Maria Goretti,casa,venda,3252.2,2589.0,3959.9,42,9.41,janeiro/2027
+Porto Alegre,Santa Maria Goretti,casa,aluguel,25.5,21.5,29.1,10,9.41,janeiro/2027
+Porto Alegre,Santa Rosa de Lima,casa,venda,2511.0,1871.7,3012.5,64,,janeiro/2027
+Porto Alegre,Santa Tereza,casa,venda,3434.4,2574.7,4509.5,106,7.97,janeiro/2027
+Porto Alegre,Santa Tereza,casa,aluguel,22.8,19.7,31.1,36,7.97,janeiro/2027
+Porto Alegre,Santana,casa,venda,4639.7,3632.2,6128.6,70,8.64,janeiro/2027
+Porto Alegre,Santana,casa,aluguel,33.4,28.3,37.2,24,8.64,janeiro/2027
+Porto Alegre,Santo Antônio,casa,venda,3520.7,2578.2,4830.9,42,6.61,janeiro/2027
+Porto Alegre,Santo Antônio,casa,aluguel,19.4,16.0,21.4,7,6.61,janeiro/2027
+Porto Alegre,São Geraldo,casa,venda,3767.9,2643.8,4764.0,40,6.43,janeiro/2027
+Porto Alegre,São Geraldo,casa,aluguel,20.2,16.5,28.9,22,6.43,janeiro/2027
+Porto Alegre,São João,casa,venda,4013.2,3535.5,6241.1,27,10.41,janeiro/2027
+Porto Alegre,São João,casa,aluguel,34.8,21.9,43.2,23,10.41,janeiro/2027
+Porto Alegre,São Sebastião,casa,venda,4731.7,3704.7,6000.0,54,8.45,janeiro/2027
+Porto Alegre,São Sebastião,casa,aluguel,33.3,30.7,43.8,7,8.45,janeiro/2027
+Porto Alegre,Sarandi,casa,venda,4000.0,2925.1,5886.9,271,7.11,janeiro/2027
+Porto Alegre,Sarandi,casa,aluguel,23.7,16.2,33.8,94,7.11,janeiro/2027
+Porto Alegre,Serraria,casa,venda,3397.5,2663.2,4283.3,68,7.84,janeiro/2027
+Porto Alegre,Serraria,casa,aluguel,22.2,20.2,24.7,10,7.84,janeiro/2027
+Porto Alegre,Sétimo Céu,casa,venda,4380.4,3860.4,5877.5,52,6.77,janeiro/2027
+Porto Alegre,Sétimo Céu,casa,aluguel,24.7,18.5,28.7,5,6.77,janeiro/2027
+Porto Alegre,Teresópolis,casa,venda,4166.7,3066.7,5484.7,116,7.03,janeiro/2027
+Porto Alegre,Teresópolis,casa,aluguel,24.4,19.3,34.2,43,7.03,janeiro/2027
+Porto Alegre,Terraville,casa,venda,8389.3,6666.7,9876.5,65,6.39,janeiro/2027
+Porto Alegre,Terraville,casa,aluguel,44.7,33.7,54.4,12,6.39,janeiro/2027
+Porto Alegre,Três Figueiras,casa,venda,6348.5,5032.8,9164.6,71,7.73,janeiro/2027
+Porto Alegre,Três Figueiras,casa,aluguel,40.9,28.7,61.0,32,7.73,janeiro/2027
+Porto Alegre,Tristeza,casa,venda,4738.1,3876.4,5833.3,205,7.93,janeiro/2027
+Porto Alegre,Tristeza,casa,aluguel,31.3,22.5,35.7,60,7.93,janeiro/2027
+Porto Alegre,Verdes Campos,casa,venda,4804.7,4601.6,5550.0,8,,janeiro/2027
+Porto Alegre,Vila Assunção,casa,venda,5346.2,3781.7,7257.1,141,7.09,janeiro/2027
+Porto Alegre,Vila Assunção,casa,aluguel,31.6,20.4,40.8,31,7.09,janeiro/2027
+Porto Alegre,Vila Conceição,casa,venda,4272.4,3670.8,6294.4,100,8.76,janeiro/2027
+Porto Alegre,Vila Conceição,casa,aluguel,31.2,25.8,43.9,11,8.76,janeiro/2027
+Porto Alegre,Vila Ipiranga,casa,venda,3909.4,3006.1,5670.6,74,10.1,janeiro/2027
+Porto Alegre,Vila Ipiranga,casa,aluguel,32.9,22.1,42.2,19,10.1,janeiro/2027
+Porto Alegre,Vila Jardim,casa,venda,3636.4,2935.3,5201.4,99,9.01,janeiro/2027
+Porto Alegre,Vila Jardim,casa,aluguel,27.3,20.7,40.2,23,9.01,janeiro/2027
+Porto Alegre,Vila João Pessoa,casa,venda,3595.1,2553.8,4870.2,38,,janeiro/2027
+Porto Alegre,Vila Nova,casa,venda,3934.2,2798.7,5595.9,192,8.3,janeiro/2027
+Porto Alegre,Vila Nova,casa,aluguel,27.2,18.6,38.0,59,8.3,janeiro/2027
+Porto Alegre,Vila Operária,casa,venda,3035.7,2660.4,4121.3,27,,janeiro/2027
+Porto Alegre,Vila São José,casa,venda,3035.7,2605.7,3703.7,13,,janeiro/2027
+Porto Alegre,Aberta dos Morros,apartamento,venda,3924.2,3424.5,4279.8,23,7.28,janeiro/2027
+Porto Alegre,Aberta dos Morros,apartamento,aluguel,23.8,22.0,25.6,5,7.28,janeiro/2027
+Porto Alegre,Agronomia,apartamento,venda,5131.6,3865.6,6029.5,28,,janeiro/2027
+Porto Alegre,Auxiliadora,apartamento,venda,9491.7,6004.4,14470.6,515,7.98,janeiro/2027
+Porto Alegre,Auxiliadora,apartamento,aluguel,63.1,39.7,83.3,177,7.98,janeiro/2027
+Porto Alegre,Azenha,apartamento,venda,5325.3,4080.3,7446.4,197,8.02,janeiro/2027
+Porto Alegre,Azenha,apartamento,aluguel,35.6,30.0,51.6,41,8.02,janeiro/2027
+Porto Alegre,Bela Vista,apartamento,venda,11029.4,7856.5,15939.8,474,6.73,janeiro/2027
+Porto Alegre,Bela Vista,apartamento,aluguel,61.9,44.7,81.0,165,6.73,janeiro/2027
+Porto Alegre,Belém Novo,apartamento,venda,9642.6,7537.7,16875.0,13,,janeiro/2027
+Porto Alegre,Boa Vista,apartamento,venda,10130.4,6995.9,13710.2,267,6.94,janeiro/2027
+Porto Alegre,Boa Vista,apartamento,aluguel,58.6,45.3,92.8,129,6.94,janeiro/2027
+Porto Alegre,Bom Fim,apartamento,venda,6732.6,5039.9,9787.1,319,7.91,janeiro/2027
+Porto Alegre,Bom Fim,apartamento,aluguel,44.4,33.3,60.7,118,7.91,janeiro/2027
+Porto Alegre,Bom Jesus,apartamento,venda,5290.7,4188.7,6379.4,116,10.14,janeiro/2027
+Porto Alegre,Bom Jesus,apartamento,aluguel,44.7,36.5,51.1,44,10.14,janeiro/2027
+Porto Alegre,Camaquã,apartamento,venda,4403.0,3594.9,5936.9,151,10.27,janeiro/2027
+Porto Alegre,Camaquã,apartamento,aluguel,37.7,29.1,45.3,38,10.27,janeiro/2027
+Porto Alegre,Campo Novo,apartamento,venda,4037.9,3514.0,4751.3,30,7.34,janeiro/2027
+Porto Alegre,Campo Novo,apartamento,aluguel,24.7,22.3,31.7,7,7.34,janeiro/2027
+Porto Alegre,Cascata,apartamento,venda,5302.9,4220.5,5769.6,10,,janeiro/2027
+Porto Alegre,Cavalhada,apartamento,venda,4594.6,3674.8,5718.1,179,7.7,janeiro/2027
+Porto Alegre,Cavalhada,apartamento,aluguel,29.5,23.0,36.5,58,7.7,janeiro/2027
+Porto Alegre,Central Parque,apartamento,venda,11844.0,10026.6,13559.9,66,5.52,janeiro/2027
+Porto Alegre,Central Parque,apartamento,aluguel,54.5,43.0,68.5,19,5.52,janeiro/2027
+Porto Alegre,Centro Histórico,apartamento,venda,4761.9,3653.2,6468.1,647,8.92,janeiro/2027
+Porto Alegre,Centro Histórico,apartamento,aluguel,35.4,26.0,50.0,254,8.92,janeiro/2027
+Porto Alegre,Chácara das Pedras,apartamento,venda,7733.2,5814.0,10895.5,117,7.39,janeiro/2027
+Porto Alegre,Chácara das Pedras,apartamento,aluguel,47.6,39.4,67.2,51,7.39,janeiro/2027
+Porto Alegre,Chapéu do Sol,apartamento,venda,2619.4,2058.8,3790.3,33,8.75,janeiro/2027
+Porto Alegre,Chapéu do Sol,apartamento,aluguel,19.1,16.5,22.2,16,8.75,janeiro/2027
+Porto Alegre,Cidade Baixa,apartamento,venda,6196.8,4551.3,9872.1,414,9.06,janeiro/2027
+Porto Alegre,Cidade Baixa,apartamento,aluguel,46.8,35.0,70.0,177,9.06,janeiro/2027
+Porto Alegre,Coronel Aparício Borges,apartamento,venda,4918.4,4230.8,6190.5,11,,janeiro/2027
+Porto Alegre,Costa e Silva,apartamento,venda,4978.6,3969.8,5570.4,36,8.15,janeiro/2027
+Porto Alegre,Costa e Silva,apartamento,aluguel,33.8,28.3,36.1,6,8.15,janeiro/2027
+Porto Alegre,Cristal,apartamento,venda,4673.9,3647.3,7224.5,287,9.45,janeiro/2027
+Porto Alegre,Cristal,apartamento,aluguel,36.8,26.8,45.4,87,9.45,janeiro/2027
+Porto Alegre,Cristo Redentor,apartamento,venda,6112.2,4528.0,8258.3,263,7.85,janeiro/2027
+Porto Alegre,Cristo Redentor,apartamento,aluguel,40.0,29.8,51.7,101,7.85,janeiro/2027
+Porto Alegre,Ecoville,apartamento,venda,4807.7,4032.3,6791.7,9,,janeiro/2027
+Porto Alegre,Espírito Santo,apartamento,venda,3420.4,2524.5,3569.2,6,,janeiro/2027
+Porto Alegre,Farrapos,apartamento,venda,5785.7,5205.7,7032.7,47,8.05,janeiro/2027
+Porto Alegre,Farrapos,apartamento,aluguel,38.8,32.0,46.3,25,8.05,janeiro/2027
+Porto Alegre,Farroupilha,apartamento,venda,6102.0,4545.5,9821.4,205,10.21,janeiro/2027
+Porto Alegre,Farroupilha,apartamento,aluguel,51.9,28.9,73.7,57,10.21,janeiro/2027
+Porto Alegre,Floresta,apartamento,venda,4761.9,3507.5,7337.5,273,8.82,janeiro/2027
+Porto Alegre,Floresta,apartamento,aluguel,35.0,26.6,48.2,103,8.82,janeiro/2027
+Porto Alegre,Glória,apartamento,venda,4682.7,3609.1,6139.0,138,9.35,janeiro/2027
+Porto Alegre,Glória,apartamento,aluguel,36.5,27.4,46.5,42,9.35,janeiro/2027
+Porto Alegre,Golden Lake,apartamento,venda,21168.8,8983.6,22341.7,12,,janeiro/2027
+Porto Alegre,Guarujá,apartamento,venda,4255.3,3820.0,4948.2,17,7.3,janeiro/2027
+Porto Alegre,Guarujá,apartamento,aluguel,25.9,21.5,27.1,8,7.3,janeiro/2027
+Porto Alegre,Higienópolis,apartamento,venda,7976.8,5540.9,11203.9,302,6.26,janeiro/2027
+Porto Alegre,Higienópolis,apartamento,aluguel,41.6,29.2,53.1,81,6.26,janeiro/2027
+Porto Alegre,Hípica,apartamento,venda,4313.7,3087.4,5000.0,41,6.68,janeiro/2027
+Porto Alegre,Hípica,apartamento,aluguel,24.0,23.6,28.2,7,6.68,janeiro/2027
+Porto Alegre,Humaitá,apartamento,venda,4166.7,3418.7,5070.4,125,8.96,janeiro/2027
+Porto Alegre,Humaitá,apartamento,aluguel,31.1,24.0,42.3,101,8.96,janeiro/2027
+Porto Alegre,Independência,apartamento,venda,6586.8,4647.5,9145.5,279,7.72,janeiro/2027
+Porto Alegre,Independência,apartamento,aluguel,42.4,28.2,62.5,127,7.72,janeiro/2027
+Porto Alegre,Ipanema,apartamento,venda,5356.2,4334.7,5843.8,76,7.62,janeiro/2027
+Porto Alegre,Ipanema,apartamento,aluguel,34.0,26.2,40.0,29,7.62,janeiro/2027
+Porto Alegre,Jardim Botânico,apartamento,venda,7266.3,5227.5,9601.1,300,8.26,janeiro/2027
+Porto Alegre,Jardim Botânico,apartamento,aluguel,50.0,32.9,69.9,131,8.26,janeiro/2027
+Porto Alegre,Jardim Carvalho,apartamento,venda,5674.6,4364.3,6817.3,130,8.63,janeiro/2027
+Porto Alegre,Jardim Carvalho,apartamento,aluguel,40.8,32.2,46.2,66,8.63,janeiro/2027
+Porto Alegre,Jardim do Salso,apartamento,venda,6470.0,4279.1,10241.7,172,10.24,janeiro/2027
+Porto Alegre,Jardim do Salso,apartamento,aluguel,55.2,43.4,69.0,93,10.24,janeiro/2027
+Porto Alegre,Jardim Dona Leopoldina,apartamento,venda,3763.6,3332.3,4599.2,16,,janeiro/2027
+Porto Alegre,Jardim Europa,apartamento,venda,14794.4,10011.0,17727.9,114,6.34,janeiro/2027
+Porto Alegre,Jardim Europa,apartamento,aluguel,78.2,66.3,91.4,71,6.34,janeiro/2027
+Porto Alegre,Jardim Floresta,apartamento,venda,4982.6,3768.5,6131.4,50,8.94,janeiro/2027
+Porto Alegre,Jardim Floresta,apartamento,aluguel,37.1,35.2,44.0,6,8.94,janeiro/2027
+Porto Alegre,Jardim Ipiranga,apartamento,venda,4604.2,3968.8,5625.0,6,,janeiro/2027
+Porto Alegre,Jardim Itu,apartamento,venda,5042.7,4126.9,6514.8,160,5.97,janeiro/2027
+Porto Alegre,Jardim Itu,apartamento,aluguel,25.1,23.1,33.9,17,5.97,janeiro/2027
+Porto Alegre,Jardim Itu Sabará,apartamento,venda,5319.4,4331.3,6377.1,117,8.03,janeiro/2027
+Porto Alegre,Jardim Itu Sabará,apartamento,aluguel,35.6,27.6,41.9,28,8.03,janeiro/2027
+Porto Alegre,Jardim Leopoldina,apartamento,venda,3534.3,3031.1,4243.9,136,9.54,janeiro/2027
+Porto Alegre,Jardim Leopoldina,apartamento,aluguel,28.1,22.4,33.8,34,9.54,janeiro/2027
+Porto Alegre,Jardim Lindóia,apartamento,venda,6776.3,5000.0,9449.5,231,6.78,janeiro/2027
+Porto Alegre,Jardim Lindóia,apartamento,aluguel,38.3,29.1,50.8,56,6.78,janeiro/2027
+Porto Alegre,Jardim Planalto,apartamento,venda,5764.7,4628.9,7138.1,85,6.58,janeiro/2027
+Porto Alegre,Jardim Planalto,apartamento,aluguel,31.6,22.9,38.2,7,6.58,janeiro/2027
+Porto Alegre,Jardim Sabará,apartamento,venda,5237.6,4004.1,6880.9,82,10.63,janeiro/2027
+Porto Alegre,Jardim Sabará,apartamento,aluguel,46.4,33.5,52.0,41,10.63,janeiro/2027
+Porto Alegre,Jardim São Pedro,apartamento,venda,5308.7,4310.0,7229.4,64,7.78,janeiro/2027
+Porto Alegre,Jardim São Pedro,apartamento,aluguel,34.4,31.4,37.2,17,7.78,janeiro/2027
+Porto Alegre,Leopoldina,apartamento,venda,3289.5,3252.7,3859.5,6,,janeiro/2027
+Porto Alegre,Lomba Pínheiro,apartamento,venda,3974.4,3036.2,4658.6,47,9.63,janeiro/2027
+Porto Alegre,Lomba Pínheiro,apartamento,aluguel,31.9,24.4,32.9,7,9.63,janeiro/2027
+Porto Alegre,Mário Quintana,apartamento,venda,3552.6,2709.0,4534.9,53,9.56,janeiro/2027
+Porto Alegre,Mário Quintana,apartamento,aluguel,28.3,22.5,33.4,6,9.56,janeiro/2027
+Porto Alegre,Medianeira,apartamento,venda,3925.2,3222.9,4790.1,136,8.96,janeiro/2027
+Porto Alegre,Medianeira,apartamento,aluguel,29.3,22.3,33.0,43,8.96,janeiro/2027
+Porto Alegre,Menino Deus,apartamento,venda,7656.2,5129.9,11307.7,729,6.5,janeiro/2027
+Porto Alegre,Menino Deus,apartamento,aluguel,41.5,31.5,56.5,157,6.5,janeiro/2027
+Porto Alegre,Moinhos de Vento,apartamento,venda,11429.0,7230.8,17099.7,403,5.41,janeiro/2027
+Porto Alegre,Moinhos de Vento,apartamento,aluguel,51.5,37.0,77.4,183,5.41,janeiro/2027
+Porto Alegre,Mont Serrat,apartamento,venda,9135.8,6809.4,13446.2,324,6.69,janeiro/2027
+Porto Alegre,Mont Serrat,apartamento,aluguel,50.9,38.9,79.1,140,6.69,janeiro/2027
+Porto Alegre,Morro Santana,apartamento,venda,4545.5,3824.7,5602.5,127,7.47,janeiro/2027
+Porto Alegre,Morro Santana,apartamento,aluguel,28.3,24.7,37.2,49,7.47,janeiro/2027
+Porto Alegre,Navegantes,apartamento,venda,3513.8,2940.1,5092.0,84,7.89,janeiro/2027
+Porto Alegre,Navegantes,apartamento,aluguel,23.1,18.8,45.2,21,7.89,janeiro/2027
+Porto Alegre,Nonoai,apartamento,venda,4177.2,3362.6,5052.7,122,8.33,janeiro/2027
+Porto Alegre,Nonoai,apartamento,aluguel,29.0,25.2,37.1,55,8.33,janeiro/2027
+Porto Alegre,Parque dos Maias,apartamento,venda,2666.3,2273.4,3091.9,54,,janeiro/2027
+Porto Alegre,Parque dos Mayas,apartamento,venda,2142.9,2000.0,2250.0,5,,janeiro/2027
+Porto Alegre,Parque Santa Fé,apartamento,venda,4067.5,3251.9,5000.0,83,8.11,janeiro/2027
+Porto Alegre,Parque Santa Fé,apartamento,aluguel,27.5,20.9,29.5,11,8.11,janeiro/2027
+Porto Alegre,Partenon,apartamento,venda,4879.5,3762.3,6714.1,250,10.18,janeiro/2027
+Porto Alegre,Partenon,apartamento,aluguel,41.4,28.6,55.5,128,10.18,janeiro/2027
+Porto Alegre,Passo da Areia,apartamento,venda,7352.6,5000.0,10312.7,436,8.62,janeiro/2027
+Porto Alegre,Passo da Areia,apartamento,aluguel,52.8,38.7,71.2,163,8.62,janeiro/2027
+Porto Alegre,Passo das Pedras,apartamento,venda,4264.7,3285.7,5052.3,61,7.68,janeiro/2027
+Porto Alegre,Passo das Pedras,apartamento,aluguel,27.3,24.4,31.6,31,7.68,janeiro/2027
+Porto Alegre,Pedra Redonda,apartamento,venda,5952.7,4758.6,13278.2,14,,janeiro/2027
+Porto Alegre,Petrópolis,apartamento,venda,9047.1,5539.6,13785.2,1054,6.63,janeiro/2027
+Porto Alegre,Petrópolis,apartamento,aluguel,50.0,34.4,69.3,372,6.63,janeiro/2027
+Porto Alegre,Ponta Grossa,apartamento,venda,4659.8,4325.0,5119.8,12,,janeiro/2027
+Porto Alegre,Praia de Belas,apartamento,venda,8169.0,4873.7,13993.3,171,6.71,janeiro/2027
+Porto Alegre,Praia de Belas,apartamento,aluguel,45.7,32.0,75.6,23,6.71,janeiro/2027
+Porto Alegre,Protásio Alves,apartamento,venda,4637.9,3746.9,5579.0,91,7.22,janeiro/2027
+Porto Alegre,Protásio Alves,apartamento,aluguel,27.9,22.4,35.4,19,7.22,janeiro/2027
+Porto Alegre,Restinga,apartamento,venda,3354.9,2573.0,4133.2,90,8.62,janeiro/2027
+Porto Alegre,Restinga,apartamento,aluguel,24.1,21.6,30.5,35,8.62,janeiro/2027
+Porto Alegre,Rio Branco,apartamento,venda,8465.6,5161.7,13760.5,613,7.24,janeiro/2027
+Porto Alegre,Rio Branco,apartamento,aluguel,51.1,35.7,73.7,169,7.24,janeiro/2027
+Porto Alegre,Rubem Berta,apartamento,venda,3048.6,2283.6,4086.0,146,9.57,janeiro/2027
+Porto Alegre,Rubem Berta,apartamento,aluguel,24.3,19.5,30.1,45,9.57,janeiro/2027
+Porto Alegre,Santa Cecília,apartamento,venda,5837.3,4334.3,11290.2,166,7.2,janeiro/2027
+Porto Alegre,Santa Cecília,apartamento,aluguel,35.0,27.4,49.7,46,7.2,janeiro/2027
+Porto Alegre,Santa Fé,apartamento,venda,5084.4,4834.7,5621.0,11,,janeiro/2027
+Porto Alegre,Santa Maria Goretti,apartamento,venda,4902.0,3618.7,6886.5,80,4.85,janeiro/2027
+Porto Alegre,Santa Maria Goretti,apartamento,aluguel,19.8,18.1,48.9,8,4.85,janeiro/2027
+Porto Alegre,Santa Rosa de Lima,apartamento,venda,3008.5,2367.9,3912.0,47,9.77,janeiro/2027
+Porto Alegre,Santa Rosa de Lima,apartamento,aluguel,24.5,23.3,30.1,15,9.77,janeiro/2027
+Porto Alegre,Santa Tereza,apartamento,venda,4444.4,3375.8,6148.1,135,7.78,janeiro/2027
+Porto Alegre,Santa Tereza,apartamento,aluguel,28.8,22.2,34.3,57,7.78,janeiro/2027
+Porto Alegre,Santana,apartamento,venda,5295.6,4278.2,7092.9,370,8.2,janeiro/2027
+Porto Alegre,Santana,apartamento,aluguel,36.2,27.8,51.7,127,8.2,janeiro/2027
+Porto Alegre,Santana-Santo Antônio,apartamento,venda,6784.6,6353.6,7900.0,6,,janeiro/2027
+Porto Alegre,Santo Antônio,apartamento,venda,4768.9,3951.6,5934.8,160,9.18,janeiro/2027
+Porto Alegre,Santo Antônio,apartamento,aluguel,36.5,27.6,46.5,58,9.18,janeiro/2027
+Porto Alegre,São Geraldo,apartamento,venda,4574.3,3593.8,6551.5,162,8.39,janeiro/2027
+Porto Alegre,São Geraldo,apartamento,aluguel,32.0,22.4,42.9,77,8.39,janeiro/2027
+Porto Alegre,São João,apartamento,venda,5593.2,4121.1,8507.8,291,9.18,janeiro/2027
+Porto Alegre,São João,apartamento,aluguel,42.8,29.1,58.3,106,9.18,janeiro/2027
+Porto Alegre,São Sebastião,apartamento,venda,5137.9,3974.0,7296.0,163,9.6,janeiro/2027
+Porto Alegre,São Sebastião,apartamento,aluguel,41.1,28.5,52.1,69,9.6,janeiro/2027
+Porto Alegre,Sarandi,apartamento,venda,4483.5,3574.4,6163.9,242,7.17,janeiro/2027
+Porto Alegre,Sarandi,apartamento,aluguel,26.8,21.2,38.4,95,7.17,janeiro/2027
+Porto Alegre,Teresópolis,apartamento,venda,4783.9,3614.2,6331.0,196,9.61,janeiro/2027
+Porto Alegre,Teresópolis,apartamento,aluguel,38.3,28.2,57.0,67,9.61,janeiro/2027
+Porto Alegre,Três Figueiras,apartamento,venda,14117.1,11020.8,16678.4,198,6.56,janeiro/2027
+Porto Alegre,Três Figueiras,apartamento,aluguel,77.2,56.7,97.4,65,6.56,janeiro/2027
+Porto Alegre,Tristeza,apartamento,venda,6812.5,4633.3,9415.4,300,6.66,janeiro/2027
+Porto Alegre,Tristeza,apartamento,aluguel,37.8,31.0,49.2,53,6.66,janeiro/2027
+Porto Alegre,Vila Assunção,apartamento,venda,7496.6,4726.5,9279.1,32,7.76,janeiro/2027
+Porto Alegre,Vila Assunção,apartamento,aluguel,48.5,34.1,76.2,48,7.76,janeiro/2027
+Porto Alegre,Vila Conceição,apartamento,venda,4166.7,3325.0,6235.8,21,,janeiro/2027
+Porto Alegre,Vila Ipiranga,apartamento,venda,5504.3,4368.3,7567.5,244,9.22,janeiro/2027
+Porto Alegre,Vila Ipiranga,apartamento,aluguel,42.3,34.6,54.4,88,9.22,janeiro/2027
+Porto Alegre,Vila Jardim,apartamento,venda,5427.8,4029.1,8073.2,82,6.81,janeiro/2027
+Porto Alegre,Vila Jardim,apartamento,aluguel,30.8,25.1,40.2,27,6.81,janeiro/2027
+Porto Alegre,Vila João Pessoa,apartamento,venda,4943.7,3928.9,5929.9,38,,janeiro/2027
+Porto Alegre,Vila Nova,apartamento,venda,3780.6,3078.4,4778.1,152,8.25,janeiro/2027
+Porto Alegre,Vila Nova,apartamento,aluguel,26.0,21.2,33.3,69,8.25,janeiro/2027
+Porto Alegre,Vila Operária,apartamento,venda,4500.0,3508.8,5245.5,45,7.36,janeiro/2027
+Porto Alegre,Vila Operária,apartamento,aluguel,27.6,23.6,35.0,8,7.36,janeiro/2027
+Porto Alegre,Vila São José,apartamento,venda,4135.6,3863.6,4705.9,21,7.69,janeiro/2027
+Porto Alegre,Vila São José,apartamento,aluguel,26.5,21.4,26.7,5,7.69,janeiro/2027
+Porto Alegre,Aberta dos Morros,terreno,venda,797.8,598.7,1021.1,110,,janeiro/2027
+Porto Alegre,Agronomia,terreno,venda,533.3,458.1,767.3,20,,janeiro/2027
+Porto Alegre,Anchieta,terreno,venda,1027.4,931.3,1142.0,28,,janeiro/2027
+Porto Alegre,Arquipélago,terreno,venda,400.0,219.3,685.3,11,,janeiro/2027
+Porto Alegre,Azenha,terreno,venda,1844.6,1435.4,2028.4,9,,janeiro/2027
+Porto Alegre,Belém Novo,terreno,venda,631.3,453.7,822.4,46,,janeiro/2027
+Porto Alegre,Belém Velho,terreno,venda,207.8,132.9,397.3,28,,janeiro/2027
+Porto Alegre,Boa Vista do Sul,terreno,venda,98.7,65.1,223.0,6,,janeiro/2027
+Porto Alegre,Bom Jesus,terreno,venda,959.6,649.0,1417.2,23,,janeiro/2027
+Porto Alegre,Camaquã,terreno,venda,1087.0,961.0,1355.7,33,,janeiro/2027
+Porto Alegre,Campo Novo,terreno,venda,781.7,583.3,960.7,53,,janeiro/2027
+Porto Alegre,Cascata,terreno,venda,429.2,129.0,672.6,16,,janeiro/2027
+Porto Alegre,Cavalhada,terreno,venda,1237.1,795.1,1779.8,61,,janeiro/2027
+Porto Alegre,Centro Histórico,terreno,venda,2632.9,888.3,3413.0,8,,janeiro/2027
+Porto Alegre,Chácara das Pedras,terreno,venda,2066.7,1492.1,2318.1,23,,janeiro/2027
+Porto Alegre,Chapéu do Sol,terreno,venda,259.4,107.8,572.2,10,,janeiro/2027
+Porto Alegre,Cidade Baixa,terreno,venda,3220.4,2935.3,3594.8,5,,janeiro/2027
+Porto Alegre,Coronel Aparício Borges,terreno,venda,937.5,715.4,977.2,5,,janeiro/2027
+Porto Alegre,Costa e Silva,terreno,venda,922.2,705.0,1828.1,6,,janeiro/2027
+Porto Alegre,Cristal,terreno,venda,1170.6,825.9,1650.9,36,,janeiro/2027
+Porto Alegre,Cristo Redentor,terreno,venda,1349.9,1057.0,1860.3,32,,janeiro/2027
+Porto Alegre,Espírito Santo,terreno,venda,682.1,560.4,906.4,42,,janeiro/2027
+Porto Alegre,Floresta,terreno,venda,2128.0,1432.6,2301.8,23,,janeiro/2027
+Porto Alegre,Glória,terreno,venda,980.9,737.7,1263.0,30,,janeiro/2027
+Porto Alegre,Guarujá,terreno,venda,737.3,636.0,836.0,26,,janeiro/2027
+Porto Alegre,Higienópolis,terreno,venda,2550.5,2240.5,2866.2,8,,janeiro/2027
+Porto Alegre,Hípica,terreno,venda,1000.0,685.1,1197.0,109,,janeiro/2027
+Porto Alegre,Humaitá,terreno,venda,1152.4,883.1,1317.1,8,,janeiro/2027
+Porto Alegre,Ipanema,terreno,venda,1122.2,752.8,2066.7,65,,janeiro/2027
+Porto Alegre,Jardim Botânico,terreno,venda,2422.9,1800.0,2703.5,29,,janeiro/2027
+Porto Alegre,Jardim Carvalho,terreno,venda,893.9,849.5,1064.4,11,,janeiro/2027
+Porto Alegre,Jardim Floresta,terreno,venda,955.6,891.2,1368.1,14,,janeiro/2027
+Porto Alegre,Jardim Isabel,terreno,venda,904.9,787.1,991.5,8,,janeiro/2027
+Porto Alegre,Jardim Itu,terreno,venda,1378.3,1064.3,1675.0,31,,janeiro/2027
+Porto Alegre,Jardim Itu Sabará,terreno,venda,1088.5,991.3,1407.5,10,,janeiro/2027
+Porto Alegre,Jardim Leopoldina,terreno,venda,923.3,837.4,1008.3,11,,janeiro/2027
+Porto Alegre,Jardim Lindóia,terreno,venda,1756.2,1427.5,2523.9,6,,janeiro/2027
+Porto Alegre,Jardim Sabará,terreno,venda,1046.6,1031.3,1073.1,5,,janeiro/2027
+Porto Alegre,Jardim São Pedro,terreno,venda,1588.5,1231.4,1987.5,14,,janeiro/2027
+Porto Alegre,Lageado,terreno,venda,187.8,116.6,316.7,18,,janeiro/2027
+Porto Alegre,Lami,terreno,venda,142.9,111.2,219.0,12,,janeiro/2027
+Porto Alegre,Lomba Pínheiro,terreno,venda,739.5,354.8,949.0,56,,janeiro/2027
+Porto Alegre,Mário Quintana,terreno,venda,715.9,578.2,909.3,48,,janeiro/2027
+Porto Alegre,Medianeira,terreno,venda,1393.5,951.4,1842.5,28,,janeiro/2027
+Porto Alegre,Menino Deus,terreno,venda,2437.7,1791.6,3005.4,27,,janeiro/2027
+Porto Alegre,Morro Santana,terreno,venda,1029.7,826.0,1167.1,15,,janeiro/2027
+Porto Alegre,Navegantes,terreno,venda,1866.0,1361.7,2192.7,26,,janeiro/2027
+Porto Alegre,Nonoai,terreno,venda,770.3,527.6,1172.6,44,,janeiro/2027
+Porto Alegre,Parque Santa Fé,terreno,venda,896.3,766.7,1952.2,33,,janeiro/2027
+Porto Alegre,Partenon,terreno,venda,1480.9,923.8,1799.5,44,,janeiro/2027
+Porto Alegre,Passo da Areia,terreno,venda,2128.0,1889.2,2480.9,36,,janeiro/2027
+Porto Alegre,Passo das Pedras,terreno,venda,954.7,882.4,1075.5,15,,janeiro/2027
+Porto Alegre,Pedra Redonda,terreno,venda,1184.0,1132.9,1270.3,8,,janeiro/2027
+Porto Alegre,Petrópolis,terreno,venda,1862.5,1071.7,2895.6,43,,janeiro/2027
+Porto Alegre,Ponta Grossa,terreno,venda,333.3,196.7,463.0,17,,janeiro/2027
+Porto Alegre,Protásio Alves,terreno,venda,809.4,558.0,841.7,16,,janeiro/2027
+Porto Alegre,Restinga,terreno,venda,546.0,207.1,950.0,27,,janeiro/2027
+Porto Alegre,Rio Branco,terreno,venda,3202.8,2503.0,3749.2,11,,janeiro/2027
+Porto Alegre,Rubem Berta,terreno,venda,859.1,654.5,1000.0,37,,janeiro/2027
+Porto Alegre,Santa Maria Goretti,terreno,venda,1321.9,1224.1,1685.9,14,,janeiro/2027
+Porto Alegre,Santa Tereza,terreno,venda,1077.9,643.2,1885.7,32,,janeiro/2027
+Porto Alegre,Santana,terreno,venda,2225.1,1852.7,2665.3,19,,janeiro/2027
+Porto Alegre,Santo Antônio,terreno,venda,1104.2,775.9,1498.9,21,,janeiro/2027
+Porto Alegre,São Geraldo,terreno,venda,1771.7,1488.4,2048.0,19,,janeiro/2027
+Porto Alegre,São João,terreno,venda,2673.4,1949.3,3105.4,23,,janeiro/2027
+Porto Alegre,São Sebastião,terreno,venda,1701.0,1223.4,2074.8,7,,janeiro/2027
+Porto Alegre,Sarandi,terreno,venda,1293.8,800.1,1769.9,32,,janeiro/2027
+Porto Alegre,Serraria,terreno,venda,476.6,332.6,714.9,7,,janeiro/2027
+Porto Alegre,Sétimo Céu,terreno,venda,1298.2,1077.9,1524.1,14,,janeiro/2027
+Porto Alegre,Teresópolis,terreno,venda,803.0,562.5,1246.2,37,,janeiro/2027
+Porto Alegre,Terraville,terreno,venda,732.4,629.8,1041.0,7,,janeiro/2027
+Porto Alegre,Três Figueiras,terreno,venda,2798.5,2574.0,2904.0,5,,janeiro/2027
+Porto Alegre,Tristeza,terreno,venda,1223.0,912.8,1583.0,83,,janeiro/2027
+Porto Alegre,Verdes Campos,terreno,venda,1033.3,943.2,1193.7,6,,janeiro/2027
+Porto Alegre,Vila Assunção,terreno,venda,1218.9,1132.0,1294.1,8,,janeiro/2027
+Porto Alegre,Vila Conceição,terreno,venda,920.2,596.9,1164.7,16,,janeiro/2027
+Porto Alegre,Vila Ipiranga,terreno,venda,1451.6,1266.7,1904.8,29,,janeiro/2027
+Porto Alegre,Vila Jardim,terreno,venda,1388.9,798.4,1938.0,37,,janeiro/2027
+Porto Alegre,Vila João Pessoa,terreno,venda,982.8,783.3,1095.1,14,,janeiro/2027
+Porto Alegre,Vila Nova,terreno,venda,713.8,400.3,883.4,161,,janeiro/2027
+Porto Alegre,Vila São José,terreno,venda,828.1,691.1,991.0,7,,janeiro/2027
+Porto Alegre,Auxiliadora,sala,venda,5444.1,4112.1,8993.4,86,8.2,janeiro/2027
+Porto Alegre,Auxiliadora,sala,aluguel,37.2,25.0,48.5,81,8.2,janeiro/2027
+Porto Alegre,Azenha,sala,venda,3880.0,3210.1,4334.7,22,8.54,janeiro/2027
+Porto Alegre,Azenha,sala,aluguel,27.6,23.8,39.8,14,8.54,janeiro/2027
+Porto Alegre,Bela Vista,sala,venda,9555.6,9372.4,15462.5,5,6.2,janeiro/2027
+Porto Alegre,Bela Vista,sala,aluguel,49.4,43.8,70.0,13,6.2,janeiro/2027
+Porto Alegre,Belém Novo,sala,aluguel,63.6,57.1,97.6,10,,janeiro/2027
+Porto Alegre,Boa Vista,sala,venda,7031.2,4662.2,13426.4,9,9.8,janeiro/2027
+Porto Alegre,Boa Vista,sala,aluguel,57.4,40.8,89.6,13,9.8,janeiro/2027
+Porto Alegre,Bom Fim,sala,venda,4839.6,3757.2,7277.8,40,6.37,janeiro/2027
+Porto Alegre,Bom Fim,sala,aluguel,25.7,20.0,34.6,33,6.37,janeiro/2027
+Porto Alegre,Cavalhada,sala,venda,3038.1,2846.4,3675.3,6,15.33,janeiro/2027
+Porto Alegre,Cavalhada,sala,aluguel,38.8,26.5,54.6,17,15.33,janeiro/2027
+Porto Alegre,Centro Histórico,sala,venda,2840.2,2068.8,4107.1,311,8.24,janeiro/2027
+Porto Alegre,Centro Histórico,sala,aluguel,19.5,13.4,28.6,295,8.24,janeiro/2027
+Porto Alegre,Chácara das Pedras,sala,venda,14017.2,5507.8,17528.5,7,7.27,janeiro/2027
+Porto Alegre,Chácara das Pedras,sala,aluguel,84.9,60.0,92.5,7,7.27,janeiro/2027
+Porto Alegre,Cidade Baixa,sala,venda,5514.7,3595.2,7710.0,50,8.7,janeiro/2027
+Porto Alegre,Cidade Baixa,sala,aluguel,40.0,31.0,59.6,25,8.7,janeiro/2027
+Porto Alegre,Cristal,sala,venda,10975.0,9634.1,13875.6,41,6.51,janeiro/2027
+Porto Alegre,Cristal,sala,aluguel,59.5,43.8,66.7,13,6.51,janeiro/2027
+Porto Alegre,Cristo Redentor,sala,venda,6435.1,3997.8,7971.4,40,6.28,janeiro/2027
+Porto Alegre,Cristo Redentor,sala,aluguel,33.7,19.1,51.2,20,6.28,janeiro/2027
+Porto Alegre,Farroupilha,sala,venda,4895.8,4007.5,5618.1,5,,janeiro/2027
+Porto Alegre,Floresta,sala,venda,4117.6,2878.8,6375.0,117,7.11,janeiro/2027
+Porto Alegre,Floresta,sala,aluguel,24.4,17.9,34.9,86,7.11,janeiro/2027
+Porto Alegre,Glória,sala,venda,10961.5,10375.0,12476.2,7,4.57,janeiro/2027
+Porto Alegre,Glória,sala,aluguel,41.7,24.8,55.1,14,4.57,janeiro/2027
+Porto Alegre,Higienópolis,sala,venda,6034.5,4535.7,8697.6,29,7.46,janeiro/2027
+Porto Alegre,Higienópolis,sala,aluguel,37.5,23.0,69.4,24,7.46,janeiro/2027
+Porto Alegre,Independência,sala,venda,7076.8,4761.9,10416.7,49,6.09,janeiro/2027
+Porto Alegre,Independência,sala,aluguel,35.9,19.8,49.9,26,6.09,janeiro/2027
+Porto Alegre,Ipanema,sala,aluguel,32.5,28.0,35.0,7,,janeiro/2027
+Porto Alegre,Jardim Lindóia,sala,venda,7333.3,5055.3,8799.2,33,7.99,janeiro/2027
+Porto Alegre,Jardim Lindóia,sala,aluguel,48.8,38.1,57.7,9,7.99,janeiro/2027
+Porto Alegre,Menino Deus,sala,venda,5977.5,4093.8,7907.2,100,6.18,janeiro/2027
+Porto Alegre,Menino Deus,sala,aluguel,30.8,20.4,54.2,47,6.18,janeiro/2027
+Porto Alegre,Moinhos de Vento,sala,venda,6428.6,4794.6,9405.9,87,7.34,janeiro/2027
+Porto Alegre,Moinhos de Vento,sala,aluguel,39.3,30.4,55.8,82,7.34,janeiro/2027
+Porto Alegre,Mont Serrat,sala,venda,8673.5,6162.2,14356.8,21,,janeiro/2027
+Porto Alegre,Navegantes,sala,aluguel,25.5,18.5,30.0,13,,janeiro/2027
+Porto Alegre,Partenon,sala,venda,5476.2,3813.9,6840.1,11,7.21,janeiro/2027
+Porto Alegre,Partenon,sala,aluguel,32.9,20.0,45.3,8,7.21,janeiro/2027
+Porto Alegre,Passo da Areia,sala,venda,4023.8,2913.6,6488.1,88,7.04,janeiro/2027
+Porto Alegre,Passo da Areia,sala,aluguel,23.6,16.6,36.7,46,7.04,janeiro/2027
+Porto Alegre,Petrópolis,sala,venda,4942.0,3329.6,6820.7,122,9.71,janeiro/2027
+Porto Alegre,Petrópolis,sala,aluguel,40.0,25.0,59.9,107,9.71,janeiro/2027
+Porto Alegre,Praia de Belas,sala,venda,9162.6,6746.1,11390.5,56,9.08,janeiro/2027
+Porto Alegre,Praia de Belas,sala,aluguel,69.3,50.0,85.9,57,9.08,janeiro/2027
+Porto Alegre,Rio Branco,sala,venda,5282.3,4107.1,7804.3,57,6.32,janeiro/2027
+Porto Alegre,Rio Branco,sala,aluguel,27.8,21.1,39.5,34,6.32,janeiro/2027
+Porto Alegre,Santa Maria Goretti,sala,venda,5576.9,4724.4,8833.3,9,5.85,janeiro/2027
+Porto Alegre,Santa Maria Goretti,sala,aluguel,27.2,25.2,35.6,7,5.85,janeiro/2027
+Porto Alegre,Santana,sala,venda,8648.6,5602.5,14085.6,65,7.02,janeiro/2027
+Porto Alegre,Santana,sala,aluguel,50.6,27.6,66.7,24,7.02,janeiro/2027
+Porto Alegre,São Geraldo,sala,venda,3300.0,2447.5,6847.3,15,7.93,janeiro/2027
+Porto Alegre,São Geraldo,sala,aluguel,21.8,18.7,28.1,21,7.93,janeiro/2027
+Porto Alegre,São João,sala,venda,4037.0,2816.7,7004.3,39,8.11,janeiro/2027
+Porto Alegre,São João,sala,aluguel,27.3,17.3,37.8,48,8.11,janeiro/2027
+Porto Alegre,São Sebastião,sala,venda,7608.7,5033.8,10738.1,23,8.37,janeiro/2027
+Porto Alegre,São Sebastião,sala,aluguel,53.1,29.7,58.0,8,8.37,janeiro/2027
+Porto Alegre,Sarandi,sala,venda,9052.4,4653.7,10540.2,14,3.88,janeiro/2027
+Porto Alegre,Sarandi,sala,aluguel,29.3,21.6,40.3,24,3.88,janeiro/2027
+Porto Alegre,Teresópolis,sala,venda,4270.7,2910.5,10820.7,16,15.51,janeiro/2027
+Porto Alegre,Teresópolis,sala,aluguel,55.2,32.5,56.3,5,15.51,janeiro/2027
+Porto Alegre,Três Figueiras,sala,venda,7516.0,5580.6,9500.0,17,6.61,janeiro/2027
+Porto Alegre,Três Figueiras,sala,aluguel,41.4,37.9,50.0,15,6.61,janeiro/2027
+Porto Alegre,Tristeza,sala,venda,8104.2,5262.0,10657.5,31,10.28,janeiro/2027
+Porto Alegre,Tristeza,sala,aluguel,69.4,57.1,81.4,37,10.28,janeiro/2027
+Porto Alegre,Anchieta,galpao,venda,1983.3,1521.4,3095.6,23,8.71,janeiro/2027
+Porto Alegre,Anchieta,galpao,aluguel,14.4,11.9,18.3,51,8.71,janeiro/2027
+Porto Alegre,Cavalhada,galpao,venda,3364.6,2665.1,4113.7,8,,janeiro/2027
+Porto Alegre,Centro Histórico,galpao,aluguel,30.0,8.3,30.0,5,,janeiro/2027
+Porto Alegre,Cristal,galpao,venda,2067.2,1785.0,4796.5,7,,janeiro/2027
+Porto Alegre,Cristo Redentor,galpao,aluguel,20.8,19.3,26.7,7,,janeiro/2027
+Porto Alegre,Farrapos,galpao,aluguel,12.5,8.5,15.6,6,,janeiro/2027
+Porto Alegre,Floresta,galpao,venda,2314.2,1718.7,3260.4,48,7.73,janeiro/2027
+Porto Alegre,Floresta,galpao,aluguel,14.9,11.3,19.2,37,7.73,janeiro/2027
+Porto Alegre,Humaitá,galpao,venda,2134.6,1868.2,2374.0,7,8.54,janeiro/2027
+Porto Alegre,Humaitá,galpao,aluguel,15.2,12.2,20.3,25,8.54,janeiro/2027
+Porto Alegre,Jardim Botânico,galpao,venda,3959.5,3211.7,4465.2,6,,janeiro/2027
+Porto Alegre,Jardim Floresta,galpao,venda,2066.9,2000.0,2507.0,9,,janeiro/2027
+Porto Alegre,Jardim Itu,galpao,aluguel,18.2,11.2,29.1,5,,janeiro/2027
+Porto Alegre,Jardim São Pedro,galpao,venda,2528.7,2352.0,2832.0,6,,janeiro/2027
+Porto Alegre,Medianeira,galpao,aluguel,21.2,16.2,23.6,6,,janeiro/2027
+Porto Alegre,Navegantes,galpao,venda,2702.7,2000.0,3584.2,73,7.06,janeiro/2027
+Porto Alegre,Navegantes,galpao,aluguel,15.9,12.2,19.7,87,7.06,janeiro/2027
+Porto Alegre,Partenon,galpao,venda,2651.1,1892.8,3021.1,22,11.81,janeiro/2027
+Porto Alegre,Partenon,galpao,aluguel,26.1,15.6,32.7,18,11.81,janeiro/2027
+Porto Alegre,Petrópolis,galpao,venda,3320.7,2093.7,4400.8,6,,janeiro/2027
+Porto Alegre,Restinga,galpao,venda,813.6,598.8,958.1,7,,janeiro/2027
+Porto Alegre,Rubem Berta,galpao,venda,1801.2,1600.9,2386.0,7,,janeiro/2027
+Porto Alegre,Santa Maria Goretti,galpao,venda,2557.9,1846.7,3658.2,24,7.41,janeiro/2027
+Porto Alegre,Santa Maria Goretti,galpao,aluguel,15.8,10.7,23.5,23,7.41,janeiro/2027
+Porto Alegre,Santa Rosa de Lima,galpao,aluguel,23.3,17.6,23.8,9,,janeiro/2027
+Porto Alegre,São Geraldo,galpao,venda,2586.2,2067.6,3021.6,33,8.77,janeiro/2027
+Porto Alegre,São Geraldo,galpao,aluguel,18.9,13.7,22.9,53,8.77,janeiro/2027
+Porto Alegre,São João,galpao,venda,2023.0,1482.0,2831.1,12,10.74,janeiro/2027
+Porto Alegre,São João,galpao,aluguel,18.1,12.7,22.8,20,10.74,janeiro/2027
+Porto Alegre,São Sebastião,galpao,venda,2198.0,2173.9,2542.9,5,,janeiro/2027
+Porto Alegre,Sarandi,galpao,venda,2607.7,1854.9,3665.1,56,7.64,janeiro/2027
+Porto Alegre,Sarandi,galpao,aluguel,16.6,13.9,20.2,80,7.64,janeiro/2027
+Porto Alegre,Vila Ipiranga,galpao,venda,2193.3,1685.7,5042.9,5,,janeiro/2027
+Porto Alegre,Vila Jardim,galpao,aluguel,10.9,10.0,11.8,5,,janeiro/2027

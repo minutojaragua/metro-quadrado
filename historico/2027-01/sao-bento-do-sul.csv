@@ -1,0 +1,52 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São Bento do Sul,25 de Julho,casa,venda,3924.4,3277.4,5311.7,18,,janeiro/2027
+São Bento do Sul,Boehmerwald,casa,venda,4132.2,3717.7,5186.1,10,,janeiro/2027
+São Bento do Sul,Brasilia,casa,venda,4469.4,4000.0,5773.2,25,,janeiro/2027
+São Bento do Sul,Centenário,casa,venda,4418.4,2757.8,5377.5,36,,janeiro/2027
+São Bento do Sul,Centro,casa,venda,4900.0,4068.2,7748.7,61,7.03,janeiro/2027
+São Bento do Sul,Centro,casa,aluguel,28.7,27.8,35.5,5,7.03,janeiro/2027
+São Bento do Sul,Colonial,casa,venda,5237.5,3950.2,5907.2,25,5.8,janeiro/2027
+São Bento do Sul,Colonial,casa,aluguel,25.3,23.1,35.7,5,5.8,janeiro/2027
+São Bento do Sul,Cruzeiro,casa,venda,5032.5,4210.5,5478.9,8,,janeiro/2027
+São Bento do Sul,Dona Francisca,casa,venda,4390.0,4058.9,5393.5,10,,janeiro/2027
+São Bento do Sul,Lençol,casa,venda,3830.5,2601.6,5007.2,9,,janeiro/2027
+São Bento do Sul,Mato Preto,casa,venda,4557.0,3746.1,5896.3,25,,janeiro/2027
+São Bento do Sul,Oxford,casa,venda,4573.2,3721.8,6315.9,10,,janeiro/2027
+São Bento do Sul,Progresso,casa,venda,4927.7,4467.4,5704.1,39,,janeiro/2027
+São Bento do Sul,Rio Negro,casa,venda,5186.7,3980.0,6022.4,33,,janeiro/2027
+São Bento do Sul,Schramm,casa,venda,4688.9,3423.7,5938.6,38,7.29,janeiro/2027
+São Bento do Sul,Schramm,casa,aluguel,28.5,24.4,29.3,6,7.29,janeiro/2027
+São Bento do Sul,Serra Alta,casa,venda,3928.6,3043.8,4924.9,43,7.15,janeiro/2027
+São Bento do Sul,Serra Alta,casa,aluguel,23.4,23.2,23.7,5,7.15,janeiro/2027
+São Bento do Sul,Boehmerwald,apartamento,venda,6336.1,5245.9,6960.4,10,,janeiro/2027
+São Bento do Sul,Centro,apartamento,venda,6526.3,5503.4,8400.3,33,4.06,janeiro/2027
+São Bento do Sul,Centro,apartamento,aluguel,22.1,19.4,26.4,18,4.06,janeiro/2027
+São Bento do Sul,Colonial,apartamento,venda,5833.5,4364.6,6355.7,10,5.39,janeiro/2027
+São Bento do Sul,Colonial,apartamento,aluguel,26.2,20.4,30.4,5,5.39,janeiro/2027
+São Bento do Sul,Cruzeiro,apartamento,venda,5377.1,4708.7,6385.5,5,,janeiro/2027
+São Bento do Sul,Progresso,apartamento,venda,6035.0,5416.7,6794.9,13,5.01,janeiro/2027
+São Bento do Sul,Progresso,apartamento,aluguel,25.2,21.4,26.2,5,5.01,janeiro/2027
+São Bento do Sul,Rio Negro,apartamento,venda,5867.5,5246.6,6366.5,14,5.81,janeiro/2027
+São Bento do Sul,Rio Negro,apartamento,aluguel,28.4,23.9,31.6,7,5.81,janeiro/2027
+São Bento do Sul,Schramm,apartamento,venda,5255.8,3800.6,5879.9,10,,janeiro/2027
+São Bento do Sul,25 de Julho,terreno,venda,325.8,153.0,484.9,11,,janeiro/2027
+São Bento do Sul,Alpino,terreno,venda,155.7,89.5,179.4,8,,janeiro/2027
+São Bento do Sul,Bela Aliança,terreno,venda,380.1,369.5,973.3,5,,janeiro/2027
+São Bento do Sul,Boehmerwald,terreno,venda,496.4,93.0,799.1,15,,janeiro/2027
+São Bento do Sul,Brasilia,terreno,venda,536.9,442.9,605.4,22,,janeiro/2027
+São Bento do Sul,Centenário,terreno,venda,435.0,361.3,579.9,26,,janeiro/2027
+São Bento do Sul,Centro,terreno,venda,791.7,520.9,1116.2,35,,janeiro/2027
+São Bento do Sul,Colonial,terreno,venda,644.2,436.4,773.9,30,,janeiro/2027
+São Bento do Sul,Cruzeiro,terreno,venda,375.3,221.1,709.7,6,,janeiro/2027
+São Bento do Sul,Dona Francisca,terreno,venda,436.9,324.5,480.6,7,,janeiro/2027
+São Bento do Sul,Lençol,terreno,venda,167.2,144.2,212.3,18,,janeiro/2027
+São Bento do Sul,Mato Preto,terreno,venda,359.7,205.3,495.5,11,,janeiro/2027
+São Bento do Sul,Oxford,terreno,venda,434.1,188.1,627.3,6,,janeiro/2027
+São Bento do Sul,Progresso,terreno,venda,675.9,465.6,903.5,24,,janeiro/2027
+São Bento do Sul,Rio Negro,terreno,venda,637.8,234.3,848.7,22,,janeiro/2027
+São Bento do Sul,Rio Vermelho Estação,terreno,venda,180.0,147.1,244.7,5,,janeiro/2027
+São Bento do Sul,Schramm,terreno,venda,505.4,379.7,622.8,10,,janeiro/2027
+São Bento do Sul,Serra Alta,terreno,venda,333.1,243.8,425.1,41,,janeiro/2027
+São Bento do Sul,Centro,sala,venda,5282.0,3718.3,6044.1,12,7.22,janeiro/2027
+São Bento do Sul,Centro,sala,aluguel,31.8,24.6,43.4,34,7.22,janeiro/2027
+São Bento do Sul,Oxford,sala,aluguel,23.4,18.8,26.5,5,,janeiro/2027

@@ -1,0 +1,46 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Penha,Armação do Itapocorói,casa,venda,6250.0,5043.5,7615.4,21,,janeiro/2027
+Penha,Centro,casa,venda,6545.5,4955.0,8620.7,297,5.19,janeiro/2027
+Penha,Centro,casa,aluguel,28.3,22.1,35.2,6,5.19,janeiro/2027
+Penha,Gravatá,casa,venda,5696.2,3576.9,8049.5,47,,janeiro/2027
+Penha,Nossa Senhora de Fátima,casa,venda,5160.1,3519.6,6949.9,143,7.98,janeiro/2027
+Penha,Nossa Senhora de Fátima,casa,aluguel,34.3,33.0,34.3,5,7.98,janeiro/2027
+Penha,Praia Alegre,casa,venda,7450.0,5459.4,9772.5,63,,janeiro/2027
+Penha,Praia da Armação,casa,venda,7296.1,6082.0,8212.2,11,,janeiro/2027
+Penha,Praia da Armação Itaporocoy,casa,venda,6486.5,5314.3,7615.4,13,,janeiro/2027
+Penha,Praia de Armação do Itapocorói,casa,venda,6827.6,5060.7,9472.2,263,5.38,janeiro/2027
+Penha,Praia de Armação do Itapocorói,casa,aluguel,30.6,27.5,34.5,8,5.38,janeiro/2027
+Penha,Praia de São Miguel,casa,venda,5301.4,4792.0,6838.2,11,,janeiro/2027
+Penha,Praia do Quilombo,casa,venda,6698.7,5972.5,8177.1,20,,janeiro/2027
+Penha,Praia Grande,casa,venda,9563.0,7198.6,14513.7,26,,janeiro/2027
+Penha,Santa Lídia,casa,venda,3950.0,2596.0,5268.1,27,,janeiro/2027
+Penha,São Cristóvão,casa,venda,4916.7,3114.6,5982.1,12,,janeiro/2027
+Penha,Armação do Itapocorói,apartamento,venda,12580.5,10837.8,13457.4,6,,janeiro/2027
+Penha,Armação do Itapocoróy,apartamento,venda,8548.2,8171.5,10000.0,5,,janeiro/2027
+Penha,Bacia da Vovó,apartamento,venda,16549.1,14714.7,19300.8,7,,janeiro/2027
+Penha,Centro,apartamento,venda,11473.1,8450.6,15377.6,452,4.43,janeiro/2027
+Penha,Centro,apartamento,aluguel,42.4,38.0,49.3,16,4.43,janeiro/2027
+Penha,Itapocoroi,apartamento,venda,14053.2,12257.0,16452.2,40,,janeiro/2027
+Penha,Nossa Senhora de Fátima,apartamento,venda,7153.5,5836.4,9547.0,64,,janeiro/2027
+Penha,Penha,apartamento,venda,13886.0,13657.8,14525.6,5,,janeiro/2027
+Penha,Praia Alegre,apartamento,venda,10821.9,8910.0,13863.3,47,,janeiro/2027
+Penha,Praia da Armação,apartamento,venda,15452.4,12126.4,19144.9,46,,janeiro/2027
+Penha,Praia da Armação Itaporocoy,apartamento,venda,11267.6,10207.6,11901.4,15,,janeiro/2027
+Penha,Praia de Armação do Itapocorói,apartamento,venda,12000.0,8920.6,16025.6,541,4.23,janeiro/2027
+Penha,Praia de Armação do Itapocorói,apartamento,aluguel,42.3,36.4,48.3,20,4.23,janeiro/2027
+Penha,Praia do Quilombo,apartamento,venda,15538.1,12509.2,19099.9,24,,janeiro/2027
+Penha,Praia Grande,apartamento,venda,8549.1,7611.5,9800.0,17,,janeiro/2027
+Penha,Quilombo,apartamento,venda,16046.1,13736.0,19270.1,8,,janeiro/2027
+Penha,Centro,terreno,venda,1851.9,1391.9,2561.2,89,,janeiro/2027
+Penha,Gravatá,terreno,venda,1231.1,1038.1,1661.0,21,,janeiro/2027
+Penha,Nossa Senhora de Fátima,terreno,venda,1133.3,890.0,1498.8,91,,janeiro/2027
+Penha,Praia Alegre,terreno,venda,1444.4,1305.0,1777.1,19,,janeiro/2027
+Penha,Praia de Armação do Itapocorói,terreno,venda,2148.1,1302.0,3219.7,63,,janeiro/2027
+Penha,Praia de São Miguel,terreno,venda,794.8,368.5,1533.1,6,,janeiro/2027
+Penha,Santa Lídia,terreno,venda,900.0,549.1,1051.6,41,,janeiro/2027
+Penha,São Cristóvão,terreno,venda,750.0,532.6,1148.5,11,,janeiro/2027
+Penha,São Nicolau,terreno,venda,662.1,254.4,686.8,5,,janeiro/2027
+Penha,Centro,sala,venda,14032.3,12903.4,17560.7,15,5.34,janeiro/2027
+Penha,Centro,sala,aluguel,62.5,52.3,82.4,11,5.34,janeiro/2027
+Penha,Praia de Armação do Itapocorói,sala,aluguel,52.3,41.9,71.5,7,,janeiro/2027
+Penha,Nossa Senhora de Fátima,galpao,venda,4966.9,3333.3,5200.0,5,,janeiro/2027

@@ -1,0 +1,223 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Recife,Aflitos,apartamento,venda,6506.8,4606.1,8088.2,153,11.86,janeiro/2027
+Recife,Aflitos,apartamento,aluguel,64.3,48.5,77.4,15,11.86,janeiro/2027
+Recife,Afogados,apartamento,venda,3546.1,2519.8,5931.7,15,,janeiro/2027
+Recife,Água Fria,apartamento,venda,4166.7,3274.4,4919.5,11,,janeiro/2027
+Recife,Alto do Mandu,apartamento,venda,7916.7,5844.7,11685.6,6,,janeiro/2027
+Recife,Apipucos,apartamento,venda,9500.0,6928.6,11280.2,55,6.64,janeiro/2027
+Recife,Apipucos,apartamento,aluguel,52.6,45.5,81.2,6,6.64,janeiro/2027
+Recife,Areias,apartamento,venda,6261.5,3961.4,8310.9,10,,janeiro/2027
+Recife,Arruda,apartamento,venda,4366.7,3587.1,4689.2,16,,janeiro/2027
+Recife,Barro,apartamento,venda,6777.8,5108.7,7428.6,25,,janeiro/2027
+Recife,Boa Viagem,apartamento,venda,8886.1,5462.9,13437.5,1213,9.01,janeiro/2027
+Recife,Boa Viagem,apartamento,aluguel,66.7,45.9,88.2,385,9.01,janeiro/2027
+Recife,Boa Vista,apartamento,venda,7246.4,4125.0,10582.5,145,11.14,janeiro/2027
+Recife,Boa Vista,apartamento,aluguel,67.3,32.3,93.7,37,11.14,janeiro/2027
+Recife,Bongi,apartamento,venda,2911.4,2677.1,3882.4,5,,janeiro/2027
+Recife,Brasília Teimosa,apartamento,venda,14906.7,9701.5,15238.1,5,,janeiro/2027
+Recife,Campo Grande,apartamento,venda,6535.3,4280.5,8010.9,72,9.18,janeiro/2027
+Recife,Campo Grande,apartamento,aluguel,50.0,41.1,54.9,11,9.18,janeiro/2027
+Recife,Casa Amarela,apartamento,venda,8139.0,6619.4,9472.7,184,8.79,janeiro/2027
+Recife,Casa Amarela,apartamento,aluguel,59.6,51.2,69.8,37,8.79,janeiro/2027
+Recife,Casa Forte,apartamento,venda,9215.0,6732.4,11559.6,206,6.94,janeiro/2027
+Recife,Casa Forte,apartamento,aluguel,53.3,44.8,59.5,19,6.94,janeiro/2027
+Recife,Caxangá,apartamento,venda,7516.4,5750.0,8857.1,61,,janeiro/2027
+Recife,Cidade Universitária,apartamento,venda,6666.7,5797.6,8438.9,11,,janeiro/2027
+Recife,Cordeiro,apartamento,venda,6004.0,3303.9,8212.5,70,6.5,janeiro/2027
+Recife,Cordeiro,apartamento,aluguel,32.5,27.7,44.0,9,6.5,janeiro/2027
+Recife,Derby,apartamento,venda,4157.3,3284.3,5371.1,30,,janeiro/2027
+Recife,Dois Irmãos,apartamento,venda,6058.7,4835.6,10162.6,5,,janeiro/2027
+Recife,Dois Unidos,apartamento,venda,6194.4,3505.9,6500.0,7,,janeiro/2027
+Recife,Encruzilhada,apartamento,venda,8514.9,6764.2,9983.2,146,8.19,janeiro/2027
+Recife,Encruzilhada,apartamento,aluguel,58.1,52.2,66.1,23,8.19,janeiro/2027
+Recife,Engenho do Meio,apartamento,venda,3953.6,2735.0,5326.8,16,,janeiro/2027
+Recife,Espinheiro,apartamento,venda,6441.7,4503.3,8974.1,203,10.19,janeiro/2027
+Recife,Espinheiro,apartamento,aluguel,54.7,39.9,77.1,35,10.19,janeiro/2027
+Recife,Estância,apartamento,venda,4932.9,3052.1,7335.8,8,,janeiro/2027
+Recife,Graças,apartamento,venda,6691.2,4543.1,8940.7,227,12.93,janeiro/2027
+Recife,Graças,apartamento,aluguel,72.1,51.2,86.1,54,12.93,janeiro/2027
+Recife,Guabiraba,apartamento,venda,4279.1,3107.1,5063.5,15,,janeiro/2027
+Recife,Hipódromo,apartamento,venda,8070.6,7289.3,8445.1,14,,janeiro/2027
+Recife,Ilha do Leite,apartamento,venda,13225.5,10212.4,14338.6,66,7.43,janeiro/2027
+Recife,Ilha do Leite,apartamento,aluguel,81.9,61.1,101.9,14,7.43,janeiro/2027
+Recife,Ilha do Retiro,apartamento,venda,9269.7,8291.1,10576.9,68,8.1,janeiro/2027
+Recife,Ilha do Retiro,apartamento,aluguel,62.6,55.7,65.8,8,8.1,janeiro/2027
+Recife,Imbiribeira,apartamento,venda,7914.4,6532.7,11375.9,132,9.1,janeiro/2027
+Recife,Imbiribeira,apartamento,aluguel,60.0,48.1,65.6,19,9.1,janeiro/2027
+Recife,Iputinga,apartamento,venda,5070.4,3431.4,7000.0,85,13.73,janeiro/2027
+Recife,Iputinga,apartamento,aluguel,58.0,41.0,66.7,13,13.73,janeiro/2027
+Recife,Jaqueira,apartamento,venda,7666.7,6269.8,11666.0,109,12.24,janeiro/2027
+Recife,Jaqueira,apartamento,aluguel,78.2,38.1,97.1,18,12.24,janeiro/2027
+Recife,Jardim São Paulo,apartamento,venda,6271.2,4716.0,7040.0,23,,janeiro/2027
+Recife,Macaxeira,apartamento,venda,8806.1,6089.3,9778.0,6,,janeiro/2027
+Recife,Madalena,apartamento,venda,8863.9,5985.8,11018.5,260,8.12,janeiro/2027
+Recife,Madalena,apartamento,aluguel,60.0,50.0,82.4,41,8.12,janeiro/2027
+Recife,Monteiro,apartamento,venda,9299.4,7613.2,11115.1,105,6.9,janeiro/2027
+Recife,Monteiro,apartamento,aluguel,53.5,44.3,66.4,12,6.9,janeiro/2027
+Recife,Paissandu,apartamento,venda,10050.8,5040.3,12826.7,16,8.68,janeiro/2027
+Recife,Paissandu,apartamento,aluguel,72.7,62.4,84.4,7,8.68,janeiro/2027
+Recife,Parnamirim,apartamento,venda,8377.7,6043.8,11395.7,164,12.03,janeiro/2027
+Recife,Parnamirim,apartamento,aluguel,84.0,71.5,103.3,53,12.03,janeiro/2027
+Recife,Passarinho,apartamento,venda,5519.4,4638.9,6292.4,10,,janeiro/2027
+Recife,Piedade,apartamento,venda,7761.4,6579.0,8390.3,6,,janeiro/2027
+Recife,Pina,apartamento,venda,12500.0,9485.7,16432.5,195,7.28,janeiro/2027
+Recife,Pina,apartamento,aluguel,75.8,66.0,94.9,50,7.28,janeiro/2027
+Recife,Poço,apartamento,venda,10347.8,8871.0,11962.6,57,,janeiro/2027
+Recife,Poço da Panela,apartamento,venda,10846.7,9476.1,13377.9,42,,janeiro/2027
+Recife,Ponto de Parada,apartamento,venda,9362.0,7823.9,12734.3,10,,janeiro/2027
+Recife,Prado,apartamento,venda,6412.0,4802.8,7636.5,54,,janeiro/2027
+Recife,Recife,apartamento,venda,14588.4,12853.0,16195.7,12,5.61,janeiro/2027
+Recife,Recife,apartamento,aluguel,68.2,47.8,93.0,5,5.61,janeiro/2027
+Recife,Rosarinho,apartamento,venda,9313.7,7500.0,10960.0,157,9.39,janeiro/2027
+Recife,Rosarinho,apartamento,aluguel,72.9,60.0,75.7,15,9.39,janeiro/2027
+Recife,San Martin,apartamento,venda,6190.4,4798.0,6768.7,16,,janeiro/2027
+Recife,Sancho,apartamento,venda,6938.8,6183.3,7358.8,7,,janeiro/2027
+Recife,Santana,apartamento,venda,9845.1,7234.6,12531.4,48,8.56,janeiro/2027
+Recife,Santana,apartamento,aluguel,70.2,65.1,75.6,7,8.56,janeiro/2027
+Recife,Santo Amaro,apartamento,venda,8702.6,5790.2,12905.0,103,8.67,janeiro/2027
+Recife,Santo Amaro,apartamento,aluguel,62.9,33.9,79.1,18,8.67,janeiro/2027
+Recife,Santo Antônio,apartamento,venda,16127.3,15265.1,16276.8,6,,janeiro/2027
+Recife,São José,apartamento,venda,18240.9,15929.2,22173.8,93,7.64,janeiro/2027
+Recife,São José,apartamento,aluguel,116.2,90.7,132.9,22,7.64,janeiro/2027
+Recife,Setúbal,apartamento,venda,8966.7,5747.1,12185.2,33,,janeiro/2027
+Recife,Soledade,apartamento,venda,9027.1,5765.8,10677.1,51,10.74,janeiro/2027
+Recife,Soledade,apartamento,aluguel,80.8,76.1,85.4,9,10.74,janeiro/2027
+Recife,Tamarineira,apartamento,venda,7127.0,5318.8,9122.1,134,13.57,janeiro/2027
+Recife,Tamarineira,apartamento,aluguel,80.6,52.1,89.8,18,13.57,janeiro/2027
+Recife,Tejipió,apartamento,venda,4479.8,3578.9,4994.6,14,,janeiro/2027
+Recife,Torre,apartamento,venda,8777.1,6693.2,10245.6,130,8.33,janeiro/2027
+Recife,Torre,apartamento,aluguel,60.9,49.3,71.4,49,8.33,janeiro/2027
+Recife,Torreão,apartamento,venda,8169.0,5537.2,9587.4,43,10.18,janeiro/2027
+Recife,Torreão,apartamento,aluguel,69.3,62.9,97.7,6,10.18,janeiro/2027
+Recife,Várzea,apartamento,venda,6200.0,4784.6,8269.7,103,11.21,janeiro/2027
+Recife,Várzea,apartamento,aluguel,57.9,36.2,75.3,20,11.21,janeiro/2027
+Recife,Vasco da Gama,apartamento,venda,5609.8,4372.8,6319.4,10,,janeiro/2027
+Recife,Zumbi,apartamento,venda,8468.5,7730.6,9539.1,6,,janeiro/2027
+Recife,Afogados,casa,venda,2225.0,1868.5,2903.2,32,,janeiro/2027
+Recife,Água Fria,casa,venda,2230.8,1602.6,3170.7,21,,janeiro/2027
+Recife,Apipucos,casa,venda,5777.8,4151.8,7057.1,18,,janeiro/2027
+Recife,Areias,casa,venda,3111.1,2110.7,3912.3,22,,janeiro/2027
+Recife,Arruda,casa,venda,2109.2,1921.7,2955.9,20,,janeiro/2027
+Recife,Barro,casa,venda,2677.0,2192.5,2969.8,8,,janeiro/2027
+Recife,Beberibe,casa,venda,2019.9,1600.1,2164.7,8,,janeiro/2027
+Recife,Boa Viagem,casa,venda,4585.9,3368.2,5837.7,40,10.75,janeiro/2027
+Recife,Boa Viagem,casa,aluguel,41.1,34.3,55.8,14,10.75,janeiro/2027
+Recife,Boa Vista,casa,venda,3584.9,2456.9,4975.0,43,9.31,janeiro/2027
+Recife,Boa Vista,casa,aluguel,27.8,19.9,37.7,17,9.31,janeiro/2027
+Recife,Bongi,casa,venda,2988.1,2199.9,3339.3,8,,janeiro/2027
+Recife,Brasília Teimosa,casa,venda,2850.0,2835.8,3250.0,5,,janeiro/2027
+Recife,Cajueiro,casa,venda,3021.7,2465.5,4256.4,36,,janeiro/2027
+Recife,Campo Grande,casa,venda,3170.8,2431.9,4353.4,46,,janeiro/2027
+Recife,Casa Amarela,casa,venda,3488.4,2619.0,4555.6,31,8.6,janeiro/2027
+Recife,Casa Amarela,casa,aluguel,25.0,14.3,26.7,9,8.6,janeiro/2027
+Recife,Casa Forte,casa,venda,5500.0,4085.1,6854.6,27,13.33,janeiro/2027
+Recife,Casa Forte,casa,aluguel,61.1,50.0,62.0,5,13.33,janeiro/2027
+Recife,Caxangá,casa,venda,4975.1,2092.1,5985.7,16,,janeiro/2027
+Recife,Cohab,casa,venda,2049.7,1902.3,2447.9,8,,janeiro/2027
+Recife,Cordeiro,casa,venda,3322.1,2398.0,4282.2,64,9.28,janeiro/2027
+Recife,Cordeiro,casa,aluguel,25.7,20.0,26.5,11,9.28,janeiro/2027
+Recife,Derby,casa,venda,7107.1,5263.7,7579.7,7,8.44,janeiro/2027
+Recife,Derby,casa,aluguel,50.0,41.7,53.8,5,8.44,janeiro/2027
+Recife,Dois Unidos,casa,venda,2036.7,1139.7,3188.4,8,,janeiro/2027
+Recife,Encruzilhada,casa,venda,2888.9,2392.1,3656.9,19,10.51,janeiro/2027
+Recife,Encruzilhada,casa,aluguel,25.3,21.0,30.5,8,10.51,janeiro/2027
+Recife,Engenho do Meio,casa,venda,3200.0,2058.8,3863.6,21,,janeiro/2027
+Recife,Espinheiro,casa,venda,4980.9,3480.6,7550.1,14,,janeiro/2027
+Recife,Estância,casa,venda,2666.7,2400.0,2738.1,5,,janeiro/2027
+Recife,Graças,casa,venda,8335.8,4074.7,9053.2,8,7.7,janeiro/2027
+Recife,Graças,casa,aluguel,53.5,46.7,56.7,5,7.7,janeiro/2027
+Recife,Guabiraba,casa,venda,3432.1,3017.4,4008.6,12,,janeiro/2027
+Recife,Hipódromo,casa,venda,3793.1,2916.7,4137.9,25,,janeiro/2027
+Recife,Ibura,casa,venda,1902.7,1210.3,2243.8,14,,janeiro/2027
+Recife,Ilha do Retiro,casa,venda,3955.6,2848.5,4505.6,7,,janeiro/2027
+Recife,Imbiribeira,casa,venda,3257.1,2573.5,4518.1,37,,janeiro/2027
+Recife,Ipsep,casa,venda,2600.0,1953.1,3061.2,25,,janeiro/2027
+Recife,Iputinga,casa,venda,3218.2,2349.0,4380.0,49,5.44,janeiro/2027
+Recife,Iputinga,casa,aluguel,14.6,8.4,20.5,5,5.44,janeiro/2027
+Recife,Jardim São Paulo,casa,venda,2236.4,1746.2,2475.6,12,,janeiro/2027
+Recife,Jiquiá,casa,venda,2375.0,1724.4,3216.1,10,,janeiro/2027
+Recife,Macaxeira,casa,venda,2888.9,1613.7,5178.6,7,,janeiro/2027
+Recife,Madalena,casa,venda,3351.4,2936.5,4750.0,33,17.08,janeiro/2027
+Recife,Madalena,casa,aluguel,47.7,39.9,54.4,8,17.08,janeiro/2027
+Recife,Monteiro,casa,venda,4884.9,3508.8,6323.5,10,,janeiro/2027
+Recife,Parnamirim,casa,venda,3871.0,3244.9,9700.0,5,,janeiro/2027
+Recife,Pina,casa,venda,4858.9,4736.8,5000.0,5,,janeiro/2027
+Recife,Poço,casa,venda,6944.4,4878.0,7596.9,21,,janeiro/2027
+Recife,Poço da Panela,casa,venda,6545.8,4704.4,7994.7,34,,janeiro/2027
+Recife,Prado,casa,venda,3178.6,2348.5,4476.5,23,10.38,janeiro/2027
+Recife,Prado,casa,aluguel,27.5,17.5,32.8,6,10.38,janeiro/2027
+Recife,San Martin,casa,venda,2916.7,2318.2,3382.3,15,,janeiro/2027
+Recife,Santana,casa,aluguel,70.0,62.5,90.0,5,,janeiro/2027
+Recife,Santo Amaro,casa,venda,3147.7,2142.9,3722.2,29,9.3,janeiro/2027
+Recife,Santo Amaro,casa,aluguel,24.4,18.5,31.4,12,9.3,janeiro/2027
+Recife,Sítio dos Pintos,casa,venda,4916.5,3250.0,5681.8,21,,janeiro/2027
+Recife,Tamarineira,casa,venda,3735.0,2904.8,5113.6,30,8.03,janeiro/2027
+Recife,Tamarineira,casa,aluguel,25.0,21.7,28.4,6,8.03,janeiro/2027
+Recife,Tejipió,casa,venda,3777.8,1900.0,4083.3,5,,janeiro/2027
+Recife,Torre,casa,venda,3496.3,2174.5,4967.9,16,,janeiro/2027
+Recife,Torrões,casa,venda,2631.2,2226.2,2718.8,7,,janeiro/2027
+Recife,Várzea,casa,venda,5810.8,3467.4,7740.1,56,,janeiro/2027
+Recife,Vasco da Gama,casa,venda,3645.8,1473.3,4105.3,7,,janeiro/2027
+Recife,Zumbi,casa,venda,2257.1,1916.7,2381.0,5,,janeiro/2027
+Recife,Afogados,terreno,venda,1780.8,1128.7,2339.3,8,,janeiro/2027
+Recife,Apipucos,terreno,venda,1094.4,654.4,1281.0,8,,janeiro/2027
+Recife,Boa Viagem,terreno,venda,2368.4,1854.4,3493.5,8,,janeiro/2027
+Recife,Campo Grande,terreno,venda,1104.8,1061.7,1167.3,5,,janeiro/2027
+Recife,Caxangá,terreno,venda,1023.3,872.1,1029.8,5,,janeiro/2027
+Recife,Cordeiro,terreno,venda,1326.7,1179.8,2153.1,9,,janeiro/2027
+Recife,Dois Irmãos,terreno,venda,883.7,432.1,925.9,5,,janeiro/2027
+Recife,Guabiraba,terreno,venda,220.0,120.0,400.0,17,,janeiro/2027
+Recife,Madalena,terreno,venda,2039.3,2002.4,2362.2,9,,janeiro/2027
+Recife,Santo Amaro,terreno,venda,1590.9,1527.8,1831.3,5,,janeiro/2027
+Recife,Torre,terreno,venda,2091.5,1967.8,2240.9,5,,janeiro/2027
+Recife,Várzea,terreno,venda,759.3,598.8,1354.7,36,,janeiro/2027
+Recife,Aflitos,sala,venda,13739.6,9779.0,14075.5,14,9.01,janeiro/2027
+Recife,Aflitos,sala,aluguel,103.2,95.8,117.9,8,9.01,janeiro/2027
+Recife,Boa Viagem,sala,venda,7926.6,5391.1,15647.3,96,14.91,janeiro/2027
+Recife,Boa Viagem,sala,aluguel,98.5,69.2,124.9,118,14.91,janeiro/2027
+Recife,Boa Vista,sala,venda,3708.3,2640.4,6250.0,54,21.58,janeiro/2027
+Recife,Boa Vista,sala,aluguel,66.7,33.3,90.0,37,21.58,janeiro/2027
+Recife,Casa Amarela,sala,aluguel,99.8,79.3,123.7,10,,janeiro/2027
+Recife,Casa Forte,sala,venda,11826.9,10961.5,13076.9,6,11.72,janeiro/2027
+Recife,Casa Forte,sala,aluguel,115.5,100.8,129.8,6,11.72,janeiro/2027
+Recife,Coelhos,sala,venda,3571.4,3344.0,4480.3,7,,janeiro/2027
+Recife,Derby,sala,venda,7822.9,7384.4,8277.0,6,15.98,janeiro/2027
+Recife,Derby,sala,aluguel,104.2,100.0,110.3,9,15.98,janeiro/2027
+Recife,Encruzilhada,sala,aluguel,79.3,42.9,91.3,6,,janeiro/2027
+Recife,Espinheiro,sala,venda,7654.7,6799.5,8968.8,28,11.01,janeiro/2027
+Recife,Espinheiro,sala,aluguel,70.2,66.0,94.0,18,11.01,janeiro/2027
+Recife,Graças,sala,venda,9858.7,8768.4,12123.2,18,12.14,janeiro/2027
+Recife,Graças,sala,aluguel,99.7,59.1,108.9,11,12.14,janeiro/2027
+Recife,Ilha do Leite,sala,venda,6666.7,5666.7,10344.8,37,15.39,janeiro/2027
+Recife,Ilha do Leite,sala,aluguel,85.5,68.8,100.0,35,15.39,janeiro/2027
+Recife,Madalena,sala,venda,5666.7,4265.4,6481.5,7,,janeiro/2027
+Recife,Paissandu,sala,venda,9230.8,7196.9,11328.0,11,9.49,janeiro/2027
+Recife,Paissandu,sala,aluguel,73.0,69.1,78.4,7,9.49,janeiro/2027
+Recife,Pina,sala,venda,13318.9,12394.2,15400.2,30,6.83,janeiro/2027
+Recife,Pina,sala,aluguel,75.8,62.5,129.3,17,6.83,janeiro/2027
+Recife,Recife,sala,aluguel,43.4,35.3,48.6,8,,janeiro/2027
+Recife,Santo Amaro,sala,venda,5165.6,3800.0,7022.2,10,11.45,janeiro/2027
+Recife,Santo Amaro,sala,aluguel,49.3,35.2,71.1,8,11.45,janeiro/2027
+Recife,Santo Antônio,sala,venda,1536.1,1100.5,1917.8,10,14.69,janeiro/2027
+Recife,Santo Antônio,sala,aluguel,18.8,16.0,31.6,8,14.69,janeiro/2027
+Recife,São José,sala,venda,20878.8,20138.6,21210.3,11,1.93,janeiro/2027
+Recife,São José,sala,aluguel,33.5,28.4,128.4,6,1.93,janeiro/2027
+Recife,Soledade,sala,aluguel,50.1,48.4,56.8,5,,janeiro/2027
+Recife,Tamarineira,sala,venda,11714.0,8660.1,13375.9,10,5.21,janeiro/2027
+Recife,Tamarineira,sala,aluguel,50.9,26.7,70.1,5,5.21,janeiro/2027
+Recife,Afogados,galpao,venda,4562.7,3769.3,5268.9,7,6.15,janeiro/2027
+Recife,Afogados,galpao,aluguel,23.4,17.0,27.8,13,6.15,janeiro/2027
+Recife,Boa Viagem,galpao,aluguel,22.2,20.0,24.1,11,,janeiro/2027
+Recife,Boa Vista,galpao,venda,3386.0,3333.3,3400.2,5,,janeiro/2027
+Recife,Cordeiro,galpao,aluguel,21.1,19.7,22.9,8,,janeiro/2027
+Recife,Guabiraba,galpao,aluguel,24.2,17.9,29.5,7,,janeiro/2027
+Recife,Ibura,galpao,aluguel,24.0,21.1,27.5,15,,janeiro/2027
+Recife,Imbiribeira,galpao,venda,4033.9,2696.4,4632.2,10,8.27,janeiro/2027
+Recife,Imbiribeira,galpao,aluguel,27.8,22.1,33.3,58,8.27,janeiro/2027
+Recife,Iputinga,galpao,aluguel,36.7,23.3,43.0,6,,janeiro/2027
+Recife,Jardim São Paulo,galpao,aluguel,19.4,14.7,31.0,6,,janeiro/2027
+Recife,Passarinho,galpao,aluguel,17.2,15.0,23.4,6,,janeiro/2027
+Recife,Santo Amaro,galpao,venda,2179.5,1799.7,2946.1,5,10.46,janeiro/2027
+Recife,Santo Amaro,galpao,aluguel,19.0,16.9,25.9,7,10.46,janeiro/2027
+Recife,Várzea,galpao,venda,2000.0,1125.0,2656.2,9,15.48,janeiro/2027
+Recife,Várzea,galpao,aluguel,25.8,18.9,26.7,9,15.48,janeiro/2027

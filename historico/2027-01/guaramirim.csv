@@ -1,0 +1,52 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Guaramirim,Amizade,casa,venda,4436.3,3012.8,6149.3,76,,janeiro/2027
+Guaramirim,Avaí,casa,venda,5333.3,4009.4,6233.8,85,,janeiro/2027
+Guaramirim,Bananal do Sul,casa,venda,4784.8,3864.7,5535.7,97,,janeiro/2027
+Guaramirim,Barro Branco,casa,venda,4985.7,3976.2,5585.7,15,,janeiro/2027
+Guaramirim,Beira Rio,casa,venda,4806.0,3951.9,5486.7,56,,janeiro/2027
+Guaramirim,Caixa d'Água,casa,venda,4983.3,4278.1,5571.4,45,,janeiro/2027
+Guaramirim,Centro,casa,venda,4711.1,3092.9,6201.4,86,,janeiro/2027
+Guaramirim,Corticeira,casa,venda,4500.0,3823.5,5369.3,39,,janeiro/2027
+Guaramirim,Escolinha,casa,venda,5160.9,4414.9,5789.8,66,,janeiro/2027
+Guaramirim,Figueirinha,casa,venda,4500.0,3900.0,5000.0,5,,janeiro/2027
+Guaramirim,Guamiranga,casa,venda,4921.5,3133.3,5601.0,29,,janeiro/2027
+Guaramirim,Ilha da Figueira,casa,venda,5587.9,4546.5,6331.1,40,,janeiro/2027
+Guaramirim,Imigrantes,casa,venda,3454.3,2204.3,4983.3,22,,janeiro/2027
+Guaramirim,Nova Esperança,casa,venda,4166.7,3277.8,6204.3,21,,janeiro/2027
+Guaramirim,Rio Branco,casa,venda,5276.2,4797.9,5944.5,27,,janeiro/2027
+Guaramirim,Vila Amizade,casa,venda,2370.9,2262.5,3027.2,8,,janeiro/2027
+Guaramirim,Amizade,apartamento,venda,5626.7,4786.9,6327.0,31,6.93,janeiro/2027
+Guaramirim,Amizade,apartamento,aluguel,32.5,27.2,41.6,20,6.93,janeiro/2027
+Guaramirim,Avaí,apartamento,venda,4826.3,4621.6,5437.1,18,,janeiro/2027
+Guaramirim,Bananal do Sul,apartamento,venda,5123.0,4673.9,5679.9,10,,janeiro/2027
+Guaramirim,Beira Rio,apartamento,venda,4978.2,4690.4,5469.4,10,,janeiro/2027
+Guaramirim,Caixa d'Água,apartamento,venda,4581.9,4116.8,4722.2,6,,janeiro/2027
+Guaramirim,Centro,apartamento,venda,5825.2,5000.0,6461.1,71,6.47,janeiro/2027
+Guaramirim,Centro,apartamento,aluguel,31.4,26.4,35.8,23,6.47,janeiro/2027
+Guaramirim,Corticeira,apartamento,venda,3569.9,3139.2,4450.8,14,9.18,janeiro/2027
+Guaramirim,Corticeira,apartamento,aluguel,27.3,22.4,34.1,7,9.18,janeiro/2027
+Guaramirim,Escolinha,apartamento,venda,4226.6,3542.8,4746.0,6,,janeiro/2027
+Guaramirim,Ilha da Figueira,apartamento,venda,4961.0,4486.3,5616.2,14,,janeiro/2027
+Guaramirim,Imigrantes,apartamento,aluguel,34.7,28.9,36.1,9,,janeiro/2027
+Guaramirim,Nova Esperança,apartamento,venda,3970.6,3897.1,6708.9,5,,janeiro/2027
+Guaramirim,Amizade,terreno,venda,820.8,569.5,987.6,30,,janeiro/2027
+Guaramirim,Avaí,terreno,venda,686.8,524.7,872.3,47,,janeiro/2027
+Guaramirim,Bananal do Sul,terreno,venda,918.3,488.2,1099.0,71,,janeiro/2027
+Guaramirim,Barro Branco,terreno,venda,217.8,84.8,470.8,13,,janeiro/2027
+Guaramirim,Beira Rio,terreno,venda,438.6,165.7,549.5,10,,janeiro/2027
+Guaramirim,Caixa d'Água,terreno,venda,519.8,243.9,617.5,20,,janeiro/2027
+Guaramirim,Centro,terreno,venda,805.6,474.6,1402.8,45,,janeiro/2027
+Guaramirim,Corticeira,terreno,venda,391.4,254.6,493.4,26,,janeiro/2027
+Guaramirim,Escolinha,terreno,venda,349.4,256.3,578.1,10,,janeiro/2027
+Guaramirim,Figueirinha,terreno,venda,777.8,388.1,798.9,5,,janeiro/2027
+Guaramirim,Guamiranga,terreno,venda,321.8,186.6,671.0,10,,janeiro/2027
+Guaramirim,Ilha da Figueira,terreno,venda,494.4,378.3,570.0,11,,janeiro/2027
+Guaramirim,Imigrantes,terreno,venda,553.0,472.9,620.9,9,,janeiro/2027
+Guaramirim,Jacu-Açu,terreno,venda,388.2,300.0,430.1,9,,janeiro/2027
+Guaramirim,Nova Esperança,terreno,venda,1365.8,1085.4,1667.9,8,,janeiro/2027
+Guaramirim,Rio Branco,terreno,venda,377.8,222.6,588.9,33,,janeiro/2027
+Guaramirim,Amizade,sala,venda,6930.7,5200.0,7798.8,7,,janeiro/2027
+Guaramirim,Centro,sala,aluguel,48.6,40.0,67.2,20,,janeiro/2027
+Guaramirim,Bruderthal,galpao,aluguel,22.1,14.2,28.2,6,,janeiro/2027
+Guaramirim,Centro,galpao,aluguel,20.7,17.1,24.8,7,,janeiro/2027
+Guaramirim,Ilha da Figueira,galpao,aluguel,17.2,15.1,20.3,6,,janeiro/2027

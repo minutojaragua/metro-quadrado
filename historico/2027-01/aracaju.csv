@@ -1,0 +1,154 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Aracaju,17 de Março,apartamento,venda,4069.8,2963.0,6046.5,5,,janeiro/2027
+Aracaju,Aeroporto,apartamento,venda,5206.9,4468.5,5902.6,35,7.4,janeiro/2027
+Aracaju,Aeroporto,apartamento,aluguel,32.1,26.9,41.1,13,7.4,janeiro/2027
+Aracaju,Aruana,apartamento,venda,5475.3,4373.4,7199.6,136,7.58,janeiro/2027
+Aracaju,Aruana,apartamento,aluguel,34.6,26.5,40.1,27,7.58,janeiro/2027
+Aracaju,Atalaia,apartamento,venda,8070.7,6482.1,10000.0,236,6.47,janeiro/2027
+Aracaju,Atalaia,apartamento,aluguel,43.5,34.0,51.6,27,6.47,janeiro/2027
+Aracaju,Bugio,apartamento,venda,2205.9,2166.7,2413.8,5,,janeiro/2027
+Aracaju,Capucho,apartamento,venda,4772.5,4669.0,5266.7,7,,janeiro/2027
+Aracaju,Centro,apartamento,venda,3024.7,2380.8,3410.5,38,9.28,janeiro/2027
+Aracaju,Centro,apartamento,aluguel,23.4,14.7,45.0,11,9.28,janeiro/2027
+Aracaju,Cidade Nova,apartamento,venda,2248.6,1956.7,2459.6,8,,janeiro/2027
+Aracaju,Coroa do Meio,apartamento,venda,7600.0,5468.0,10370.2,143,8.34,janeiro/2027
+Aracaju,Coroa do Meio,apartamento,aluguel,52.8,39.5,73.7,38,8.34,janeiro/2027
+Aracaju,Dezoito do Forte,apartamento,venda,3145.5,2453.4,3970.6,6,,janeiro/2027
+Aracaju,Dom Luciano,apartamento,venda,3958.3,3510.6,4148.9,5,,janeiro/2027
+Aracaju,Farolândia,apartamento,venda,6468.1,5325.5,8098.9,206,6.51,janeiro/2027
+Aracaju,Farolândia,apartamento,aluguel,35.1,30.0,45.5,29,6.51,janeiro/2027
+Aracaju,Grageru,apartamento,venda,5304.9,4380.9,6317.5,128,,janeiro/2027
+Aracaju,Inácio Barbosa,apartamento,venda,4848.5,4272.7,5800.0,49,7.6,janeiro/2027
+Aracaju,Inácio Barbosa,apartamento,aluguel,30.7,26.8,35.4,14,7.6,janeiro/2027
+Aracaju,Industrial,apartamento,venda,3174.6,2719.8,5026.5,7,,janeiro/2027
+Aracaju,Jabotiana,apartamento,venda,4927.5,3941.7,5986.1,135,7.28,janeiro/2027
+Aracaju,Jabotiana,apartamento,aluguel,29.9,25.1,32.8,23,7.28,janeiro/2027
+Aracaju,Japãozinho,apartamento,venda,2109.1,2083.3,2363.6,5,,janeiro/2027
+Aracaju,Jardim Centenário,apartamento,venda,3568.2,3285.7,3772.7,6,,janeiro/2027
+Aracaju,Jardins,apartamento,venda,8699.2,6443.3,10714.3,229,7.7,janeiro/2027
+Aracaju,Jardins,apartamento,aluguel,55.8,40.7,59.9,19,7.7,janeiro/2027
+Aracaju,Lamarão,apartamento,venda,2800.0,2576.0,2880.3,7,,janeiro/2027
+Aracaju,Luzia,apartamento,venda,6133.9,4155.2,7207.4,146,6.61,janeiro/2027
+Aracaju,Luzia,apartamento,aluguel,33.8,23.2,41.1,29,6.61,janeiro/2027
+Aracaju,Marivan,apartamento,venda,4598.5,4142.8,5161.4,34,,janeiro/2027
+Aracaju,Mosqueiro,apartamento,venda,4750.0,4161.6,5241.4,7,,janeiro/2027
+Aracaju,Olaria,apartamento,venda,3200.0,2846.2,3541.7,5,,janeiro/2027
+Aracaju,Pereira Lobo,apartamento,venda,2488.0,2393.9,2674.6,6,,janeiro/2027
+Aracaju,Ponto Novo,apartamento,venda,4568.0,3105.6,6036.6,71,6.3,janeiro/2027
+Aracaju,Ponto Novo,apartamento,aluguel,24.0,16.4,32.5,8,6.3,janeiro/2027
+Aracaju,Porto Dantas,apartamento,venda,3469.9,2502.8,3826.3,20,,janeiro/2027
+Aracaju,Robalo,apartamento,venda,5633.0,5372.6,5937.5,12,,janeiro/2027
+Aracaju,Salgado Filho,apartamento,venda,4137.9,3454.5,4812.0,41,,janeiro/2027
+Aracaju,Santa Lúcia,apartamento,venda,5833.3,5500.0,7142.9,5,,janeiro/2027
+Aracaju,Santa Maria,apartamento,venda,3125.0,2763.0,4006.1,7,,janeiro/2027
+Aracaju,Santo Antônio,apartamento,venda,3412.7,3152.1,4052.1,19,,janeiro/2027
+Aracaju,Santos Dumont,apartamento,venda,2301.5,2141.7,2381.9,7,,janeiro/2027
+Aracaju,São Conrado,apartamento,venda,3793.1,3423.1,4125.9,27,,janeiro/2027
+Aracaju,São José,apartamento,venda,3258.3,2621.8,4100.7,48,,janeiro/2027
+Aracaju,Siqueira Campos,apartamento,venda,4902.6,3950.0,5162.8,10,,janeiro/2027
+Aracaju,Soledade,apartamento,venda,5202.6,4911.2,5354.8,6,,janeiro/2027
+Aracaju,Suíça,apartamento,venda,3122.0,2663.3,3683.5,10,,janeiro/2027
+Aracaju,Suíssa,apartamento,venda,3214.3,2842.1,4594.6,33,,janeiro/2027
+Aracaju,Treze de Julho,apartamento,venda,4697.2,3826.1,6081.2,106,,janeiro/2027
+Aracaju,Zona de Expansão (Aruana),apartamento,venda,4787.9,4035.7,7312.6,10,,janeiro/2027
+Aracaju,Aeroporto,casa,venda,3333.3,2100.0,4463.4,75,,janeiro/2027
+Aracaju,América,casa,venda,2141.4,1785.7,3118.8,17,,janeiro/2027
+Aracaju,Areia Branca,casa,venda,2788.9,2017.2,3585.8,22,,janeiro/2027
+Aracaju,Aruana,casa,venda,4583.3,3194.4,5800.0,209,6.44,janeiro/2027
+Aracaju,Aruana,casa,aluguel,24.6,16.5,30.9,14,6.44,janeiro/2027
+Aracaju,Atalaia,casa,venda,3572.7,2576.3,4564.1,76,,janeiro/2027
+Aracaju,Bugio,casa,venda,1866.7,1482.7,2836.1,35,,janeiro/2027
+Aracaju,Centro,casa,venda,2297.1,1804.5,3096.1,70,5.75,janeiro/2027
+Aracaju,Centro,casa,aluguel,11.0,9.1,17.1,7,5.75,janeiro/2027
+Aracaju,Cidade Nova,casa,venda,1771.2,1287.5,2115.9,20,,janeiro/2027
+Aracaju,Cirurgia,casa,venda,2283.8,1932.2,3022.8,44,,janeiro/2027
+Aracaju,Coroa do Meio,casa,venda,3214.3,2122.3,4623.1,65,8.18,janeiro/2027
+Aracaju,Coroa do Meio,casa,aluguel,21.9,19.1,22.0,5,8.18,janeiro/2027
+Aracaju,Dezoito do Forte,casa,venda,2261.1,1438.1,2885.4,40,,janeiro/2027
+Aracaju,Dom Luciano,casa,venda,1245.0,970.1,1624.3,12,,janeiro/2027
+Aracaju,Farolândia,casa,venda,3044.1,2453.1,4424.3,82,6.58,janeiro/2027
+Aracaju,Farolândia,casa,aluguel,16.7,13.3,29.0,9,6.58,janeiro/2027
+Aracaju,Getúlio Vargas,casa,venda,2083.3,1359.1,2583.3,21,,janeiro/2027
+Aracaju,Grageru,casa,venda,3333.3,2407.4,4513.9,37,7.99,janeiro/2027
+Aracaju,Grageru,casa,aluguel,22.2,20.9,26.1,6,7.99,janeiro/2027
+Aracaju,Inácio Barbosa,casa,venda,2758.1,2155.7,3503.4,46,8.14,janeiro/2027
+Aracaju,Inácio Barbosa,casa,aluguel,18.7,15.3,25.0,5,8.14,janeiro/2027
+Aracaju,Industrial,casa,venda,1911.5,1590.6,2572.1,20,,janeiro/2027
+Aracaju,Jabotiana,casa,venda,2600.0,2100.0,3333.3,49,10.66,janeiro/2027
+Aracaju,Jabotiana,casa,aluguel,23.1,18.7,34.0,9,10.66,janeiro/2027
+Aracaju,Jardim Centenário,casa,venda,1307.7,1086.8,1765.2,7,,janeiro/2027
+Aracaju,Jardins,casa,venda,4369.0,4041.7,6077.1,6,,janeiro/2027
+Aracaju,José Conrado de Araújo,casa,venda,1980.0,1694.9,2355.1,27,,janeiro/2027
+Aracaju,Lamarão,casa,venda,1850.0,1553.9,2385.9,10,,janeiro/2027
+Aracaju,Luzia,casa,venda,2781.7,2156.4,3423.7,60,8.28,janeiro/2027
+Aracaju,Luzia,casa,aluguel,19.2,13.2,21.8,5,8.28,janeiro/2027
+Aracaju,Marivan,casa,venda,4288.1,2952.0,4871.0,10,,janeiro/2027
+Aracaju,Matapoã,casa,venda,1882.8,1250.0,3381.6,5,,janeiro/2027
+Aracaju,Mosqueiro,casa,venda,3776.3,2684.6,5152.7,145,5.72,janeiro/2027
+Aracaju,Mosqueiro,casa,aluguel,18.0,10.7,28.3,9,5.72,janeiro/2027
+Aracaju,Novo Paraíso,casa,venda,2095.9,1425.0,2704.7,22,,janeiro/2027
+Aracaju,Olaria,casa,venda,2540.0,1940.0,2975.1,12,,janeiro/2027
+Aracaju,Orlando Dantas,casa,venda,2838.9,2623.0,2947.2,6,,janeiro/2027
+Aracaju,Palestina,casa,venda,1881.7,1397.8,2562.8,11,,janeiro/2027
+Aracaju,Pereira Lobo,casa,venda,2450.0,2046.1,3287.0,34,,janeiro/2027
+Aracaju,Ponto Novo,casa,venda,2349.4,1818.2,3754.9,57,,janeiro/2027
+Aracaju,Porto Dantas,casa,venda,1437.5,1282.1,3266.7,5,,janeiro/2027
+Aracaju,Robalo,casa,venda,4301.9,2752.5,5657.2,74,,janeiro/2027
+Aracaju,Salgado Filho,casa,venda,2883.5,2216.7,3409.1,52,8.78,janeiro/2027
+Aracaju,Salgado Filho,casa,aluguel,21.1,15.6,29.3,8,8.78,janeiro/2027
+Aracaju,Santa Maria,casa,venda,1954.5,1343.8,3130.4,37,,janeiro/2027
+Aracaju,Santo Antônio,casa,venda,2000.0,1535.7,2852.3,43,,janeiro/2027
+Aracaju,Santos Dumont,casa,venda,1869.2,1450.0,2546.3,37,,janeiro/2027
+Aracaju,São Conrado,casa,venda,2407.4,1929.2,3071.0,55,,janeiro/2027
+Aracaju,São José,casa,venda,2500.0,2026.6,3047.3,67,8.06,janeiro/2027
+Aracaju,São José,casa,aluguel,16.8,14.3,34.6,10,8.06,janeiro/2027
+Aracaju,São José dos Náufragos,casa,venda,3000.0,2155.9,4208.3,28,,janeiro/2027
+Aracaju,Siqueira Campos,casa,venda,2720.0,2000.0,3489.1,63,,janeiro/2027
+Aracaju,Soledade,casa,venda,1746.0,1136.4,2500.0,17,,janeiro/2027
+Aracaju,Suíça,casa,venda,2816.7,2174.0,3211.6,14,,janeiro/2027
+Aracaju,Suíssa,casa,venda,2611.6,1904.8,3285.2,74,,janeiro/2027
+Aracaju,Treze de Julho,casa,venda,2864.6,2161.1,3652.2,42,13.28,janeiro/2027
+Aracaju,Treze de Julho,casa,aluguel,31.7,21.7,35.0,5,13.28,janeiro/2027
+Aracaju,Zona de Expansão (Aruana),casa,venda,3666.7,2579.2,5359.3,15,,janeiro/2027
+Aracaju,Zona de Expansão (Mosqueiro),casa,venda,4193.2,2823.8,6311.2,22,,janeiro/2027
+Aracaju,Zona de Expansão (Robalo),casa,venda,5357.1,4736.8,6132.1,5,,janeiro/2027
+Aracaju,Aeroporto,terreno,venda,892.9,833.3,976.6,9,,janeiro/2027
+Aracaju,Areia Branca,terreno,venda,300.0,116.5,441.2,13,,janeiro/2027
+Aracaju,Aruana,terreno,venda,1246.0,823.3,1888.4,90,,janeiro/2027
+Aracaju,Atalaia,terreno,venda,1250.0,1023.8,1595.2,23,,janeiro/2027
+Aracaju,Centro,terreno,venda,1320.8,1096.5,1663.1,11,,janeiro/2027
+Aracaju,Coroa do Meio,terreno,venda,1512.4,1282.3,1839.3,12,,janeiro/2027
+Aracaju,Farolândia,terreno,venda,1500.0,1051.3,1750.0,9,,janeiro/2027
+Aracaju,Gameleira,terreno,venda,666.9,527.9,819.6,10,,janeiro/2027
+Aracaju,Inácio Barbosa,terreno,venda,966.6,856.2,1202.1,6,,janeiro/2027
+Aracaju,Jabotiana,terreno,venda,693.8,466.3,881.9,8,,janeiro/2027
+Aracaju,Jardins,terreno,venda,2680.6,2009.5,2978.1,6,,janeiro/2027
+Aracaju,Matapoã,terreno,venda,177.8,150.0,439.8,21,,janeiro/2027
+Aracaju,Mosqueiro,terreno,venda,518.6,260.0,1101.9,118,,janeiro/2027
+Aracaju,Robalo,terreno,venda,819.7,356.0,1320.1,81,,janeiro/2027
+Aracaju,Santa Maria,terreno,venda,165.0,122.5,401.6,6,,janeiro/2027
+Aracaju,São José,terreno,venda,1644.7,1401.5,2200.0,5,,janeiro/2027
+Aracaju,São José dos Náufragos,terreno,venda,670.1,470.6,1128.9,23,,janeiro/2027
+Aracaju,Siqueira Campos,terreno,venda,1022.2,868.6,1144.5,8,,janeiro/2027
+Aracaju,Zona de Expansão (Aruana),terreno,venda,803.1,360.4,1097.2,8,,janeiro/2027
+Aracaju,Zona de Expansão (Mosqueiro),terreno,venda,963.6,442.5,2404.3,7,,janeiro/2027
+Aracaju,Zona de Expansão (Robalo),terreno,venda,1413.3,609.8,1552.6,9,,janeiro/2027
+Aracaju,Atalaia,sala,aluguel,84.4,81.0,94.7,11,,janeiro/2027
+Aracaju,Centro,sala,venda,2777.8,2514.8,3714.3,17,15.51,janeiro/2027
+Aracaju,Centro,sala,aluguel,35.9,25.4,56.4,44,15.51,janeiro/2027
+Aracaju,Coroa do Meio,sala,aluguel,79.2,69.3,86.9,20,,janeiro/2027
+Aracaju,Grageru,sala,aluguel,79.5,65.3,121.2,12,,janeiro/2027
+Aracaju,Jabotiana,sala,aluguel,65.7,52.9,111.6,8,,janeiro/2027
+Aracaju,Jardins,sala,venda,11702.1,10319.1,12692.3,21,9.01,janeiro/2027
+Aracaju,Jardins,sala,aluguel,87.9,74.5,113.0,78,9.01,janeiro/2027
+Aracaju,Luzia,sala,aluguel,50.0,33.3,80.0,13,,janeiro/2027
+Aracaju,Ponto Novo,sala,aluguel,54.2,34.2,156.6,6,,janeiro/2027
+Aracaju,Salgado Filho,sala,venda,6555.5,5022.9,8709.9,10,12.03,janeiro/2027
+Aracaju,Salgado Filho,sala,aluguel,65.7,52.6,89.6,31,12.03,janeiro/2027
+Aracaju,São José,sala,venda,5909.1,4727.3,7272.7,15,9.95,janeiro/2027
+Aracaju,São José,sala,aluguel,49.0,32.6,69.0,35,9.95,janeiro/2027
+Aracaju,Suíça,sala,aluguel,63.2,41.4,196.0,6,,janeiro/2027
+Aracaju,Treze de Julho,sala,aluguel,40.0,38.6,54.1,8,,janeiro/2027
+Aracaju,Aruana,galpao,venda,3250.0,2933.3,4023.5,7,,janeiro/2027
+Aracaju,Siqueira Campos,galpao,venda,1703.0,1326.7,2600.0,5,15.15,janeiro/2027
+Aracaju,Siqueira Campos,galpao,aluguel,21.5,19.3,25.0,8,15.15,janeiro/2027

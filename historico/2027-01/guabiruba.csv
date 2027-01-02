@@ -1,0 +1,23 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Guabiruba,Aimoré,casa,venda,5588.7,4992.9,6066.1,28,,janeiro/2027
+Guabiruba,Aymoré,casa,venda,5500.0,4827.6,5625.0,9,,janeiro/2027
+Guabiruba,Centro,casa,venda,6097.9,4912.5,7008.7,88,,janeiro/2027
+Guabiruba,Guabiruba,casa,venda,6844.0,6319.2,7354.5,6,,janeiro/2027
+Guabiruba,Guabiruba Sul,casa,venda,6031.0,5383.8,6814.1,78,,janeiro/2027
+Guabiruba,Imigrantes,casa,venda,5845.4,4062.5,8102.3,18,,janeiro/2027
+Guabiruba,Lageado Baixo,casa,venda,5307.7,4573.9,6006.3,39,,janeiro/2027
+Guabiruba,Pomerânia,casa,venda,5917.7,4986.6,6772.1,12,,janeiro/2027
+Guabiruba,São Pedro,casa,venda,5910.2,4224.1,7305.5,28,,janeiro/2027
+Guabiruba,Centro,apartamento,venda,6842.1,5792.8,7813.9,21,,janeiro/2027
+Guabiruba,Aimoré,terreno,venda,539.0,472.3,692.7,30,,janeiro/2027
+Guabiruba,Aymoré,terreno,venda,540.7,428.2,626.3,24,,janeiro/2027
+Guabiruba,Centro,terreno,venda,736.3,533.7,888.3,93,,janeiro/2027
+Guabiruba,Guabiruba Sul,terreno,venda,787.8,486.1,913.2,41,,janeiro/2027
+Guabiruba,Imigrantes,terreno,venda,537.6,420.5,695.3,22,,janeiro/2027
+Guabiruba,Lageado Alto,terreno,venda,100.0,99.9,166.7,5,,janeiro/2027
+Guabiruba,Lageado Baixo,terreno,venda,449.2,373.5,563.6,13,,janeiro/2027
+Guabiruba,Planície Alta,terreno,venda,98.0,72.7,304.1,13,,janeiro/2027
+Guabiruba,Pomerânia,terreno,venda,513.9,288.7,582.8,9,,janeiro/2027
+Guabiruba,São Pedro,terreno,venda,653.1,394.6,809.5,33,,janeiro/2027
+Guabiruba,Centro,sala,aluguel,21.1,20.6,38.1,11,,janeiro/2027
+Guabiruba,Guabiruba Sul,galpao,aluguel,15.8,13.0,17.0,8,,janeiro/2027

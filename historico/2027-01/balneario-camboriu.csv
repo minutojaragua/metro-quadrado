@@ -1,0 +1,70 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Balneário Camboriú,Ariribá,apartamento,venda,14285.7,12292.3,18243.2,45,4.85,janeiro/2027
+Balneário Camboriú,Ariribá,apartamento,aluguel,57.7,50.0,70.8,13,4.85,janeiro/2027
+Balneário Camboriú,Bairro das Nações,apartamento,venda,15322.6,12258.1,17719.0,13,,janeiro/2027
+Balneário Camboriú,Barra,apartamento,venda,13829.8,10098.0,18012.2,25,,janeiro/2027
+Balneário Camboriú,Barra Norte,apartamento,venda,26582.3,19829.1,36829.2,95,4.14,janeiro/2027
+Balneário Camboriú,Barra Norte,apartamento,aluguel,91.8,67.7,117.6,18,4.14,janeiro/2027
+Balneário Camboriú,Barra Sul,apartamento,venda,29608.9,21849.6,39849.2,287,4.02,janeiro/2027
+Balneário Camboriú,Barra Sul,apartamento,aluguel,99.2,70.6,132.4,52,4.02,janeiro/2027
+Balneário Camboriú,Centro,apartamento,venda,18750.0,12683.9,27352.7,1871,4.05,janeiro/2027
+Balneário Camboriú,Centro,apartamento,aluguel,63.3,45.2,87.6,398,4.05,janeiro/2027
+Balneário Camboriú,Estados,apartamento,venda,17463.9,11704.7,21704.4,38,,janeiro/2027
+Balneário Camboriú,Frente do Mar,apartamento,venda,26330.9,22015.5,38005.1,20,,janeiro/2027
+Balneário Camboriú,Jardim Iate Clube,apartamento,venda,12829.2,10653.0,14627.0,10,,janeiro/2027
+Balneário Camboriú,Municípios,apartamento,venda,11846.2,9058.8,13854.0,47,,janeiro/2027
+Balneário Camboriú,Nações,apartamento,venda,11825.8,9356.8,15286.5,164,6.06,janeiro/2027
+Balneário Camboriú,Nações,apartamento,aluguel,59.7,51.8,70.0,21,6.06,janeiro/2027
+Balneário Camboriú,Nova Esperança,apartamento,venda,7558.1,7058.8,8648.6,21,6.87,janeiro/2027
+Balneário Camboriú,Nova Esperança,apartamento,aluguel,43.3,41.4,50.8,5,6.87,janeiro/2027
+Balneário Camboriú,Pioneiros,apartamento,venda,18983.9,14126.9,25590.6,397,4.82,janeiro/2027
+Balneário Camboriú,Pioneiros,apartamento,aluguel,76.3,56.5,94.0,79,4.82,janeiro/2027
+Balneário Camboriú,Pontal Norte,apartamento,venda,26691.7,15455.8,28022.0,6,,janeiro/2027
+Balneário Camboriú,Praia do Estaleiro,apartamento,venda,29203.0,17417.4,55088.8,17,,janeiro/2027
+Balneário Camboriú,Praia dos Amores,apartamento,venda,17983.1,14749.3,21551.6,86,4.79,janeiro/2027
+Balneário Camboriú,Praia dos Amores,apartamento,aluguel,71.8,64.2,79.7,18,4.79,janeiro/2027
+Balneário Camboriú,São Judas Tadeu,apartamento,venda,8812.6,6789.0,11346.4,16,,janeiro/2027
+Balneário Camboriú,Vila Real,apartamento,venda,9280.4,7125.0,11987.2,49,6.47,janeiro/2027
+Balneário Camboriú,Vila Real,apartamento,aluguel,50.0,38.5,82.0,9,6.47,janeiro/2027
+Balneário Camboriú,Ariribá,casa,venda,12716.8,9800.9,16625.0,107,5.36,janeiro/2027
+Balneário Camboriú,Ariribá,casa,aluguel,56.8,48.4,66.7,26,5.36,janeiro/2027
+Balneário Camboriú,Barra,casa,venda,14316.7,9555.6,18857.1,101,5.33,janeiro/2027
+Balneário Camboriú,Barra,casa,aluguel,63.6,60.9,67.7,5,5.33,janeiro/2027
+Balneário Camboriú,Centro,casa,venda,11278.2,8264.2,14900.0,129,5.72,janeiro/2027
+Balneário Camboriú,Centro,casa,aluguel,53.8,22.0,64.6,7,5.72,janeiro/2027
+Balneário Camboriú,Estados,casa,venda,11781.2,10086.2,15063.3,26,,janeiro/2027
+Balneário Camboriú,Jardim Iate Clube,casa,venda,5564.0,5128.3,7619.7,14,,janeiro/2027
+Balneário Camboriú,Municípios,casa,venda,7317.9,6333.3,8687.5,20,,janeiro/2027
+Balneário Camboriú,Nações,casa,venda,8750.0,6250.0,11361.7,73,,janeiro/2027
+Balneário Camboriú,Nova Esperança,casa,venda,6787.9,5669.4,8173.9,40,,janeiro/2027
+Balneário Camboriú,Praia das Taquaras,casa,venda,15158.1,12621.2,18955.7,30,,janeiro/2027
+Balneário Camboriú,Praia do Estaleirinho,casa,venda,21957.8,14365.9,29973.1,18,,janeiro/2027
+Balneário Camboriú,Praia do Estaleiro,casa,venda,19058.1,15548.9,24597.3,66,,janeiro/2027
+Balneário Camboriú,Praia dos Amores,casa,venda,14235.3,11780.7,17012.6,83,5.17,janeiro/2027
+Balneário Camboriú,Praia dos Amores,casa,aluguel,61.3,55.8,74.3,18,5.17,janeiro/2027
+Balneário Camboriú,São Judas Tadeu,casa,venda,11089.7,7457.3,14353.2,30,,janeiro/2027
+Balneário Camboriú,Várzea do Ranchinho,casa,venda,16232.5,15341.1,18383.2,6,,janeiro/2027
+Balneário Camboriú,Vila Real,casa,venda,9001.8,6337.5,10326.1,22,,janeiro/2027
+Balneário Camboriú,Ariribá,terreno,venda,4061.2,3138.7,4827.1,34,,janeiro/2027
+Balneário Camboriú,Barra,terreno,venda,4076.0,2482.0,5311.7,38,,janeiro/2027
+Balneário Camboriú,Centro,terreno,venda,7142.9,5514.0,9191.9,43,,janeiro/2027
+Balneário Camboriú,Estados,terreno,venda,1624.0,1434.2,2212.4,9,,janeiro/2027
+Balneário Camboriú,Jardim Iate Clube,terreno,venda,3227.0,2690.3,4072.7,20,,janeiro/2027
+Balneário Camboriú,Municípios,terreno,venda,3245.9,2789.9,3597.1,13,,janeiro/2027
+Balneário Camboriú,Nações,terreno,venda,4800.0,4074.1,7500.0,29,,janeiro/2027
+Balneário Camboriú,Nova Esperança,terreno,venda,2423.5,1495.4,3569.0,31,,janeiro/2027
+Balneário Camboriú,Praia das Taquaras,terreno,venda,2390.9,1541.7,2885.1,22,,janeiro/2027
+Balneário Camboriú,Praia do Estaleirinho,terreno,venda,3463.5,2064.2,5679.6,24,,janeiro/2027
+Balneário Camboriú,Praia do Estaleiro,terreno,venda,2727.3,1623.2,3729.7,31,,janeiro/2027
+Balneário Camboriú,Praia dos Amores,terreno,venda,8730.5,8444.4,10000.0,13,,janeiro/2027
+Balneário Camboriú,São Judas Tadeu,terreno,venda,2138.2,2016.9,2698.9,7,,janeiro/2027
+Balneário Camboriú,Vila Real,terreno,venda,5600.0,4620.0,5968.0,9,,janeiro/2027
+Balneário Camboriú,Ariribá,sala,venda,11971.8,9100.0,14677.4,9,27.56,janeiro/2027
+Balneário Camboriú,Ariribá,sala,aluguel,275.0,218.8,320.0,13,27.56,janeiro/2027
+Balneário Camboriú,Centro,sala,venda,16595.7,11092.0,22065.5,143,6.57,janeiro/2027
+Balneário Camboriú,Centro,sala,aluguel,90.9,76.8,126.5,63,6.57,janeiro/2027
+Balneário Camboriú,Nações,sala,venda,10909.1,10119.1,11292.7,11,7.77,janeiro/2027
+Balneário Camboriú,Nações,sala,aluguel,70.6,62.3,87.3,8,7.77,janeiro/2027
+Balneário Camboriú,Pioneiros,sala,venda,17587.6,14734.2,19244.8,26,6.59,janeiro/2027
+Balneário Camboriú,Pioneiros,sala,aluguel,96.6,80.0,120.7,18,6.59,janeiro/2027
+Balneário Camboriú,Praia dos Amores,sala,aluguel,130.9,124.0,150.5,7,,janeiro/2027

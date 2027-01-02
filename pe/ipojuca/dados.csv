@@ -1,13 +1,12 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Ipojuca,Centro,apartamento,venda,16116.4,14863.6,19174.0,14,,dezembro/2026
-Ipojuca,Cupe,apartamento,venda,10736.7,8691.0,13046.9,8,,dezembro/2026
-Ipojuca,Muro Alto,apartamento,venda,14833.3,10151.5,18521.5,87,7.17,dezembro/2026
-Ipojuca,Muro Alto,apartamento,aluguel,88.6,72.9,111.1,22,7.17,dezembro/2026
-Ipojuca,Porto de Galinhas,apartamento,venda,13812.2,10966.7,18571.4,153,8.38,dezembro/2026
-Ipojuca,Porto de Galinhas,apartamento,aluguel,96.4,64.3,107.1,17,8.38,dezembro/2026
-Ipojuca,Praia Muro Alto,apartamento,venda,9428.6,8250.0,13591.6,17,,dezembro/2026
-Ipojuca,Enseada de Serrambi,casa,venda,9900.0,7650.0,11163.9,6,,dezembro/2026
-Ipojuca,Muro Alto,casa,venda,17716.6,15255.2,23573.8,24,0.69,dezembro/2026
-Ipojuca,Muro Alto,casa,aluguel,10.2,6.6,12.3,8,0.69,dezembro/2026
-Ipojuca,Porto de Galinhas,casa,venda,6993.9,5250.0,9698.3,28,,dezembro/2026
-Ipojuca,Serrambi,casa,venda,9714.3,9054.1,11299.4,8,,dezembro/2026
+Ipojuca,Centro,apartamento,venda,15899.4,13709.7,17391.3,9,,janeiro/2027
+Ipojuca,Cupe,apartamento,venda,13409.1,11818.2,14687.5,5,,janeiro/2027
+Ipojuca,Muro Alto,apartamento,venda,14545.5,9558.8,17837.3,81,7.07,janeiro/2027
+Ipojuca,Muro Alto,apartamento,aluguel,85.7,74.3,108.3,21,7.07,janeiro/2027
+Ipojuca,Nossa Senhora do Ó,apartamento,venda,19425.0,16463.4,20175.4,5,,janeiro/2027
+Ipojuca,Porto de Galinhas,apartamento,venda,13836.6,11116.6,18729.2,146,8.36,janeiro/2027
+Ipojuca,Porto de Galinhas,apartamento,aluguel,96.4,64.2,110.7,19,8.36,janeiro/2027
+Ipojuca,Praia Muro Alto,apartamento,venda,9285.7,8351.7,15116.6,18,,janeiro/2027
+Ipojuca,Muro Alto,casa,venda,17645.5,13666.7,23573.8,12,,janeiro/2027
+Ipojuca,Porto de Galinhas,casa,venda,7182.3,5166.7,9175.0,23,,janeiro/2027
+Ipojuca,Serrambi,casa,venda,9428.6,8648.6,10000.0,5,,janeiro/2027

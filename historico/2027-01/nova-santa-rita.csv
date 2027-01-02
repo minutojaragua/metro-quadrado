@@ -1,0 +1,30 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Nova Santa Rita,Berto Círio,casa,venda,3941.7,2899.6,5434.4,88,8.22,janeiro/2027
+Nova Santa Rita,Berto Círio,casa,aluguel,27.0,24.2,33.9,16,8.22,janeiro/2027
+Nova Santa Rita,Caju,casa,venda,3180.0,2367.1,3867.5,35,,janeiro/2027
+Nova Santa Rita,Califórnia,casa,venda,3670.6,2081.6,5243.8,50,,janeiro/2027
+Nova Santa Rita,Centro,casa,venda,4625.6,3238.9,6651.6,139,9.03,janeiro/2027
+Nova Santa Rita,Centro,casa,aluguel,34.8,31.0,38.1,15,9.03,janeiro/2027
+Nova Santa Rita,Cidade,casa,venda,8139.5,6771.8,9536.0,19,,janeiro/2027
+Nova Santa Rita,Floresta,casa,venda,5522.2,3763.5,6492.9,18,,janeiro/2027
+Nova Santa Rita,Jardins Parque Residencial,casa,venda,6321.9,6090.4,6996.2,10,,janeiro/2027
+Nova Santa Rita,Legano Bairro Cidade,casa,venda,10043.7,9406.9,10573.3,7,,janeiro/2027
+Nova Santa Rita,Morretes,casa,venda,2250.0,1927.3,2523.5,5,,janeiro/2027
+Nova Santa Rita,Pedreira,casa,venda,3952.3,2172.6,5215.1,12,,janeiro/2027
+Nova Santa Rita,Reservas do Lago,casa,venda,7284.0,6909.6,7751.1,6,,janeiro/2027
+Nova Santa Rita,Sanga Funda,casa,venda,7237.2,4998.9,8273.4,58,,janeiro/2027
+Nova Santa Rita,Centro,apartamento,aluguel,32.0,30.0,38.2,5,,janeiro/2027
+Nova Santa Rita,Berto Círio,terreno,venda,427.3,264.9,546.2,55,,janeiro/2027
+Nova Santa Rita,Br 386,terreno,venda,921.4,850.2,961.3,5,,janeiro/2027
+Nova Santa Rita,Caju,terreno,venda,266.7,142.5,347.5,23,,janeiro/2027
+Nova Santa Rita,Califórnia,terreno,venda,409.1,167.2,498.6,52,,janeiro/2027
+Nova Santa Rita,Centro,terreno,venda,709.8,540.2,903.7,131,,janeiro/2027
+Nova Santa Rita,Floresta,terreno,venda,618.1,535.4,743.1,10,,janeiro/2027
+Nova Santa Rita,Jardins Parque Residencial,terreno,venda,498.4,454.1,541.2,8,,janeiro/2027
+Nova Santa Rita,Legano,terreno,venda,845.1,824.8,1197.0,8,,janeiro/2027
+Nova Santa Rita,Legano Bairro Cidade,terreno,venda,935.9,841.8,1020.5,8,,janeiro/2027
+Nova Santa Rita,Legano Reserva,terreno,venda,1023.2,1010.7,1060.4,5,,janeiro/2027
+Nova Santa Rita,Pedreira,terreno,venda,100.0,92.3,190.0,7,,janeiro/2027
+Nova Santa Rita,Reservas do Lago,terreno,venda,731.9,664.8,843.7,7,,janeiro/2027
+Nova Santa Rita,Sanga Funda,terreno,venda,730.7,554.3,799.9,39,,janeiro/2027
+Nova Santa Rita,Centro,sala,aluguel,42.9,38.5,48.3,10,,janeiro/2027

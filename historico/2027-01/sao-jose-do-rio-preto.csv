@@ -1,0 +1,917 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São José do Rio Preto,Alta Vista,casa,venda,5442.3,5365.9,5562.5,5,,janeiro/2027
+São José do Rio Preto,Alto Rio Preto,casa,venda,4555.4,3350.5,5185.3,12,,janeiro/2027
+São José do Rio Preto,Ary Attab,casa,venda,4654.0,3067.3,5304.5,6,,janeiro/2027
+São José do Rio Preto,Bela Vista,casa,venda,3443.2,2701.5,4429.5,18,,janeiro/2027
+São José do Rio Preto,Belvedere Terra Nova,casa,venda,4142.9,3696.7,5416.7,33,,janeiro/2027
+São José do Rio Preto,Boa Vista,casa,venda,2814.5,2242.0,3701.3,174,7.59,janeiro/2027
+São José do Rio Preto,Boa Vista,casa,aluguel,17.8,14.0,22.4,68,7.59,janeiro/2027
+São José do Rio Preto,Bom Jardim,casa,venda,3344.8,2397.8,4510.9,8,,janeiro/2027
+São José do Rio Preto,Bosque da Felicidade,casa,venda,2453.6,1970.5,2831.2,27,,janeiro/2027
+São José do Rio Preto,Botanic Residence,casa,venda,10131.4,9473.9,10844.9,8,,janeiro/2027
+São José do Rio Preto,Buona Vita,casa,venda,7319.5,6353.6,7796.2,16,,janeiro/2027
+São José do Rio Preto,Cecap,casa,venda,1720.0,1520.0,2333.3,13,,janeiro/2027
+São José do Rio Preto,Centro,casa,venda,4454.5,3166.7,6000.0,53,5.2,janeiro/2027
+São José do Rio Preto,Centro,casa,aluguel,19.3,13.0,28.0,73,5.2,janeiro/2027
+São José do Rio Preto,Centro (Engenheiro Schmitt),casa,venda,5142.9,3168.7,5843.4,11,,janeiro/2027
+São José do Rio Preto,Cidade Nova,casa,venda,2884.1,1939.2,3432.9,16,,janeiro/2027
+São José do Rio Preto,Colina Azul,casa,venda,2267.4,1917.0,2769.2,8,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional,casa,venda,2687.5,1776.8,3388.4,28,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional Caic,casa,venda,2117.6,1970.6,2662.4,9,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional Costa do Sol,casa,venda,2700.7,1854.2,2861.9,16,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional Cristo Rei,casa,venda,2385.4,1563.6,2563.2,12,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional Duas Vendas,casa,venda,2662.7,2318.8,3416.7,7,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,casa,venda,2516.5,2014.7,3296.7,46,9.54,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,casa,aluguel,20.0,12.5,25.0,9,9.54,janeiro/2027
+São José do Rio Preto,Damha I,casa,venda,7500.0,6173.8,9481.3,12,,janeiro/2027
+São José do Rio Preto,Damha II,casa,venda,5629.1,4782.6,5772.6,9,,janeiro/2027
+São José do Rio Preto,Damha III,casa,venda,6601.7,5331.2,7512.3,26,,janeiro/2027
+São José do Rio Preto,Damha IV,casa,venda,6166.7,6037.7,6756.8,9,,janeiro/2027
+São José do Rio Preto,Damha V,casa,venda,8179.9,6604.7,9291.1,10,,janeiro/2027
+São José do Rio Preto,Damha VI,casa,venda,9524.7,8142.9,11215.6,6,,janeiro/2027
+São José do Rio Preto,Eco Village I,casa,venda,8876.8,8000.0,9642.9,5,,janeiro/2027
+São José do Rio Preto,Egydio Zani,casa,venda,4042.6,1600.0,4909.1,13,,janeiro/2027
+São José do Rio Preto,Eldorado,casa,venda,2058.8,1589.5,2859.4,75,8.74,janeiro/2027
+São José do Rio Preto,Eldorado,casa,aluguel,15.0,10.9,19.4,16,8.74,janeiro/2027
+São José do Rio Preto,Eplatz Rio Preto,casa,venda,4282.4,4013.4,5063.8,6,,janeiro/2027
+São José do Rio Preto,Eplenum Tresor,casa,venda,7320.0,6730.1,10063.1,7,,janeiro/2027
+São José do Rio Preto,Estância Jockey Clube,casa,venda,5312.1,4098.4,6000.0,9,,janeiro/2027
+São José do Rio Preto,Europark,casa,venda,8857.1,8406.0,9132.9,7,,janeiro/2027
+São José do Rio Preto,Eville Mais Parque Rio Preto,casa,venda,6203.9,5627.3,6872.9,26,,janeiro/2027
+São José do Rio Preto,Fazenda Rio Preto,casa,venda,3727.8,2345.8,4232.0,6,,janeiro/2027
+São José do Rio Preto,Fazenda São Pedro (Zona Rural),casa,venda,2963.0,2913.0,4501.7,5,,janeiro/2027
+São José do Rio Preto,Fenhouse,casa,venda,5848.5,5352.0,6976.1,10,,janeiro/2027
+São José do Rio Preto,Figueira I,casa,venda,4931.9,4608.3,5669.0,14,,janeiro/2027
+São José do Rio Preto,Figueira II,casa,venda,7947.0,6627.3,8234.8,11,,janeiro/2027
+São José do Rio Preto,Forest Hills,casa,venda,5928.6,5357.1,6875.0,5,,janeiro/2027
+São José do Rio Preto,Fraternidade,casa,venda,4000.0,2894.7,4183.2,7,,janeiro/2027
+São José do Rio Preto,Gaivota I,casa,venda,6758.5,6430.9,7387.7,6,,janeiro/2027
+São José do Rio Preto,Gaivota II,casa,venda,8149.9,7538.2,9514.6,36,,janeiro/2027
+São José do Rio Preto,Giardino,casa,venda,5028.4,4335.5,5650.4,30,5.49,janeiro/2027
+São José do Rio Preto,Giardino,casa,aluguel,23.0,21.7,25.7,13,5.49,janeiro/2027
+São José do Rio Preto,Giardino I,casa,venda,5200.0,3997.9,5514.5,7,,janeiro/2027
+São José do Rio Preto,Green Valley Edge City,casa,venda,6875.0,5403.0,7921.1,12,5.43,janeiro/2027
+São José do Rio Preto,Green Valley Edge City,casa,aluguel,31.1,28.1,33.1,6,5.43,janeiro/2027
+São José do Rio Preto,Green Village I,casa,venda,5869.6,5178.6,6158.3,5,,janeiro/2027
+São José do Rio Preto,Green Village III,casa,venda,5533.3,5262.5,5928.6,5,,janeiro/2027
+São José do Rio Preto,Harmonia Residence e Resort,casa,venda,12112.8,9682.5,13895.8,6,,janeiro/2027
+São José do Rio Preto,Higienópolis,casa,venda,5609.9,4702.4,6653.7,28,,janeiro/2027
+São José do Rio Preto,Ideal Life Ecolazer Residence,casa,venda,5851.9,4855.5,6560.0,53,,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,casa,venda,4016.1,2965.5,4501.8,38,6.16,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,casa,aluguel,20.6,11.9,23.2,14,6.16,janeiro/2027
+São José do Rio Preto,Jardim Alice,casa,venda,2687.4,2173.9,3916.7,9,,janeiro/2027
+São José do Rio Preto,Jardim Alto Alegre,casa,venda,2636.1,2278.9,3834.8,19,,janeiro/2027
+São José do Rio Preto,Jardim Alto Rio Preto,casa,venda,3571.4,3076.9,4600.0,43,7.76,janeiro/2027
+São José do Rio Preto,Jardim Alto Rio Preto,casa,aluguel,23.1,19.6,30.7,29,7.76,janeiro/2027
+São José do Rio Preto,Jardim Alvorada,casa,venda,2453.7,2297.3,3100.8,5,12.32,janeiro/2027
+São José do Rio Preto,Jardim Alvorada,casa,aluguel,25.2,20.7,30.1,10,12.32,janeiro/2027
+São José do Rio Preto,Jardim América,casa,venda,2500.0,1989.1,2798.2,26,,janeiro/2027
+São José do Rio Preto,Jardim Antunes,casa,venda,2187.5,1733.7,2559.5,23,9.0,janeiro/2027
+São José do Rio Preto,Jardim Antunes,casa,aluguel,16.4,11.1,17.9,7,9.0,janeiro/2027
+São José do Rio Preto,Jardim Arroyo,casa,venda,2322.1,1575.0,3270.8,20,,janeiro/2027
+São José do Rio Preto,Jardim Astúrias,casa,venda,2693.2,2401.3,3247.6,18,,janeiro/2027
+São José do Rio Preto,Jardim Bela Vista,casa,venda,1997.5,1539.5,2612.5,12,,janeiro/2027
+São José do Rio Preto,Jardim Bianco,casa,venda,3111.1,2354.2,3741.2,15,,janeiro/2027
+São José do Rio Preto,Jardim Bordon,casa,venda,3092.4,2880.9,3359.6,20,5.67,janeiro/2027
+São José do Rio Preto,Jardim Bordon,casa,aluguel,14.6,13.7,16.9,8,5.67,janeiro/2027
+São José do Rio Preto,Jardim Bosque das Vivendas,casa,venda,4850.7,4112.4,6000.0,26,,janeiro/2027
+São José do Rio Preto,Jardim Caetano,casa,venda,5533.3,4285.7,5666.7,5,,janeiro/2027
+São José do Rio Preto,Jardim Caetano II,casa,venda,2757.9,2188.9,3291.7,10,,janeiro/2027
+São José do Rio Preto,Jardim Campo Belo,casa,venda,2341.7,1756.2,3457.9,12,,janeiro/2027
+São José do Rio Preto,Jardim Canaã,casa,venda,2188.8,2017.9,3014.2,12,,janeiro/2027
+São José do Rio Preto,Jardim Caparroz,casa,venda,2839.1,2525.0,3602.3,44,5.66,janeiro/2027
+São José do Rio Preto,Jardim Caparroz,casa,aluguel,13.4,10.8,18.0,6,5.66,janeiro/2027
+São José do Rio Preto,Jardim Castelinho,casa,venda,1583.7,1450.0,1764.7,9,,janeiro/2027
+São José do Rio Preto,Jardim Conceição,casa,venda,3421.1,2444.4,4031.2,45,11.33,janeiro/2027
+São José do Rio Preto,Jardim Conceição,casa,aluguel,32.3,18.3,39.1,6,11.33,janeiro/2027
+São José do Rio Preto,Jardim Congonhas,casa,venda,3055.6,2864.3,3195.0,7,,janeiro/2027
+São José do Rio Preto,Jardim das Oliveiras,casa,venda,2111.4,1514.8,2722.5,18,,janeiro/2027
+São José do Rio Preto,Jardim do Bosque,casa,venda,2666.7,2244.2,3000.0,13,,janeiro/2027
+São José do Rio Preto,Jardim do Cedro,casa,venda,5548.8,4612.8,7893.4,28,,janeiro/2027
+São José do Rio Preto,Jardim do Lago,casa,venda,2555.6,1150.0,2857.1,5,,janeiro/2027
+São José do Rio Preto,Jardim dos Buritis,casa,venda,3633.3,2834.7,3964.9,5,,janeiro/2027
+São José do Rio Preto,Jardim dos Seixas,casa,venda,3668.0,3083.3,4517.7,34,6.22,janeiro/2027
+São José do Rio Preto,Jardim dos Seixas,casa,aluguel,19.0,17.8,25.0,17,6.22,janeiro/2027
+São José do Rio Preto,Jardim Estrela,casa,venda,2941.0,2283.5,3383.0,16,,janeiro/2027
+São José do Rio Preto,Jardim Europa,casa,venda,3000.0,2857.1,3662.1,17,9.16,janeiro/2027
+São José do Rio Preto,Jardim Europa,casa,aluguel,22.9,14.3,25.7,8,9.16,janeiro/2027
+São José do Rio Preto,Jardim Felicidade,casa,venda,1450.0,1325.0,1650.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Francisco Fernandes,casa,venda,5588.2,4444.4,6432.7,37,6.14,janeiro/2027
+São José do Rio Preto,Jardim Francisco Fernandes,casa,aluguel,28.6,22.5,35.2,31,6.14,janeiro/2027
+São José do Rio Preto,Jardim Fuscaldo,casa,venda,2531.4,2197.9,3614.6,10,,janeiro/2027
+São José do Rio Preto,Jardim Gisette,casa,venda,2332.9,2123.7,2611.1,12,,janeiro/2027
+São José do Rio Preto,Jardim Herculano,casa,venda,2313.2,2064.4,2533.7,6,,janeiro/2027
+São José do Rio Preto,Jardim Itapema,casa,venda,1795.5,1376.2,2298.1,7,,janeiro/2027
+São José do Rio Preto,Jardim João Paulo II,casa,venda,1797.4,1507.7,2196.1,34,,janeiro/2027
+São José do Rio Preto,Jardim Laranjeiras,casa,venda,2499.1,1930.2,2658.6,6,,janeiro/2027
+São José do Rio Preto,Jardim Leste,casa,venda,2400.0,1945.8,3750.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Macedo,casa,venda,4565.2,3687.5,5000.0,5,,janeiro/2027
+São José do Rio Preto,Jardim Manoel Del Arco,casa,venda,2441.2,2083.3,2866.2,9,,janeiro/2027
+São José do Rio Preto,Jardim Maracanã,casa,venda,3605.6,3015.9,4518.6,26,6.22,janeiro/2027
+São José do Rio Preto,Jardim Maracanã,casa,aluguel,18.7,17.7,19.5,5,6.22,janeiro/2027
+São José do Rio Preto,Jardim Marajó,casa,venda,5185.2,4230.8,6512.6,15,,janeiro/2027
+São José do Rio Preto,Jardim Marambáia,casa,venda,3281.2,2812.5,3625.0,5,,janeiro/2027
+São José do Rio Preto,Jardim Maria Cândida,casa,venda,3065.2,2770.6,3825.4,6,,janeiro/2027
+São José do Rio Preto,Jardim Maria Lúcia,casa,venda,1862.3,1489.6,2379.0,32,5.15,janeiro/2027
+São José do Rio Preto,Jardim Maria Lúcia,casa,aluguel,8.0,5.0,12.0,5,5.15,janeiro/2027
+São José do Rio Preto,Jardim Morumbi,casa,venda,4891.3,4346.3,5472.5,16,9.22,janeiro/2027
+São José do Rio Preto,Jardim Morumbi,casa,aluguel,37.6,33.4,46.1,8,9.22,janeiro/2027
+São José do Rio Preto,Jardim Moysés Miguel Haddad,casa,venda,8803.4,5187.5,12047.3,36,6.42,janeiro/2027
+São José do Rio Preto,Jardim Moysés Miguel Haddad,casa,aluguel,47.1,34.8,51.8,13,6.42,janeiro/2027
+São José do Rio Preto,Jardim Mugnaini,casa,venda,2702.5,2264.0,3252.7,12,,janeiro/2027
+São José do Rio Preto,Jardim Nazareth,casa,venda,2650.3,2056.9,3281.4,98,7.61,janeiro/2027
+São José do Rio Preto,Jardim Nazareth,casa,aluguel,16.8,13.7,22.4,12,7.61,janeiro/2027
+São José do Rio Preto,Jardim Novo Aeroporto,casa,venda,3515.6,2850.6,4722.2,5,,janeiro/2027
+São José do Rio Preto,Jardim Nunes,casa,venda,2444.4,1854.6,2996.8,39,7.76,janeiro/2027
+São José do Rio Preto,Jardim Nunes,casa,aluguel,15.8,12.9,19.5,9,7.76,janeiro/2027
+São José do Rio Preto,Jardim Ouro Verde,casa,venda,2551.7,1423.1,4242.4,9,,janeiro/2027
+São José do Rio Preto,Jardim Panorama,casa,venda,5056.3,4273.1,6173.0,8,5.84,janeiro/2027
+São José do Rio Preto,Jardim Panorama,casa,aluguel,24.6,20.6,31.3,7,5.84,janeiro/2027
+São José do Rio Preto,Jardim Paulista,casa,venda,1954.0,1775.0,2350.4,10,14.43,janeiro/2027
+São José do Rio Preto,Jardim Paulista,casa,aluguel,23.5,13.0,29.6,5,14.43,janeiro/2027
+São José do Rio Preto,Jardim Planalto,casa,venda,2000.0,1671.3,2852.4,11,,janeiro/2027
+São José do Rio Preto,Jardim Primavera,casa,venda,3389.4,2784.1,3792.5,14,,janeiro/2027
+São José do Rio Preto,Jardim Redentor,casa,venda,5829.4,4754.1,6909.3,8,,janeiro/2027
+São José do Rio Preto,Jardim Residencial Etemp,casa,venda,2705.9,2168.6,3179.5,10,,janeiro/2027
+São José do Rio Preto,Jardim Residencial Vetorasso,casa,venda,2573.5,1916.7,2975.9,25,,janeiro/2027
+São José do Rio Preto,Jardim Roseana,casa,venda,2605.6,2230.4,3413.6,7,,janeiro/2027
+São José do Rio Preto,Jardim Santa Catarina,casa,venda,3421.1,2616.8,4209.3,31,4.67,janeiro/2027
+São José do Rio Preto,Jardim Santa Catarina,casa,aluguel,13.3,11.9,15.6,6,4.67,janeiro/2027
+São José do Rio Preto,Jardim Santa Maria,casa,venda,7047.0,4710.1,8515.8,17,,janeiro/2027
+São José do Rio Preto,Jardim Santo Antônio,casa,venda,1850.9,1358.1,2283.9,22,10.5,janeiro/2027
+São José do Rio Preto,Jardim Santo Antônio,casa,aluguel,16.2,11.4,22.3,7,10.5,janeiro/2027
+São José do Rio Preto,Jardim São Marco,casa,venda,3589.7,3218.9,3909.4,36,7.52,janeiro/2027
+São José do Rio Preto,Jardim São Marco,casa,aluguel,22.5,19.2,32.9,5,7.52,janeiro/2027
+São José do Rio Preto,Jardim Schmitt,casa,venda,3207.4,2107.6,3400.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Seyon,casa,venda,3338.1,2408.3,3934.2,22,,janeiro/2027
+São José do Rio Preto,Jardim Simões,casa,venda,2429.3,1895.1,3083.3,22,,janeiro/2027
+São José do Rio Preto,Jardim Soraia,casa,venda,2105.3,1946.7,3031.7,26,8.44,janeiro/2027
+São José do Rio Preto,Jardim Soraia,casa,aluguel,14.8,12.8,19.7,6,8.44,janeiro/2027
+São José do Rio Preto,Jardim Tarraf,casa,venda,3731.7,3170.5,5400.9,34,,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,casa,venda,4241.7,3191.7,5529.8,88,7.55,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,casa,aluguel,26.7,21.8,32.2,19,7.55,janeiro/2027
+São José do Rio Preto,Jardim Urano,casa,venda,2462.7,2281.6,2807.3,7,6.63,janeiro/2027
+São José do Rio Preto,Jardim Urano,casa,aluguel,13.6,9.9,16.5,8,6.63,janeiro/2027
+São José do Rio Preto,Jardim Urupês,casa,venda,2520.0,1937.3,2877.3,7,,janeiro/2027
+São José do Rio Preto,Jardim Vale do Sol,casa,venda,2875.0,2375.0,2989.1,9,,janeiro/2027
+São José do Rio Preto,Jardim Vetorazzo,casa,venda,2028.6,2000.0,2193.0,5,,janeiro/2027
+São José do Rio Preto,Jardim Vieira,casa,venda,2327.6,1568.2,2578.3,7,,janeiro/2027
+São José do Rio Preto,Jardim Viena,casa,venda,2031.2,1469.7,2493.2,7,,janeiro/2027
+São José do Rio Preto,Jardim Vista Alegre,casa,venda,5477.6,5000.0,6357.1,25,,janeiro/2027
+São José do Rio Preto,Jardim Vitagliano,casa,venda,10792.0,10769.2,10979.6,5,,janeiro/2027
+São José do Rio Preto,Jardim Vitória Régia,casa,venda,2851.8,2173.2,3582.8,12,,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,casa,venda,4509.1,3569.6,6398.4,40,7.24,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,casa,aluguel,27.2,21.9,31.8,6,7.24,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,casa,venda,4452.0,3838.6,5809.2,56,6.33,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,casa,aluguel,23.5,18.0,35.0,21,6.33,janeiro/2027
+São José do Rio Preto,Jardins de Athenas,casa,venda,5153.8,4462.0,5828.9,12,,janeiro/2027
+São José do Rio Preto,Loteamento Jorge Rodrigues,casa,venda,1818.2,1597.8,4529.4,12,,janeiro/2027
+São José do Rio Preto,Loteamento Parque Maria Serantes,casa,venda,1600.0,1450.0,2621.1,7,,janeiro/2027
+São José do Rio Preto,Loteamento Parque Nova Esperança,casa,venda,1975.0,1500.0,2571.4,17,,janeiro/2027
+São José do Rio Preto,Loteamento Parque Residencial da Amizade,casa,venda,1544.1,1208.1,2124.2,10,,janeiro/2027
+São José do Rio Preto,Loteamento Parque Residencial da Lealdade,casa,venda,1527.1,1012.5,2722.6,15,,janeiro/2027
+São José do Rio Preto,Loteamento Recanto do Lago,casa,venda,6505.4,5642.7,7497.7,71,,janeiro/2027
+São José do Rio Preto,Loteamento Residencial Luz da Esperança,casa,venda,3625.0,2402.7,4427.3,12,,janeiro/2027
+São José do Rio Preto,Loteamento Village Santa Helena,casa,venda,7608.7,7200.0,8372.1,9,,janeiro/2027
+São José do Rio Preto,Maisparque Rio Preto,casa,venda,4962.2,3950.0,6250.0,33,,janeiro/2027
+São José do Rio Preto,Maria Júlia,casa,venda,7922.1,7700.4,7975.0,7,,janeiro/2027
+São José do Rio Preto,Moradas dos Ipês,casa,venda,3826.5,2970.7,4916.8,8,,janeiro/2027
+São José do Rio Preto,Nature I,casa,venda,5666.7,5390.6,5882.4,5,,janeiro/2027
+São José do Rio Preto,Nova Redentora,casa,venda,4817.1,3664.3,5944.9,30,6.43,janeiro/2027
+São José do Rio Preto,Nova Redentora,casa,aluguel,25.8,21.2,35.1,20,6.43,janeiro/2027
+São José do Rio Preto,Parque Celeste,casa,venda,3010.6,2332.9,3731.1,10,,janeiro/2027
+São José do Rio Preto,Parque da Cidadania,casa,venda,1333.3,1208.3,1500.0,5,,janeiro/2027
+São José do Rio Preto,Parque da Liberdade,casa,venda,3826.8,3564.9,4689.0,24,,janeiro/2027
+São José do Rio Preto,Parque da Liberdade III,casa,venda,4000.0,3419.6,4896.4,10,,janeiro/2027
+São José do Rio Preto,Parque da Liberdade IV,casa,venda,3577.8,3257.5,4752.3,18,,janeiro/2027
+São José do Rio Preto,Parque da Liberdade V,casa,venda,4424.2,4015.2,5006.0,6,,janeiro/2027
+São José do Rio Preto,Parque da Liberdade VI,casa,venda,4050.5,3820.3,4300.0,16,,janeiro/2027
+São José do Rio Preto,Parque das Amoras,casa,venda,3133.5,2214.3,4034.5,20,,janeiro/2027
+São José do Rio Preto,Parque das Amoras II,casa,venda,3550.0,2666.5,4433.0,23,,janeiro/2027
+São José do Rio Preto,Parque das Aroeiras,casa,venda,2648.3,2335.7,3000.0,20,,janeiro/2027
+São José do Rio Preto,Parque das Aroeiras II,casa,venda,3000.0,2375.0,3504.0,20,,janeiro/2027
+São José do Rio Preto,Parque das Flores II,casa,venda,2888.9,2510.6,3416.7,11,,janeiro/2027
+São José do Rio Preto,Parque das Perdizes,casa,venda,3750.0,3362.1,3783.8,5,,janeiro/2027
+São José do Rio Preto,Parque do Sol,casa,venda,2617.4,1876.1,3419.7,6,,janeiro/2027
+São José do Rio Preto,Parque Estoril,casa,venda,2692.3,1925.9,3589.7,13,,janeiro/2027
+São José do Rio Preto,Parque Industrial,casa,venda,2739.7,2261.4,3683.8,91,8.15,janeiro/2027
+São José do Rio Preto,Parque Industrial,casa,aluguel,18.6,15.1,27.0,43,8.15,janeiro/2027
+São José do Rio Preto,Parque Industrial Campo Verde,casa,venda,5163.0,4666.7,6770.8,5,,janeiro/2027
+São José do Rio Preto,Parque Jaguaré,casa,venda,2000.0,1625.8,2551.6,23,,janeiro/2027
+São José do Rio Preto,Parque Juriti,casa,venda,2333.3,2034.3,3099.2,7,,janeiro/2027
+São José do Rio Preto,Parque Lombardia,casa,venda,5595.3,5156.8,7275.3,8,,janeiro/2027
+São José do Rio Preto,Parque Quinta das Paineiras,casa,venda,3026.7,2360.7,3500.0,14,6.94,janeiro/2027
+São José do Rio Preto,Parque Quinta das Paineiras,casa,aluguel,17.5,16.5,19.4,6,6.94,janeiro/2027
+São José do Rio Preto,Parque Residencial Atlântica,casa,venda,2954.5,2755.7,3176.5,9,,janeiro/2027
+São José do Rio Preto,Parque Residencial Buona Vita,casa,venda,6474.8,5937.5,7571.4,65,,janeiro/2027
+São José do Rio Preto,Parque Residencial Cambuí,casa,venda,3014.0,2511.5,3445.5,6,,janeiro/2027
+São José do Rio Preto,Parque Residencial Comendador Mançor Daud,casa,venda,3333.3,2710.0,3954.8,61,6.41,janeiro/2027
+São José do Rio Preto,Parque Residencial Comendador Mançor Daud,casa,aluguel,17.8,14.5,20.6,12,6.41,janeiro/2027
+São José do Rio Preto,Parque Residencial Cristo Rei,casa,venda,2000.0,1500.0,2430.6,9,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Fraternidade,casa,venda,3000.0,2215.6,4020.5,18,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Fraternidade 2,casa,venda,1545.0,1122.5,2100.0,11,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Lealdade,casa,venda,1800.0,1428.6,2857.1,5,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Solidariedade,casa,venda,2400.0,1428.6,3098.6,5,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha,casa,venda,7400.0,5750.8,9280.1,185,5.51,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha,casa,aluguel,34.0,22.9,42.6,21,5.51,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha I,casa,venda,8157.3,6672.3,11239.9,42,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha II,casa,venda,5671.7,5272.3,6616.9,16,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha III,casa,venda,6512.6,5454.5,7800.0,49,4.74,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha III,casa,aluguel,25.7,20.5,31.7,6,4.74,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha IV,casa,venda,6666.7,6078.9,7567.1,62,4.81,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha IV,casa,aluguel,26.7,24.2,31.9,7,4.81,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha V,casa,venda,8302.4,7273.4,9837.7,76,6.08,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha V,casa,aluguel,42.1,29.0,48.4,15,6.08,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha VI,casa,venda,8681.0,7438.5,9991.7,90,5.24,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha VI,casa,aluguel,37.9,34.1,42.8,15,5.24,janeiro/2027
+São José do Rio Preto,Parque Residencial Dignidade,casa,venda,1450.0,1128.4,2366.9,18,,janeiro/2027
+São José do Rio Preto,Parque Residencial Dom Lafaiete Libânio,casa,venda,2347.2,1564.9,2843.0,24,,janeiro/2027
+São José do Rio Preto,Parque Residencial Dom Lafayete Libanio,casa,venda,2032.2,1881.2,3062.7,10,,janeiro/2027
+São José do Rio Preto,Parque Residencial J. Macedo,casa,venda,3856.3,3036.0,4631.5,36,,janeiro/2027
+São José do Rio Preto,Parque Residencial Lauriano Tebar,casa,venda,2606.1,2166.7,3070.3,9,,janeiro/2027
+São José do Rio Preto,Parque Residencial Lauriano Tebar II,casa,venda,3600.0,2804.2,4084.2,11,,janeiro/2027
+São José do Rio Preto,Parque Residencial Maria Zorita,casa,venda,2666.7,2315.7,2717.7,7,,janeiro/2027
+São José do Rio Preto,Parque Residencial Nature I,casa,venda,5211.4,4656.4,5887.5,34,,janeiro/2027
+São José do Rio Preto,Parque Residencial Romano Calil,casa,venda,2734.0,2237.6,3166.5,18,7.33,janeiro/2027
+São José do Rio Preto,Parque Residencial Romano Calil,casa,aluguel,16.7,15.0,19.0,7,7.33,janeiro/2027
+São José do Rio Preto,Parque Residencial Universo,casa,venda,2500.0,2265.6,3080.1,18,,janeiro/2027
+São José do Rio Preto,Parque São Miguel,casa,venda,3802.0,3223.2,4389.5,26,5.97,janeiro/2027
+São José do Rio Preto,Parque São Miguel,casa,aluguel,18.9,18.2,28.3,8,5.97,janeiro/2027
+São José do Rio Preto,Parque Vila Nobre,casa,venda,3941.7,3559.3,4571.4,25,,janeiro/2027
+São José do Rio Preto,Pinheiros,casa,venda,4910.7,4411.8,5092.6,5,,janeiro/2027
+São José do Rio Preto,Quinta do Golfe II Jardins,casa,venda,14137.6,12804.9,15050.0,8,,janeiro/2027
+São José do Rio Preto,Quinta do Golfe Jardins,casa,venda,14516.1,11813.3,15667.5,19,,janeiro/2027
+São José do Rio Preto,Quinta do Lago,casa,venda,7590.9,6712.5,8306.2,36,,janeiro/2027
+São José do Rio Preto,Quinta do Lago - Lac Léman,casa,venda,8470.6,6575.0,8914.3,24,,janeiro/2027
+São José do Rio Preto,Quinta do Lago Blue Lagoon,casa,venda,7787.3,5562.5,8490.4,10,,janeiro/2027
+São José do Rio Preto,Quinta do Lago I - Blue Lagoon,casa,venda,7913.0,7119.6,8818.3,16,,janeiro/2027
+São José do Rio Preto,Quinta do Lago II,casa,venda,8277.8,8123.7,8982.5,7,,janeiro/2027
+São José do Rio Preto,Quinta do Lago II - Lac Leman,casa,venda,9148.1,8603.2,9476.6,34,,janeiro/2027
+São José do Rio Preto,Quinta do Lago Residence,casa,venda,6944.4,5818.2,8239.7,49,,janeiro/2027
+São José do Rio Preto,Recanto do Lago,casa,venda,6753.3,5917.4,7692.3,21,6.02,janeiro/2027
+São José do Rio Preto,Recanto do Lago,casa,aluguel,33.9,32.2,35.7,7,6.02,janeiro/2027
+São José do Rio Preto,Recanto Real,casa,venda,7291.7,6311.6,9140.6,38,3.98,janeiro/2027
+São José do Rio Preto,Recanto Real,casa,aluguel,24.2,20.0,32.9,26,3.98,janeiro/2027
+São José do Rio Preto,Redentora,casa,venda,5675.3,3358.7,8509.6,8,5.77,janeiro/2027
+São José do Rio Preto,Redentora,casa,aluguel,27.3,26.6,60.0,5,5.77,janeiro/2027
+São José do Rio Preto,Residencia Santa Regina,casa,venda,3188.4,2974.7,3691.3,6,,janeiro/2027
+São José do Rio Preto,Residencial Alta Vista,casa,venda,4795.7,3527.6,5796.6,66,,janeiro/2027
+São José do Rio Preto,Residencial Alto das Andorinhas,casa,venda,2538.5,2201.5,3071.4,21,,janeiro/2027
+São José do Rio Preto,Residencial Amazonas,casa,venda,4859.2,4193.9,4982.8,11,,janeiro/2027
+São José do Rio Preto,Residencial Ana Célia,casa,venda,1944.4,1750.0,2134.1,17,,janeiro/2027
+São José do Rio Preto,Residencial Aroeiras II,casa,venda,2761.9,2354.8,4000.0,9,,janeiro/2027
+São José do Rio Preto,Residencial Ary Attab,casa,venda,4075.0,3515.6,4658.3,21,,janeiro/2027
+São José do Rio Preto,Residencial Bom Sucesso,casa,venda,3038.5,2769.2,3753.7,6,,janeiro/2027
+São José do Rio Preto,Residencial Caetano,casa,venda,2948.6,2175.0,3389.5,15,,janeiro/2027
+São José do Rio Preto,Residencial Califórnia,casa,venda,3020.8,2325.0,3220.8,8,,janeiro/2027
+São José do Rio Preto,Residencial Cidade Jardim,casa,venda,2808.9,2238.7,3769.5,24,,janeiro/2027
+São José do Rio Preto,Residencial Colina Azul,casa,venda,4595.2,4381.0,4626.9,5,,janeiro/2027
+São José do Rio Preto,Residencial Colorado,casa,venda,2222.2,2193.3,2545.5,5,,janeiro/2027
+São José do Rio Preto,Residencial das Américas,casa,venda,3055.6,2891.7,3485.0,15,,janeiro/2027
+São José do Rio Preto,Residencial Doutor João Tajara,casa,venda,4840.4,4441.8,5226.5,8,,janeiro/2027
+São José do Rio Preto,Residencial Eco Village,casa,venda,9503.5,8774.0,11054.5,22,,janeiro/2027
+São José do Rio Preto,Residencial Eco Village I,casa,venda,9545.5,8105.8,10428.8,27,5.39,janeiro/2027
+São José do Rio Preto,Residencial Eco Village I,casa,aluguel,42.9,30.1,46.2,5,5.39,janeiro/2027
+São José do Rio Preto,Residencial Figueira II,casa,venda,6907.4,5472.5,7920.9,34,,janeiro/2027
+São José do Rio Preto,Residencial Flórida Park,casa,venda,3330.5,2104.9,3465.0,6,,janeiro/2027
+São José do Rio Preto,Residencial Gabriela,casa,venda,2605.5,2303.1,3041.7,16,,janeiro/2027
+São José do Rio Preto,Residencial Gaivota I,casa,venda,6515.2,5673.6,7316.7,91,5.91,janeiro/2027
+São José do Rio Preto,Residencial Gaivota I,casa,aluguel,32.1,25.2,35.0,17,5.91,janeiro/2027
+São José do Rio Preto,Residencial Gaivota II,casa,venda,7761.6,6760.3,9193.8,48,,janeiro/2027
+São José do Rio Preto,Residencial Green Valley,casa,venda,7029.2,6505.0,8406.4,6,,janeiro/2027
+São José do Rio Preto,Residencial Gumercindo de Seta,casa,venda,2046.2,990.0,4772.7,8,,janeiro/2027
+São José do Rio Preto,Residencial Jardim Antonieta,casa,venda,2391.3,2089.6,3333.3,21,,janeiro/2027
+São José do Rio Preto,Residencial Jardim Vista Bela,casa,venda,4302.3,3250.0,4500.0,9,,janeiro/2027
+São José do Rio Preto,Residencial Jardins,casa,venda,7457.6,5660.6,7870.2,12,,janeiro/2027
+São José do Rio Preto,Residencial José Bernardes Coelho,casa,venda,2811.2,2539.5,4969.2,8,,janeiro/2027
+São José do Rio Preto,Residencial Luzia Polotto,casa,venda,1500.0,1371.2,2592.9,7,,janeiro/2027
+São José do Rio Preto,Residencial Macedo Teles I,casa,venda,2517.9,1741.9,2922.8,20,,janeiro/2027
+São José do Rio Preto,Residencial Machado I,casa,venda,2936.9,2228.6,3208.3,25,,janeiro/2027
+São José do Rio Preto,Residencial Mais Viver,casa,venda,2561.0,2268.4,3744.0,7,,janeiro/2027
+São José do Rio Preto,Residencial Marcia,casa,venda,6640.7,5613.5,8366.9,20,5.17,janeiro/2027
+São José do Rio Preto,Residencial Marcia,casa,aluguel,28.6,22.7,33.6,9,5.17,janeiro/2027
+São José do Rio Preto,Residencial Maria Clara 2,casa,venda,1112.5,1018.8,4222.0,12,,janeiro/2027
+São José do Rio Preto,Residencial Maria Júlia,casa,venda,6970.9,5603.3,7940.9,115,,janeiro/2027
+São José do Rio Preto,Residencial Maza,casa,venda,5111.1,3722.9,5720.5,31,,janeiro/2027
+São José do Rio Preto,Residencial Mirante,casa,venda,2913.6,2385.7,3325.4,10,,janeiro/2027
+São José do Rio Preto,Residencial Monte Verde,casa,venda,2281.2,1650.0,2788.1,8,,janeiro/2027
+São José do Rio Preto,Residencial Monterey,casa,venda,3084.4,2900.0,3250.0,8,,janeiro/2027
+São José do Rio Preto,Residencial Morada do Sol,casa,venda,2800.0,2000.0,3978.5,29,,janeiro/2027
+São José do Rio Preto,Residencial Nato Vetorasso,casa,venda,2916.7,2400.0,3587.3,43,,janeiro/2027
+São José do Rio Preto,Residencial Palestra,casa,venda,3160.3,2525.0,3685.9,42,,janeiro/2027
+São José do Rio Preto,Residencial Quinta da Mata,casa,venda,5315.9,4540.8,5703.1,6,,janeiro/2027
+São José do Rio Preto,Residencial Quinta do Golfe,casa,venda,12500.0,10128.0,14569.2,71,,janeiro/2027
+São José do Rio Preto,Residencial Quinta do Golfe Jardins,casa,venda,12903.2,11474.4,14362.3,15,,janeiro/2027
+São José do Rio Preto,Residencial Santa Ana,casa,venda,2727.3,1876.5,3335.3,11,,janeiro/2027
+São José do Rio Preto,Residencial Santa Cruz,casa,venda,2999.4,2187.5,3605.5,20,,janeiro/2027
+São José do Rio Preto,Residencial Santa Regina,casa,venda,3650.0,2350.0,4771.2,25,,janeiro/2027
+São José do Rio Preto,Residencial São Thomaz,casa,venda,2929.3,2478.8,3500.0,15,,janeiro/2027
+São José do Rio Preto,Residencial São Thomaz II,casa,venda,2890.1,1433.8,4842.0,8,,janeiro/2027
+São José do Rio Preto,Residencial Setsul,casa,venda,6105.3,5580.6,7064.3,11,,janeiro/2027
+São José do Rio Preto,Residencial Setsul II,casa,venda,5408.9,4716.3,6334.2,80,,janeiro/2027
+São José do Rio Preto,Residencial Vila Flora,casa,venda,3438.2,2659.7,4277.8,12,,janeiro/2027
+São José do Rio Preto,Residencial Vila Madalena,casa,venda,4111.1,2916.7,5200.0,17,,janeiro/2027
+São José do Rio Preto,Residencial Village Damha Rio Preto I,casa,venda,5952.4,5557.7,6729.6,11,,janeiro/2027
+São José do Rio Preto,Residencial Village Damha Rio Preto II,casa,venda,6208.3,5202.6,7090.0,31,,janeiro/2027
+São José do Rio Preto,Roseiral,casa,venda,3501.6,2503.4,3991.3,18,5.45,janeiro/2027
+São José do Rio Preto,Roseiral,casa,aluguel,15.9,10.6,18.9,7,5.45,janeiro/2027
+São José do Rio Preto,Santos Dumont,casa,venda,3415.8,2500.0,4516.1,29,7.48,janeiro/2027
+São José do Rio Preto,Santos Dumont,casa,aluguel,21.3,16.8,35.6,18,7.48,janeiro/2027
+São José do Rio Preto,São Deocleciano,casa,venda,1933.3,1925.9,2200.0,5,,janeiro/2027
+São José do Rio Preto,São Francisco,casa,venda,2541.0,1976.7,3537.3,36,,janeiro/2027
+São José do Rio Preto,Sem Bairro,casa,venda,7000.0,6458.3,8277.8,5,,janeiro/2027
+São José do Rio Preto,Sestul II,casa,venda,5583.3,5338.2,5652.2,5,,janeiro/2027
+São José do Rio Preto,Set Valey,casa,venda,4083.3,3700.0,4536.4,5,,janeiro/2027
+São José do Rio Preto,Set Valley I,casa,venda,4916.7,4593.4,5279.8,7,,janeiro/2027
+São José do Rio Preto,Setparque Avenida 2,casa,venda,2993.8,2757.7,4439.4,23,,janeiro/2027
+São José do Rio Preto,Setsul,casa,venda,5333.3,4387.5,6235.2,59,,janeiro/2027
+São José do Rio Preto,Setsul 2,casa,venda,5300.0,3325.0,5428.3,11,,janeiro/2027
+São José do Rio Preto,Setsul II,casa,venda,5236.2,3825.0,6507.7,40,,janeiro/2027
+São José do Rio Preto,Setvaley II,casa,venda,4591.8,3913.7,4865.9,5,,janeiro/2027
+São José do Rio Preto,Setvalley,casa,venda,3953.5,2857.1,4916.7,33,,janeiro/2027
+São José do Rio Preto,Setvalley II,casa,venda,3552.3,2348.9,4444.4,8,,janeiro/2027
+São José do Rio Preto,Setvalley III,casa,venda,4723.9,4049.2,5029.7,12,,janeiro/2027
+São José do Rio Preto,Solo Sagrado,casa,venda,1825.9,1239.3,2303.6,24,,janeiro/2027
+São José do Rio Preto,Solo Sagrado I,casa,venda,1801.1,1398.8,2539.0,22,5.66,janeiro/2027
+São José do Rio Preto,Solo Sagrado I,casa,aluguel,8.5,8.3,18.8,5,5.66,janeiro/2027
+São José do Rio Preto,Terra Nova Garden Village,casa,venda,4454.5,3846.2,4833.3,17,,janeiro/2027
+São José do Rio Preto,Universitário,casa,venda,4427.3,3732.2,5352.7,8,,janeiro/2027
+São José do Rio Preto,Vila Aeroporto,casa,venda,3249.1,2773.4,4374.5,6,7.79,janeiro/2027
+São José do Rio Preto,Vila Aeroporto,casa,aluguel,21.1,17.7,22.3,5,7.79,janeiro/2027
+São José do Rio Preto,Vila Anchieta,casa,venda,2312.8,1755.4,2740.9,62,7.83,janeiro/2027
+São José do Rio Preto,Vila Anchieta,casa,aluguel,15.1,12.1,19.6,22,7.83,janeiro/2027
+São José do Rio Preto,Vila Angélica,casa,venda,2136.2,1785.7,3125.0,25,8.43,janeiro/2027
+São José do Rio Preto,Vila Angélica,casa,aluguel,15.0,13.4,20.1,11,8.43,janeiro/2027
+São José do Rio Preto,Vila Aurora,casa,venda,4476.2,3729.2,5050.6,8,4.93,janeiro/2027
+São José do Rio Preto,Vila Aurora,casa,aluguel,18.4,14.5,21.8,7,4.93,janeiro/2027
+São José do Rio Preto,Vila Boa Esperança,casa,venda,2204.9,1758.3,2644.2,18,8.38,janeiro/2027
+São José do Rio Preto,Vila Boa Esperança,casa,aluguel,15.4,13.8,16.3,8,8.38,janeiro/2027
+São José do Rio Preto,Vila Bom Jesus,casa,venda,2950.0,2017.6,3550.4,19,8.22,janeiro/2027
+São José do Rio Preto,Vila Bom Jesus,casa,aluguel,20.2,16.5,25.0,9,8.22,janeiro/2027
+São José do Rio Preto,Vila Borguese,casa,venda,2925.1,2482.2,3338.0,14,,janeiro/2027
+São José do Rio Preto,Vila Cassini,casa,venda,4375.0,3794.6,5524.8,10,,janeiro/2027
+São José do Rio Preto,Vila Clementina,casa,venda,2778.6,2022.1,3791.2,8,,janeiro/2027
+São José do Rio Preto,Vila Cristina,casa,venda,2272.7,2222.2,2923.1,5,,janeiro/2027
+São José do Rio Preto,Vila Curti,casa,venda,2730.7,2337.2,2957.4,8,8.04,janeiro/2027
+São José do Rio Preto,Vila Curti,casa,aluguel,18.3,17.0,22.3,5,8.04,janeiro/2027
+São José do Rio Preto,Vila Diniz,casa,venda,2710.0,2153.4,3323.8,26,8.55,janeiro/2027
+São José do Rio Preto,Vila Diniz,casa,aluguel,19.3,16.1,20.7,5,8.55,janeiro/2027
+São José do Rio Preto,Vila Elmaz,casa,venda,2193.8,1758.9,2700.7,14,,janeiro/2027
+São José do Rio Preto,Vila Elvira,casa,venda,2863.6,2583.3,3666.7,9,,janeiro/2027
+São José do Rio Preto,Vila Ercília,casa,venda,2619.0,2384.3,3173.4,23,7.93,janeiro/2027
+São José do Rio Preto,Vila Ercília,casa,aluguel,17.3,16.5,20.7,10,7.93,janeiro/2027
+São José do Rio Preto,Vila Esplanada,casa,venda,2499.4,2093.5,3231.0,15,5.33,janeiro/2027
+São José do Rio Preto,Vila Esplanada,casa,aluguel,11.1,10.2,13.0,5,5.33,janeiro/2027
+São José do Rio Preto,Vila Falavina,casa,venda,2147.1,1500.0,2252.2,7,,janeiro/2027
+São José do Rio Preto,Vila Fioresi,casa,aluguel,17.9,15.8,18.2,5,,janeiro/2027
+São José do Rio Preto,Vila Gasbarro,casa,venda,2222.2,1680.0,2750.0,5,,janeiro/2027
+São José do Rio Preto,Vila Goyos,casa,venda,1563.6,1199.6,2965.5,5,,janeiro/2027
+São José do Rio Preto,Vila Ideal,casa,venda,2333.3,1749.2,2742.0,15,,janeiro/2027
+São José do Rio Preto,Vila Imperial,casa,venda,3622.5,2541.0,4603.1,28,5.3,janeiro/2027
+São José do Rio Preto,Vila Imperial,casa,aluguel,16.0,15.1,27.5,10,5.3,janeiro/2027
+São José do Rio Preto,Vila Ipiranga,casa,venda,2368.4,1983.5,2666.7,21,,janeiro/2027
+São José do Rio Preto,Vila Itália,casa,venda,2424.8,2299.7,2617.0,6,,janeiro/2027
+São José do Rio Preto,Vila Maceno,casa,venda,2812.5,2315.1,4000.0,43,7.21,janeiro/2027
+São José do Rio Preto,Vila Maceno,casa,aluguel,16.9,14.8,24.0,20,7.21,janeiro/2027
+São José do Rio Preto,Vila Maria,casa,venda,3678.8,2769.4,3773.9,6,,janeiro/2027
+São José do Rio Preto,Vila Moreira,casa,venda,2695.0,2037.0,3800.0,12,5.57,janeiro/2027
+São José do Rio Preto,Vila Moreira,casa,aluguel,12.5,12.5,17.0,5,5.57,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora Aparecida,casa,venda,2896.6,2783.0,3048.8,9,13.26,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora Aparecida,casa,aluguel,32.0,28.0,43.8,5,13.26,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora da Paz,casa,venda,3375.0,2640.0,4190.5,17,6.22,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora da Paz,casa,aluguel,17.5,16.3,22.1,7,6.22,janeiro/2027
+São José do Rio Preto,Vila Redentora,casa,venda,5000.0,4049.3,7875.0,46,6.72,janeiro/2027
+São José do Rio Preto,Vila Redentora,casa,aluguel,28.0,22.6,39.6,48,6.72,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,casa,venda,2973.3,2447.6,3666.7,57,8.35,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,casa,aluguel,20.7,16.4,25.2,34,8.35,janeiro/2027
+São José do Rio Preto,Vila Santa Isabel,casa,venda,1401.0,1295.5,2173.6,8,,janeiro/2027
+São José do Rio Preto,Vila Santo Antônio,casa,venda,3207.0,2750.0,4431.8,13,6.1,janeiro/2027
+São José do Rio Preto,Vila Santo Antônio,casa,aluguel,16.3,15.0,18.1,9,6.1,janeiro/2027
+São José do Rio Preto,Vila São Jorge,casa,venda,4000.0,3000.0,5000.0,37,,janeiro/2027
+São José do Rio Preto,Vila São José,casa,venda,4266.7,3733.3,4448.4,9,6.38,janeiro/2027
+São José do Rio Preto,Vila São José,casa,aluguel,22.7,18.2,24.7,6,6.38,janeiro/2027
+São José do Rio Preto,Vila São Judas Tadeu,casa,venda,2487.0,1968.6,2961.5,11,,janeiro/2027
+São José do Rio Preto,Vila São Pedro,casa,venda,3459.1,2985.2,5754.9,7,,janeiro/2027
+São José do Rio Preto,Vila Sinibaldi,casa,venda,2722.8,2235.3,3081.1,10,,janeiro/2027
+São José do Rio Preto,Vila Toninho,casa,venda,3250.0,1862.1,5284.6,25,,janeiro/2027
+São José do Rio Preto,Vila Zilda,casa,venda,2622.2,1844.2,3645.3,8,,janeiro/2027
+São José do Rio Preto,Villa Cassini,casa,venda,4479.2,3223.0,5741.9,12,,janeiro/2027
+São José do Rio Preto,Village Damha 3,casa,venda,6953.8,5887.5,7546.6,10,,janeiro/2027
+São José do Rio Preto,Village Damha II,casa,venda,5676.2,5040.9,6657.7,8,,janeiro/2027
+São José do Rio Preto,Village Damha III,casa,venda,5666.7,5555.6,6320.0,5,,janeiro/2027
+São José do Rio Preto,Village Damha Rio Preto I,casa,venda,5681.8,4500.4,6291.2,7,,janeiro/2027
+São José do Rio Preto,Village Damha Rio Preto II,casa,venda,5995.1,5336.4,7031.5,12,,janeiro/2027
+São José do Rio Preto,Village Damha Rio Preto III,casa,venda,7121.4,6034.2,7827.3,66,,janeiro/2027
+São José do Rio Preto,Village Imperial Residence,casa,venda,5493.8,5073.5,6076.9,25,6.73,janeiro/2027
+São José do Rio Preto,Village Imperial Residence,casa,aluguel,30.8,23.5,33.3,5,6.73,janeiro/2027
+São José do Rio Preto,Village La Montagne,casa,venda,7200.0,5944.4,8746.3,15,,janeiro/2027
+São José do Rio Preto,Village Normand,casa,venda,6000.0,5692.3,9107.1,17,,janeiro/2027
+São José do Rio Preto,Village Normandie,casa,venda,9263.6,8966.3,9541.2,12,,janeiro/2027
+São José do Rio Preto,Village Provence,casa,venda,7575.8,5685.6,8787.9,73,,janeiro/2027
+São José do Rio Preto,Village Santa Helena,casa,venda,7500.0,6923.1,7692.3,5,,janeiro/2027
+São José do Rio Preto,Alameda,apartamento,aluguel,59.8,57.9,65.8,7,,janeiro/2027
+São José do Rio Preto,Alto Rio Preto,apartamento,venda,8000.0,6923.1,8833.3,13,6.72,janeiro/2027
+São José do Rio Preto,Alto Rio Preto,apartamento,aluguel,44.8,42.1,52.6,5,6.72,janeiro/2027
+São José do Rio Preto,Anchieta,apartamento,venda,3206.4,3031.7,3760.8,6,,janeiro/2027
+São José do Rio Preto,Boa Vista,apartamento,venda,4402.2,3571.4,5439.7,176,7.39,janeiro/2027
+São José do Rio Preto,Boa Vista,apartamento,aluguel,27.1,18.7,35.2,59,7.39,janeiro/2027
+São José do Rio Preto,Bom Jardim,apartamento,venda,7971.0,6442.3,9403.0,121,5.84,janeiro/2027
+São José do Rio Preto,Bom Jardim,apartamento,aluguel,38.8,33.6,53.2,37,5.84,janeiro/2027
+São José do Rio Preto,Borghese Boulevard,apartamento,venda,5589.1,4900.0,6622.1,6,,janeiro/2027
+São José do Rio Preto,Bosque da Felicidade,apartamento,venda,2812.5,2571.4,3142.9,5,,janeiro/2027
+São José do Rio Preto,Caparroz,apartamento,venda,3977.8,3631.4,4438.8,14,,janeiro/2027
+São José do Rio Preto,Centenário da Emancipação,apartamento,venda,3251.3,3151.7,3728.3,8,,janeiro/2027
+São José do Rio Preto,Centro,apartamento,venda,3409.1,2644.4,4232.4,544,7.04,janeiro/2027
+São José do Rio Preto,Centro,apartamento,aluguel,20.0,14.0,30.9,127,7.04,janeiro/2027
+São José do Rio Preto,Cidade Nova,apartamento,venda,4095.5,3216.9,4916.8,50,6.65,janeiro/2027
+São José do Rio Preto,Cidade Nova,apartamento,aluguel,22.7,20.0,27.1,14,6.65,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional Caic,apartamento,venda,2297.3,1913.6,2398.7,6,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,apartamento,venda,5046.3,3921.3,5989.4,26,7.78,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,apartamento,aluguel,32.7,28.5,38.7,10,7.78,janeiro/2027
+São José do Rio Preto,Duo Jk,apartamento,venda,11206.9,10958.3,11363.6,5,,janeiro/2027
+São José do Rio Preto,Eldorado,apartamento,venda,3007.0,2544.3,4036.9,26,8.18,janeiro/2027
+São José do Rio Preto,Eldorado,apartamento,aluguel,20.5,18.0,22.1,8,8.18,janeiro/2027
+São José do Rio Preto,Estância Matinha,apartamento,venda,7869.7,7241.8,8727.0,18,5.87,janeiro/2027
+São José do Rio Preto,Estância Matinha,apartamento,aluguel,38.5,35.3,41.8,9,5.87,janeiro/2027
+São José do Rio Preto,Estância São João,apartamento,venda,4819.4,3093.8,5395.8,10,,janeiro/2027
+São José do Rio Preto,Fazenda Rio Preto,apartamento,venda,4860.5,4304.1,5407.0,11,,janeiro/2027
+São José do Rio Preto,Fazenda Velha (Zona Rural),apartamento,venda,3125.0,2924.1,3995.5,6,,janeiro/2027
+São José do Rio Preto,Georgina Business Park,apartamento,venda,14824.6,12851.3,16929.8,15,5.88,janeiro/2027
+São José do Rio Preto,Georgina Business Park,apartamento,aluguel,72.7,61.4,78.2,14,5.88,janeiro/2027
+São José do Rio Preto,Georgina Residencial,apartamento,venda,16015.4,13268.0,16717.7,6,5.87,janeiro/2027
+São José do Rio Preto,Georgina Residencial,apartamento,aluguel,78.3,70.6,80.4,8,5.87,janeiro/2027
+São José do Rio Preto,Gonzaga de Campos,apartamento,venda,5793.4,5586.6,6500.0,14,,janeiro/2027
+São José do Rio Preto,Green Fields Residence Club,apartamento,venda,8170.3,7668.0,9076.4,6,,janeiro/2027
+São José do Rio Preto,Higienópolis,apartamento,venda,5000.0,3750.0,6920.9,129,8.78,janeiro/2027
+São José do Rio Preto,Higienópolis,apartamento,aluguel,36.6,25.9,44.7,51,8.78,janeiro/2027
+São José do Rio Preto,Iguatemi,apartamento,venda,12939.4,11306.8,14827.6,45,5.89,janeiro/2027
+São José do Rio Preto,Iguatemi,apartamento,aluguel,63.5,55.2,69.7,38,5.89,janeiro/2027
+São José do Rio Preto,Imperial,apartamento,venda,4266.7,3681.2,6592.0,11,,janeiro/2027
+São José do Rio Preto,Integrato Iguatemi,apartamento,venda,11233.9,10916.4,11877.6,10,,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,apartamento,venda,4224.1,3818.2,5479.5,9,10.74,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,apartamento,aluguel,37.8,23.2,70.8,5,10.74,janeiro/2027
+São José do Rio Preto,Jardim Alice,apartamento,venda,5824.9,5051.0,6391.5,11,,janeiro/2027
+São José do Rio Preto,Jardim Alto Rio Preto,apartamento,venda,7631.6,6615.4,8333.3,17,5.55,janeiro/2027
+São José do Rio Preto,Jardim Alto Rio Preto,apartamento,aluguel,35.3,20.6,44.3,6,5.55,janeiro/2027
+São José do Rio Preto,Jardim América,apartamento,venda,3351.3,2925.2,3750.0,10,,janeiro/2027
+São José do Rio Preto,Jardim Americano,apartamento,venda,3333.3,2850.4,3698.1,7,,janeiro/2027
+São José do Rio Preto,Jardim Anice,apartamento,venda,6634.6,6397.5,7056.6,8,,janeiro/2027
+São José do Rio Preto,Jardim Bela Vista,apartamento,venda,3768.9,3311.0,4564.1,34,5.99,janeiro/2027
+São José do Rio Preto,Jardim Bela Vista,apartamento,aluguel,18.8,16.9,19.4,5,5.99,janeiro/2027
+São José do Rio Preto,Jardim Bianco,apartamento,venda,5614.0,5102.0,5957.4,21,6.41,janeiro/2027
+São José do Rio Preto,Jardim Bianco,apartamento,aluguel,30.0,28.7,35.4,12,6.41,janeiro/2027
+São José do Rio Preto,Jardim Bosque das Vivendas,apartamento,venda,6706.3,4727.9,7837.0,56,6.44,janeiro/2027
+São José do Rio Preto,Jardim Bosque das Vivendas,apartamento,aluguel,36.0,29.6,46.0,33,6.44,janeiro/2027
+São José do Rio Preto,Jardim Caparroz,apartamento,venda,3769.2,3360.1,4200.0,17,7.0,janeiro/2027
+São José do Rio Preto,Jardim Caparroz,apartamento,aluguel,22.0,20.5,26.0,6,7.0,janeiro/2027
+São José do Rio Preto,Jardim Conceição,apartamento,venda,3453.6,2694.2,4691.5,38,9.56,janeiro/2027
+São José do Rio Preto,Jardim Conceição,apartamento,aluguel,27.5,12.8,33.0,11,9.56,janeiro/2027
+São José do Rio Preto,Jardim Congonhas,apartamento,venda,2450.0,1967.9,3189.0,10,7.59,janeiro/2027
+São José do Rio Preto,Jardim Congonhas,apartamento,aluguel,15.5,14.6,16.7,5,7.59,janeiro/2027
+São José do Rio Preto,Jardim do Lago,apartamento,venda,4000.0,3846.2,4307.7,5,,janeiro/2027
+São José do Rio Preto,Jardim Europa,apartamento,venda,3761.0,3505.0,4416.9,16,,janeiro/2027
+São José do Rio Preto,Jardim Francisco Fernandes,apartamento,venda,6847.8,6012.5,7497.5,19,5.22,janeiro/2027
+São José do Rio Preto,Jardim Francisco Fernandes,apartamento,aluguel,29.8,25.7,31.5,7,5.22,janeiro/2027
+São José do Rio Preto,Jardim Fuscaldo,apartamento,venda,7200.0,4923.1,8115.7,13,,janeiro/2027
+São José do Rio Preto,Jardim Herculano,apartamento,venda,2875.0,2555.6,3142.9,5,,janeiro/2027
+São José do Rio Preto,Jardim Itapema,apartamento,venda,4023.3,3408.5,4932.5,11,,janeiro/2027
+São José do Rio Preto,Jardim Jandira,apartamento,venda,3207.5,3003.2,3596.9,11,,janeiro/2027
+São José do Rio Preto,Jardim Manoel Del Arco,apartamento,venda,3043.5,2500.0,3265.3,5,,janeiro/2027
+São José do Rio Preto,Jardim Maracanã,apartamento,venda,8547.0,7669.7,10312.0,63,5.85,janeiro/2027
+São José do Rio Preto,Jardim Maracanã,apartamento,aluguel,41.7,36.9,45.9,30,5.85,janeiro/2027
+São José do Rio Preto,Jardim Marajó,apartamento,venda,4750.0,3800.0,5700.0,33,7.45,janeiro/2027
+São José do Rio Preto,Jardim Marajó,apartamento,aluguel,29.5,25.0,32.1,14,7.45,janeiro/2027
+São José do Rio Preto,Jardim Moysés Miguel Haddad,apartamento,venda,12692.3,9968.1,14154.6,11,4.86,janeiro/2027
+São José do Rio Preto,Jardim Moysés Miguel Haddad,apartamento,aluguel,51.4,48.9,61.9,5,4.86,janeiro/2027
+São José do Rio Preto,Jardim Nazareth,apartamento,venda,3895.8,3197.1,4186.0,18,8.93,janeiro/2027
+São José do Rio Preto,Jardim Nazareth,apartamento,aluguel,29.0,25.0,31.1,9,8.93,janeiro/2027
+São José do Rio Preto,Jardim Novo Mundo,apartamento,venda,8235.3,6858.6,9341.9,23,5.65,janeiro/2027
+São José do Rio Preto,Jardim Novo Mundo,apartamento,aluguel,38.8,35.2,49.8,8,5.65,janeiro/2027
+São José do Rio Preto,Jardim Nunes,apartamento,venda,3294.6,2881.8,4011.2,24,8.71,janeiro/2027
+São José do Rio Preto,Jardim Nunes,apartamento,aluguel,23.9,20.4,25.0,5,8.71,janeiro/2027
+São José do Rio Preto,Jardim Ouro Verde,apartamento,venda,6265.0,3698.3,8603.8,38,8.83,janeiro/2027
+São José do Rio Preto,Jardim Ouro Verde,apartamento,aluguel,46.1,35.2,58.6,12,8.83,janeiro/2027
+São José do Rio Preto,Jardim Palmeiras,apartamento,venda,12308.0,10999.2,13477.3,8,,janeiro/2027
+São José do Rio Preto,Jardim Panorama,apartamento,venda,4142.2,3198.0,6372.4,64,5.91,janeiro/2027
+São José do Rio Preto,Jardim Panorama,apartamento,aluguel,20.4,16.7,32.1,27,5.91,janeiro/2027
+São José do Rio Preto,Jardim Paulista,apartamento,venda,11874.0,11652.2,12410.8,6,,janeiro/2027
+São José do Rio Preto,Jardim Paulistano,apartamento,venda,12592.6,11019.5,15000.0,77,6.36,janeiro/2027
+São José do Rio Preto,Jardim Paulistano,apartamento,aluguel,66.7,56.5,76.5,63,6.36,janeiro/2027
+São José do Rio Preto,Jardim Planalto,apartamento,venda,4200.0,3524.4,5623.1,43,6.11,janeiro/2027
+São José do Rio Preto,Jardim Planalto,apartamento,aluguel,21.4,20.0,31.2,9,6.11,janeiro/2027
+São José do Rio Preto,Jardim Primavera,apartamento,venda,5783.4,2682.5,8077.7,8,5.75,janeiro/2027
+São José do Rio Preto,Jardim Primavera,apartamento,aluguel,27.7,26.3,30.4,7,5.75,janeiro/2027
+São José do Rio Preto,Jardim Redentor,apartamento,venda,7379.2,5542.0,11569.8,30,8.85,janeiro/2027
+São José do Rio Preto,Jardim Redentor,apartamento,aluguel,54.4,29.8,71.6,22,8.85,janeiro/2027
+São José do Rio Preto,Jardim Residencial Vetorasso,apartamento,venda,3367.1,2755.9,4000.0,32,,janeiro/2027
+São José do Rio Preto,Jardim Santa Catarina,apartamento,venda,6051.0,5399.1,7350.8,11,,janeiro/2027
+São José do Rio Preto,Jardim Santa Lúcia,apartamento,venda,3000.0,2642.9,3434.8,37,7.2,janeiro/2027
+São José do Rio Preto,Jardim Santa Lúcia,apartamento,aluguel,18.0,14.3,27.3,7,7.2,janeiro/2027
+São José do Rio Preto,Jardim Santa Maria,apartamento,venda,7200.0,5723.2,8026.9,7,,janeiro/2027
+São José do Rio Preto,Jardim Santa Rosa I,apartamento,venda,4790.0,4245.6,6216.7,12,10.3,janeiro/2027
+São José do Rio Preto,Jardim Santa Rosa I,apartamento,aluguel,41.1,33.6,48.5,6,10.3,janeiro/2027
+São José do Rio Preto,Jardim Santa Rosa II,apartamento,venda,3383.0,3075.7,3777.8,7,,janeiro/2027
+São José do Rio Preto,Jardim São Marco,apartamento,venda,7017.8,6092.8,8053.9,24,5.54,janeiro/2027
+São José do Rio Preto,Jardim São Marco,apartamento,aluguel,32.4,29.0,38.8,7,5.54,janeiro/2027
+São José do Rio Preto,Jardim Seyon,apartamento,venda,3809.5,2784.5,4458.3,15,6.3,janeiro/2027
+São José do Rio Preto,Jardim Seyon,apartamento,aluguel,20.0,18.2,24.2,7,6.3,janeiro/2027
+São José do Rio Preto,Jardim Simões,apartamento,venda,4228.3,3082.0,5038.8,14,5.68,janeiro/2027
+São José do Rio Preto,Jardim Simões,apartamento,aluguel,20.0,18.1,25.4,8,5.68,janeiro/2027
+São José do Rio Preto,Jardim Sônia,apartamento,venda,4672.0,4166.7,4919.4,6,,janeiro/2027
+São José do Rio Preto,Jardim Tarraf,apartamento,venda,10057.5,5277.8,13157.9,13,7.96,janeiro/2027
+São José do Rio Preto,Jardim Tarraf,apartamento,aluguel,66.7,59.7,75.1,7,7.96,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,apartamento,venda,9901.8,7785.8,11518.7,108,6.06,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,apartamento,aluguel,50.0,42.4,57.6,85,6.06,janeiro/2027
+São José do Rio Preto,Jardim Urano,apartamento,venda,5318.2,3990.5,8999.6,72,6.39,janeiro/2027
+São José do Rio Preto,Jardim Urano,apartamento,aluguel,28.3,24.9,45.7,23,6.39,janeiro/2027
+São José do Rio Preto,Jardim Vale do Sol,apartamento,venda,2566.4,2265.9,3107.1,8,,janeiro/2027
+São José do Rio Preto,Jardim Vetorazzo,apartamento,venda,3246.8,2983.3,3631.0,8,,janeiro/2027
+São José do Rio Preto,Jardim Vieira,apartamento,venda,3061.2,2834.7,3462.3,7,7.13,janeiro/2027
+São José do Rio Preto,Jardim Vieira,apartamento,aluguel,18.2,17.1,21.4,5,7.13,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,apartamento,venda,6358.3,5079.5,8058.2,70,8.7,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,apartamento,aluguel,46.1,35.6,51.5,16,8.7,janeiro/2027
+São José do Rio Preto,Jardim Walkíria,apartamento,venda,6181.8,4704.8,9638.4,86,9.78,janeiro/2027
+São José do Rio Preto,Jardim Walkíria,apartamento,aluguel,50.4,33.7,63.2,34,9.78,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,apartamento,venda,4800.0,4000.0,6532.5,59,7.85,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,apartamento,aluguel,31.4,23.5,40.4,32,7.85,janeiro/2027
+São José do Rio Preto,Jardins Rio Preto,apartamento,venda,3966.7,3301.8,4444.4,19,8.32,janeiro/2027
+São José do Rio Preto,Jardins Rio Preto,apartamento,aluguel,27.5,25.6,30.9,6,8.32,janeiro/2027
+São José do Rio Preto,Loteamento Abílio Jorge Cury,apartamento,venda,5444.4,5182.1,5944.4,15,6.66,janeiro/2027
+São José do Rio Preto,Loteamento Abílio Jorge Cury,apartamento,aluguel,30.2,28.4,35.0,10,6.66,janeiro/2027
+São José do Rio Preto,Loteamento Clube V,apartamento,venda,4317.8,3468.4,5096.2,38,8.34,janeiro/2027
+São José do Rio Preto,Loteamento Clube V,apartamento,aluguel,30.0,23.6,33.0,13,8.34,janeiro/2027
+São José do Rio Preto,Loteamento Porto Seguro,apartamento,venda,3235.3,2882.5,3615.7,7,,janeiro/2027
+São José do Rio Preto,Loteamento Residencial Maria Adélia,apartamento,venda,3974.5,2507.9,4616.3,12,,janeiro/2027
+São José do Rio Preto,Madison Residence,apartamento,venda,9115.4,8823.5,10000.0,5,,janeiro/2027
+São José do Rio Preto,Meet,apartamento,venda,10512.8,9925.9,11111.1,5,,janeiro/2027
+São José do Rio Preto,Murano,apartamento,venda,13172.8,12059.1,13724.4,7,5.55,janeiro/2027
+São José do Rio Preto,Murano,apartamento,aluguel,60.9,52.1,62.3,5,5.55,janeiro/2027
+São José do Rio Preto,Nau Vivendas,apartamento,aluguel,42.6,41.3,43.1,5,,janeiro/2027
+São José do Rio Preto,Nova Redentora,apartamento,venda,6757.8,5604.7,11510.5,32,5.11,janeiro/2027
+São José do Rio Preto,Nova Redentora,apartamento,aluguel,28.8,24.4,45.9,19,5.11,janeiro/2027
+São José do Rio Preto,Ouro Verde,apartamento,venda,3046.4,2891.2,4989.0,6,,janeiro/2027
+São José do Rio Preto,Parque das Amoras II,apartamento,venda,4643.8,4094.0,5261.6,18,5.17,janeiro/2027
+São José do Rio Preto,Parque das Amoras II,apartamento,aluguel,20.0,19.6,24.4,5,5.17,janeiro/2027
+São José do Rio Preto,Parque das Flores II,apartamento,venda,3960.1,3361.1,4688.4,26,,janeiro/2027
+São José do Rio Preto,Parque Estoril,apartamento,venda,4660.2,3413.2,5600.0,51,6.13,janeiro/2027
+São José do Rio Preto,Parque Estoril,apartamento,aluguel,23.8,17.9,31.0,17,6.13,janeiro/2027
+São José do Rio Preto,Parque Industrial,apartamento,venda,3446.5,2797.1,4546.7,80,8.98,janeiro/2027
+São José do Rio Preto,Parque Industrial,apartamento,aluguel,25.8,19.6,29.7,16,8.98,janeiro/2027
+São José do Rio Preto,Parque Quinta das Paineiras,apartamento,venda,7462.7,5692.3,9259.3,25,6.43,janeiro/2027
+São José do Rio Preto,Parque Quinta das Paineiras,apartamento,aluguel,40.0,35.9,43.6,9,6.43,janeiro/2027
+São José do Rio Preto,Parque Residencial Comendador Mançor Daud,apartamento,venda,7343.8,6383.0,7973.0,17,5.31,janeiro/2027
+São José do Rio Preto,Parque Residencial Comendador Mançor Daud,apartamento,aluguel,32.5,30.8,34.9,5,5.31,janeiro/2027
+São José do Rio Preto,Parque Residencial Joaquim Nabuco,apartamento,venda,2925.5,2800.0,3324.5,5,,janeiro/2027
+São José do Rio Preto,Parque Residencial Lauriano Tebar,apartamento,venda,3074.2,2685.3,3557.2,22,6.17,janeiro/2027
+São José do Rio Preto,Parque Residencial Lauriano Tebar,apartamento,aluguel,15.8,12.0,20.8,6,6.17,janeiro/2027
+São José do Rio Preto,Parque Rio das Vertentes,apartamento,venda,5555.6,5250.0,6250.0,5,,janeiro/2027
+São José do Rio Preto,Parque São Miguel,apartamento,venda,2983.0,2497.1,5554.0,6,,janeiro/2027
+São José do Rio Preto,Parque Vila Nobre,apartamento,venda,4302.9,4190.4,4587.2,6,,janeiro/2027
+São José do Rio Preto,Pinheiros,apartamento,venda,7368.4,5579.5,9363.9,63,6.56,janeiro/2027
+São José do Rio Preto,Pinheiros,apartamento,aluguel,40.3,33.0,56.6,34,6.56,janeiro/2027
+São José do Rio Preto,Pinheiros Condominium Club,apartamento,venda,7207.8,6555.3,7548.1,8,5.46,janeiro/2027
+São José do Rio Preto,Pinheiros Condominium Club,apartamento,aluguel,32.8,30.1,36.9,9,5.46,janeiro/2027
+São José do Rio Preto,Praças Golfe,apartamento,venda,6185.3,5614.0,6789.1,12,5.61,janeiro/2027
+São José do Rio Preto,Praças Golfe,apartamento,aluguel,28.9,27.1,30.8,5,5.61,janeiro/2027
+São José do Rio Preto,Quintessa,apartamento,venda,10853.5,10519.3,11990.7,6,,janeiro/2027
+São José do Rio Preto,Redentora,apartamento,venda,3866.0,2861.8,5561.3,31,8.13,janeiro/2027
+São José do Rio Preto,Redentora,apartamento,aluguel,26.2,20.8,33.7,10,8.13,janeiro/2027
+São José do Rio Preto,Reserva da Mata,apartamento,venda,11707.4,10542.7,13070.9,23,6.25,janeiro/2027
+São José do Rio Preto,Reserva da Mata,apartamento,aluguel,61.0,55.2,63.3,8,6.25,janeiro/2027
+São José do Rio Preto,Residencial Ana Célia,apartamento,venda,3202.9,2881.5,4011.9,26,7.64,janeiro/2027
+São José do Rio Preto,Residencial Ana Célia,apartamento,aluguel,20.4,18.4,25.8,8,7.64,janeiro/2027
+São José do Rio Preto,Residencial Caetano,apartamento,venda,3850.0,3725.0,4125.0,6,,janeiro/2027
+São José do Rio Preto,Residencial Cidade Jardim,apartamento,venda,5780.0,3972.2,6525.0,16,5.81,janeiro/2027
+São José do Rio Preto,Residencial Cidade Jardim,apartamento,aluguel,28.0,27.1,36.0,9,5.81,janeiro/2027
+São José do Rio Preto,Residencial Eco Village I,apartamento,aluguel,64.7,55.4,73.8,11,,janeiro/2027
+São José do Rio Preto,Residencial Macedo Teles I,apartamento,venda,3475.5,2914.8,4000.0,36,,janeiro/2027
+São José do Rio Preto,Residencial Palestra,apartamento,venda,4145.5,4021.3,4285.7,5,,janeiro/2027
+São José do Rio Preto,Residencial Rio das Flores,apartamento,venda,3121.5,2721.4,3544.9,18,,janeiro/2027
+São José do Rio Preto,Residencial Santa Filomena,apartamento,venda,4522.2,4031.2,5448.6,24,7.85,janeiro/2027
+São José do Rio Preto,Residencial Santa Filomena,apartamento,aluguel,29.6,27.1,32.5,8,7.85,janeiro/2027
+São José do Rio Preto,Rios d'Italia,apartamento,venda,4400.0,3938.8,5323.4,19,,janeiro/2027
+São José do Rio Preto,Rios de Spagna,apartamento,venda,3931.5,3316.3,4801.4,28,6.84,janeiro/2027
+São José do Rio Preto,Rios de Spagna,apartamento,aluguel,22.4,21.9,24.8,6,6.84,janeiro/2027
+São José do Rio Preto,Rios Di Itália,apartamento,venda,4166.7,3612.6,4970.6,59,7.78,janeiro/2027
+São José do Rio Preto,Rios Di Itália,apartamento,aluguel,27.0,20.2,33.3,29,7.78,janeiro/2027
+São José do Rio Preto,Santos Dumont,apartamento,venda,6227.2,4859.3,7634.3,26,6.26,janeiro/2027
+São José do Rio Preto,Santos Dumont,apartamento,aluguel,32.5,21.3,41.3,22,6.26,janeiro/2027
+São José do Rio Preto,São Francisco,apartamento,venda,5087.5,4431.2,5681.7,18,6.23,janeiro/2027
+São José do Rio Preto,São Francisco,apartamento,aluguel,26.4,19.1,36.2,8,6.23,janeiro/2027
+São José do Rio Preto,São Manoel,apartamento,venda,3229.2,2633.3,4153.8,13,,janeiro/2027
+São José do Rio Preto,Sense,apartamento,venda,9194.7,8453.2,9589.0,7,,janeiro/2027
+São José do Rio Preto,Setparque Avenida 2,apartamento,venda,4051.3,4000.0,4772.7,5,,janeiro/2027
+São José do Rio Preto,Sinibaldi,apartamento,venda,5326.4,5162.4,5855.8,6,,janeiro/2027
+São José do Rio Preto,Time,apartamento,aluguel,50.7,49.5,60.2,7,,janeiro/2027
+São José do Rio Preto,Universitário,apartamento,venda,7753.7,6211.4,8842.9,18,6.02,janeiro/2027
+São José do Rio Preto,Universitário,apartamento,aluguel,38.9,32.6,42.5,16,6.02,janeiro/2027
+São José do Rio Preto,Vila Aeroporto,apartamento,venda,3793.1,2962.0,5000.0,5,,janeiro/2027
+São José do Rio Preto,Vila Anchieta,apartamento,venda,3237.3,2831.5,3806.9,26,5.19,janeiro/2027
+São José do Rio Preto,Vila Anchieta,apartamento,aluguel,14.0,11.5,17.8,6,5.19,janeiro/2027
+São José do Rio Preto,Vila Angélica,apartamento,venda,3473.7,2833.3,4615.4,41,6.63,janeiro/2027
+São José do Rio Preto,Vila Angélica,apartamento,aluguel,19.2,17.5,22.8,8,6.63,janeiro/2027
+São José do Rio Preto,Vila Bancário,apartamento,venda,3079.7,3043.5,3093.5,5,,janeiro/2027
+São José do Rio Preto,Vila Boa Esperança,apartamento,venda,4144.7,3111.1,5000.0,21,7.85,janeiro/2027
+São José do Rio Preto,Vila Boa Esperança,apartamento,aluguel,27.1,20.9,28.0,7,7.85,janeiro/2027
+São José do Rio Preto,Vila Bom Jesus,apartamento,venda,2456.1,2042.7,2936.4,11,,janeiro/2027
+São José do Rio Preto,Vila Cristina,apartamento,venda,3600.0,3090.9,3980.0,9,,janeiro/2027
+São José do Rio Preto,Vila Curti,apartamento,venda,7016.6,5641.3,7307.6,8,,janeiro/2027
+São José do Rio Preto,Vila Diniz,apartamento,venda,3454.5,3000.0,3840.6,17,,janeiro/2027
+São José do Rio Preto,Vila Elmaz,apartamento,venda,4099.4,3255.4,4645.8,10,,janeiro/2027
+São José do Rio Preto,Vila Elvira,apartamento,venda,6226.4,5204.1,7052.6,5,,janeiro/2027
+São José do Rio Preto,Vila Ercília,apartamento,venda,5357.1,3858.6,6076.9,23,6.2,janeiro/2027
+São José do Rio Preto,Vila Ercília,apartamento,aluguel,27.7,26.7,29.4,5,6.2,janeiro/2027
+São José do Rio Preto,Vila Ideal,apartamento,venda,3149.8,2772.2,3816.5,31,,janeiro/2027
+São José do Rio Preto,Vila Imperial,apartamento,venda,4176.3,3333.3,5272.7,193,6.55,janeiro/2027
+São José do Rio Preto,Vila Imperial,apartamento,aluguel,22.8,18.1,36.3,86,6.55,janeiro/2027
+São José do Rio Preto,Vila Itália,apartamento,venda,4000.0,3384.9,4523.8,58,5.64,janeiro/2027
+São José do Rio Preto,Vila Itália,apartamento,aluguel,18.8,15.5,24.0,15,5.64,janeiro/2027
+São José do Rio Preto,Vila Maceno,apartamento,venda,3967.2,2789.7,4949.3,46,6.41,janeiro/2027
+São José do Rio Preto,Vila Maceno,apartamento,aluguel,21.2,14.0,23.6,8,6.41,janeiro/2027
+São José do Rio Preto,Vila Moreira,apartamento,venda,4000.0,3714.3,4102.6,9,,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora da Paz,apartamento,venda,4150.0,3279.2,5388.5,7,,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora de Fátima,apartamento,venda,5080.6,3972.2,5739.1,28,5.24,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora de Fátima,apartamento,aluguel,22.2,19.3,26.9,6,5.24,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora do Bonfim,apartamento,venda,7868.9,5927.4,9675.9,59,6.79,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora do Bonfim,apartamento,aluguel,44.5,34.6,56.2,16,6.79,janeiro/2027
+São José do Rio Preto,Vila Nosso Senhor do Bom Fim,apartamento,venda,9046.4,8256.4,10154.3,10,,janeiro/2027
+São José do Rio Preto,Vila Redentora,apartamento,venda,5000.0,3708.8,7189.7,163,10.1,janeiro/2027
+São José do Rio Preto,Vila Redentora,apartamento,aluguel,42.1,31.0,47.9,58,10.1,janeiro/2027
+São José do Rio Preto,Vila Santa Cândida,apartamento,venda,4042.9,3266.8,5285.3,14,5.79,janeiro/2027
+São José do Rio Preto,Vila Santa Cândida,apartamento,aluguel,19.5,18.0,26.7,8,5.79,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,apartamento,venda,5096.5,3224.3,7875.0,18,,janeiro/2027
+São José do Rio Preto,Vila São Jorge,apartamento,venda,4163.0,3566.7,4679.5,10,6.4,janeiro/2027
+São José do Rio Preto,Vila São Jorge,apartamento,aluguel,22.2,18.8,26.4,6,6.4,janeiro/2027
+São José do Rio Preto,Vila São José,apartamento,venda,10028.2,5722.2,10766.6,20,5.85,janeiro/2027
+São José do Rio Preto,Vila São José,apartamento,aluguel,48.9,37.8,71.4,5,5.85,janeiro/2027
+São José do Rio Preto,Vila São Judas Tadeu,apartamento,venda,4166.7,3766.2,6000.0,25,11.52,janeiro/2027
+São José do Rio Preto,Vila São Judas Tadeu,apartamento,aluguel,40.0,25.7,46.4,12,11.52,janeiro/2027
+São José do Rio Preto,Vila São Manoel,apartamento,venda,3357.1,2897.7,3851.6,31,8.22,janeiro/2027
+São José do Rio Preto,Vila São Manoel,apartamento,aluguel,23.0,20.5,41.4,7,8.22,janeiro/2027
+São José do Rio Preto,Vila São Pedro,apartamento,venda,5690.3,3996.4,8150.0,8,13.07,janeiro/2027
+São José do Rio Preto,Vila São Pedro,apartamento,aluguel,62.0,31.0,71.5,10,13.07,janeiro/2027
+São José do Rio Preto,Vila Sinibaldi,apartamento,venda,8387.1,6831.0,10403.4,79,6.17,janeiro/2027
+São José do Rio Preto,Vila Sinibaldi,apartamento,aluguel,43.1,31.0,53.5,35,6.17,janeiro/2027
+São José do Rio Preto,Vila Toninho,apartamento,venda,3369.9,2709.8,3952.1,24,8.51,janeiro/2027
+São José do Rio Preto,Vila Toninho,apartamento,aluguel,23.9,21.5,27.7,12,8.51,janeiro/2027
+São José do Rio Preto,Vila Zilda,apartamento,venda,3764.9,3734.4,4120.4,6,,janeiro/2027
+São José do Rio Preto,Ascolo Martin,terreno,venda,1203.7,1100.0,1350.0,9,,janeiro/2027
+São José do Rio Preto,Bela Vista,terreno,venda,550.0,462.5,693.2,7,,janeiro/2027
+São José do Rio Preto,Boa Vista,terreno,venda,1176.2,897.8,1421.4,34,,janeiro/2027
+São José do Rio Preto,Botanic Residence,terreno,venda,1358.8,1290.5,1462.6,19,,janeiro/2027
+São José do Rio Preto,Brejo Alegre,terreno,venda,505.7,339.7,661.1,6,,janeiro/2027
+São José do Rio Preto,Buona Vita,terreno,venda,735.0,700.0,772.0,19,,janeiro/2027
+São José do Rio Preto,Centro,terreno,venda,2495.5,1641.9,3090.2,17,,janeiro/2027
+São José do Rio Preto,Centro (Engenheiro Schmitt),terreno,venda,462.5,178.8,610.0,16,,janeiro/2027
+São José do Rio Preto,Centro Empresarial Br-153,terreno,venda,1000.0,916.1,1194.9,7,,janeiro/2027
+São José do Rio Preto,Chácara Bela Vista,terreno,venda,214.7,156.3,454.1,8,,janeiro/2027
+São José do Rio Preto,Chácara Jockey Club (Zona Rural),terreno,venda,587.9,247.9,1139.8,6,,janeiro/2027
+São José do Rio Preto,Chácara Recreativa Residencial Cortina d'Ampezzo,terreno,venda,173.6,159.3,195.4,28,,janeiro/2027
+São José do Rio Preto,Chácara Recreio Parque do Sabiá (Zona Rural),terreno,venda,162.0,150.0,391.4,5,,janeiro/2027
+São José do Rio Preto,Chácaras de Recreio Felicidade (Zona Rural),terreno,venda,633.0,355.0,906.6,8,,janeiro/2027
+São José do Rio Preto,Cidade Nova,terreno,venda,1483.9,1142.9,1500.0,5,,janeiro/2027
+São José do Rio Preto,Colina Azul,terreno,venda,564.9,527.8,596.3,10,,janeiro/2027
+São José do Rio Preto,Complex Eplenun,terreno,venda,1603.8,1500.0,1900.0,24,,janeiro/2027
+São José do Rio Preto,Complexo Eplenum,terreno,venda,1400.0,1306.1,1528.9,29,,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,terreno,venda,1120.1,1050.0,1465.0,7,,janeiro/2027
+São José do Rio Preto,Damha V,terreno,venda,2870.8,2662.2,3000.0,5,,janeiro/2027
+São José do Rio Preto,Distrito Industrial,terreno,venda,1000.0,749.9,1099.4,21,,janeiro/2027
+São José do Rio Preto,Distrito Industrial Doutor Carlos Arnaldo e Silva,terreno,venda,536.2,451.8,603.5,10,,janeiro/2027
+São José do Rio Preto,Eldorado,terreno,venda,653.2,500.0,798.2,27,,janeiro/2027
+São José do Rio Preto,Eparque Leste,terreno,venda,535.7,470.2,630.1,8,,janeiro/2027
+São José do Rio Preto,Eparque Mirage,terreno,venda,2002.2,1564.2,2425.0,16,,janeiro/2027
+São José do Rio Preto,Eparque Rio Preto Leste,terreno,venda,552.4,475.0,781.2,21,,janeiro/2027
+São José do Rio Preto,Eplatz Rio Preto,terreno,venda,480.3,442.5,551.9,15,,janeiro/2027
+São José do Rio Preto,Eplenum,terreno,venda,1422.9,1303.7,1587.5,15,,janeiro/2027
+São José do Rio Preto,Eplenum Tresor,terreno,venda,1480.5,1381.7,1588.4,40,,janeiro/2027
+São José do Rio Preto,Estância Jóckei Club,terreno,venda,245.8,150.0,452.3,31,,janeiro/2027
+São José do Rio Preto,Estância Jockey Clube,terreno,venda,718.7,397.4,800.0,12,,janeiro/2027
+São José do Rio Preto,Estância São Judas Tadeu (Zona Rural),terreno,venda,700.0,177.0,700.0,5,,janeiro/2027
+São José do Rio Preto,Eville Mais Parque Rio Preto,terreno,venda,749.5,717.9,842.5,12,,janeiro/2027
+São José do Rio Preto,Fazenda Palhinha (Zona Rural),terreno,venda,1141.2,1047.8,1373.5,7,,janeiro/2027
+São José do Rio Preto,Fazenda Palmeira (Zona Rural),terreno,venda,870.0,834.1,1006.4,6,,janeiro/2027
+São José do Rio Preto,Gaivota II,terreno,venda,1575.0,1475.0,1700.0,5,,janeiro/2027
+São José do Rio Preto,Ideal Life Ecolazer Residence,terreno,venda,970.9,900.0,1074.4,13,,janeiro/2027
+São José do Rio Preto,Iguatemi,terreno,venda,1477.3,1327.4,1703.7,33,,janeiro/2027
+São José do Rio Preto,Jardim Alice,terreno,venda,948.6,937.5,986.3,9,,janeiro/2027
+São José do Rio Preto,Jardim Alto Alegre,terreno,venda,1845.8,1197.9,2258.1,8,,janeiro/2027
+São José do Rio Preto,Jardim Arroyo,terreno,venda,592.3,481.2,677.9,14,,janeiro/2027
+São José do Rio Preto,Jardim Bianco,terreno,venda,760.9,541.7,833.3,9,,janeiro/2027
+São José do Rio Preto,Jardim Bosque das Vivendas,terreno,venda,1405.6,1231.7,2250.0,5,,janeiro/2027
+São José do Rio Preto,Jardim Caparroz,terreno,venda,1003.8,667.1,1875.0,10,,janeiro/2027
+São José do Rio Preto,Jardim Conceição,terreno,venda,1260.9,1102.1,1505.4,5,,janeiro/2027
+São José do Rio Preto,Jardim das Oliveiras,terreno,venda,847.8,772.6,2000.0,5,,janeiro/2027
+São José do Rio Preto,Jardim do Cedro,terreno,venda,813.7,747.9,862.2,10,,janeiro/2027
+São José do Rio Preto,Jardim dos Buritis,terreno,venda,407.1,385.0,438.1,22,,janeiro/2027
+São José do Rio Preto,Jardim dos Seixas,terreno,venda,2047.5,1928.4,2200.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Fuscaldo,terreno,venda,1074.7,954.5,1675.7,6,,janeiro/2027
+São José do Rio Preto,Jardim João Paulo II,terreno,venda,775.0,445.8,925.0,6,,janeiro/2027
+São José do Rio Preto,Jardim Leste,terreno,venda,523.8,454.5,594.1,17,,janeiro/2027
+São José do Rio Preto,Jardim Maracanã,terreno,venda,2200.0,1886.0,2499.3,15,,janeiro/2027
+São José do Rio Preto,Jardim Marajó,terreno,venda,968.7,813.9,1116.7,23,,janeiro/2027
+São José do Rio Preto,Jardim Moysés Miguel Haddad,terreno,venda,1200.0,1000.0,2187.5,17,,janeiro/2027
+São José do Rio Preto,Jardim Mugnaini,terreno,venda,1178.6,879.4,1540.0,6,,janeiro/2027
+São José do Rio Preto,Jardim Nazareth,terreno,venda,703.4,534.5,851.9,14,,janeiro/2027
+São José do Rio Preto,Jardim Nunes,terreno,venda,621.5,556.2,647.3,8,,janeiro/2027
+São José do Rio Preto,Jardim Paulistano,terreno,venda,1518.5,1320.2,1733.2,22,,janeiro/2027
+São José do Rio Preto,Jardim Planalto,terreno,venda,980.0,728.3,1126.2,6,,janeiro/2027
+São José do Rio Preto,Jardim Primavera,terreno,venda,1528.6,1187.3,1718.6,7,,janeiro/2027
+São José do Rio Preto,Jardim Residencial Vetorasso,terreno,venda,890.9,592.9,1418.4,6,,janeiro/2027
+São José do Rio Preto,Jardim São Bento,terreno,venda,616.5,436.6,1484.0,8,,janeiro/2027
+São José do Rio Preto,Jardim São Marco,terreno,venda,750.0,680.6,833.3,5,,janeiro/2027
+São José do Rio Preto,Jardim Tarraf,terreno,venda,874.8,800.0,933.3,9,,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,terreno,venda,872.6,777.8,1000.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Vale do Sol,terreno,venda,1200.0,718.2,1279.5,5,,janeiro/2027
+São José do Rio Preto,Jardim Vitagliano,terreno,venda,1456.8,1370.7,1666.0,19,,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,terreno,venda,1200.9,1175.6,1205.1,9,,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,terreno,venda,2000.0,1851.9,2024.7,5,,janeiro/2027
+São José do Rio Preto,Le Vert Residence,terreno,venda,1767.9,1677.2,1806.5,10,,janeiro/2027
+São José do Rio Preto,Levert,terreno,venda,1693.3,1650.9,1754.7,8,,janeiro/2027
+São José do Rio Preto,Loteamento Parque dos Pássaros,terreno,venda,512.1,395.8,800.0,9,,janeiro/2027
+São José do Rio Preto,Loteamento Recanto do Lago,terreno,venda,1034.0,968.4,1112.5,25,,janeiro/2027
+São José do Rio Preto,Loteamento San Fernando Valley,terreno,venda,800.0,394.5,1012.1,7,,janeiro/2027
+São José do Rio Preto,Maisparque Rio Preto,terreno,venda,725.2,656.8,935.0,27,,janeiro/2027
+São José do Rio Preto,Parque das Amoras,terreno,venda,844.2,795.0,1037.1,5,,janeiro/2027
+São José do Rio Preto,Parque das Amoras II,terreno,venda,557.9,490.7,609.5,6,,janeiro/2027
+São José do Rio Preto,Parque das Aroeiras II,terreno,venda,456.7,407.3,495.4,6,,janeiro/2027
+São José do Rio Preto,Parque Estoril,terreno,venda,1415.1,1365.0,1885.7,7,,janeiro/2027
+São José do Rio Preto,Parque Industrial,terreno,venda,1270.1,1130.6,2272.7,13,,janeiro/2027
+São José do Rio Preto,Parque Juriti,terreno,venda,656.0,590.0,712.0,7,,janeiro/2027
+São José do Rio Preto,Parque Residencial Buona Vita,terreno,venda,734.2,686.0,796.1,76,,janeiro/2027
+São José do Rio Preto,Parque Residencial Comendador Mançor Daud,terreno,venda,791.9,656.0,988.7,26,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Fraternidade,terreno,venda,825.0,765.8,888.4,5,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha,terreno,venda,2101.2,1816.9,2444.6,40,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha IV,terreno,venda,1934.1,1568.7,2234.8,8,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha V,terreno,venda,2696.1,2365.5,2741.5,13,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha VI,terreno,venda,1826.9,1648.3,1988.4,19,,janeiro/2027
+São José do Rio Preto,Parque Residencial J. Macedo,terreno,venda,780.4,747.3,795.0,6,,janeiro/2027
+São José do Rio Preto,Parque Residencial Nature I,terreno,venda,680.0,625.0,737.3,9,,janeiro/2027
+São José do Rio Preto,Parque São Miguel,terreno,venda,1046.2,1013.6,1149.8,6,,janeiro/2027
+São José do Rio Preto,Parque Vila Nobre,terreno,venda,455.2,420.0,514.2,57,,janeiro/2027
+São José do Rio Preto,Quinta do Golfe Jardins,terreno,venda,3728.8,3592.6,3775.4,7,,janeiro/2027
+São José do Rio Preto,Quinta do Golfe Reserva,terreno,venda,2461.0,2300.0,2987.6,11,,janeiro/2027
+São José do Rio Preto,Quinta do Lago,terreno,venda,897.4,858.4,993.8,7,,janeiro/2027
+São José do Rio Preto,Quinta do Lago - Lac Léman,terreno,venda,984.6,899.6,1089.0,34,,janeiro/2027
+São José do Rio Preto,Quinta do Lago II,terreno,venda,945.6,908.3,989.4,6,,janeiro/2027
+São José do Rio Preto,Quinta do Lago II - Lac Leman,terreno,venda,996.7,908.3,1071.2,27,,janeiro/2027
+São José do Rio Preto,Quinta do Lago Residence,terreno,venda,1000.0,936.2,1113.5,30,,janeiro/2027
+São José do Rio Preto,Recanto do Lago,terreno,venda,1050.0,1047.2,1106.0,5,,janeiro/2027
+São José do Rio Preto,Residencial Alta Vista,terreno,venda,986.9,824.2,1077.5,6,,janeiro/2027
+São José do Rio Preto,Residencial Ana Célia,terreno,venda,575.0,560.0,616.2,5,,janeiro/2027
+São José do Rio Preto,Residencial Caetano,terreno,venda,528.9,417.7,575.8,22,,janeiro/2027
+São José do Rio Preto,Residencial Cidade Alta,terreno,venda,342.2,222.0,600.0,10,,janeiro/2027
+São José do Rio Preto,Residencial Cidade Jardim,terreno,venda,1600.6,1217.0,1660.6,7,,janeiro/2027
+São José do Rio Preto,Residencial e Empresarial Ascolo Martin,terreno,venda,1431.3,1381.6,1652.4,27,,janeiro/2027
+São José do Rio Preto,Residencial Eco Village,terreno,venda,2554.1,2402.6,2916.7,10,,janeiro/2027
+São José do Rio Preto,Residencial Figueira II,terreno,venda,1316.7,1169.1,1360.3,9,,janeiro/2027
+São José do Rio Preto,Residencial Gaivota I,terreno,venda,1354.0,1275.5,1486.1,12,,janeiro/2027
+São José do Rio Preto,Residencial Gaivota II,terreno,venda,1514.9,1475.0,1591.6,13,,janeiro/2027
+São José do Rio Preto,Residencial Jardim Antonieta,terreno,venda,694.6,670.8,709.0,7,,janeiro/2027
+São José do Rio Preto,Residencial Jardim Vista Bela,terreno,venda,873.9,696.6,932.4,6,,janeiro/2027
+São José do Rio Preto,Residencial Machado I,terreno,venda,640.1,531.1,1129.5,16,,janeiro/2027
+São José do Rio Preto,Residencial Maria Júlia,terreno,venda,900.0,850.0,977.0,37,,janeiro/2027
+São José do Rio Preto,Residencial Maza,terreno,venda,714.3,679.5,768.4,6,,janeiro/2027
+São José do Rio Preto,Residencial Morada do Sol,terreno,venda,450.0,399.1,523.0,11,,janeiro/2027
+São José do Rio Preto,Residencial Nato Vetorasso,terreno,venda,545.0,525.4,612.3,7,,janeiro/2027
+São José do Rio Preto,Residencial Palestra,terreno,venda,738.1,636.8,951.1,12,,janeiro/2027
+São José do Rio Preto,Residencial Quinta do Golfe,terreno,venda,3018.9,2709.1,3313.8,29,,janeiro/2027
+São José do Rio Preto,Residencial Quinta do Golfe Jardins,terreno,venda,3648.1,3529.7,3745.5,11,,janeiro/2027
+São José do Rio Preto,Residencial Santa Ana,terreno,venda,545.9,496.7,614.5,6,,janeiro/2027
+São José do Rio Preto,Residencial Santa Regina,terreno,venda,593.1,537.6,683.5,18,,janeiro/2027
+São José do Rio Preto,Residencial São Thomaz,terreno,venda,643.6,588.2,675.0,9,,janeiro/2027
+São José do Rio Preto,Residencial Setsul II,terreno,venda,932.7,815.0,1155.1,16,,janeiro/2027
+São José do Rio Preto,Residencial Vila Lobos,terreno,venda,491.5,439.5,593.8,6,,janeiro/2027
+São José do Rio Preto,Residencial Vila Madalena,terreno,venda,771.2,685.8,999.3,8,,janeiro/2027
+São José do Rio Preto,Residencial Vila Verde,terreno,venda,539.8,517.3,591.0,7,,janeiro/2027
+São José do Rio Preto,Residencial Village Damha Rio Preto II,terreno,venda,1148.0,1039.0,1160.9,5,,janeiro/2027
+São José do Rio Preto,Santa Regina,terreno,venda,530.0,525.0,598.5,5,,janeiro/2027
+São José do Rio Preto,Santos Dumont,terreno,venda,2153.8,1451.6,2469.1,5,,janeiro/2027
+São José do Rio Preto,Sem Bairro,terreno,venda,925.0,907.8,942.1,6,,janeiro/2027
+São José do Rio Preto,Setparque Avenida 2,terreno,venda,611.8,600.0,769.2,9,,janeiro/2027
+São José do Rio Preto,Setsul,terreno,venda,819.0,744.7,1106.1,23,,janeiro/2027
+São José do Rio Preto,Setsul II,terreno,venda,825.0,750.0,875.0,5,,janeiro/2027
+São José do Rio Preto,Setvalley,terreno,venda,595.0,523.8,666.7,9,,janeiro/2027
+São José do Rio Preto,Setvalley III,terreno,venda,545.9,509.3,608.2,10,,janeiro/2027
+São José do Rio Preto,Universitário,terreno,venda,2291.1,2021.9,2604.8,12,,janeiro/2027
+São José do Rio Preto,Vila Anchieta,terreno,venda,805.8,697.9,1150.0,13,,janeiro/2027
+São José do Rio Preto,Vila Angélica,terreno,venda,814.3,719.0,1101.2,18,,janeiro/2027
+São José do Rio Preto,Vila Aurora,terreno,venda,1537.2,1236.4,2561.5,6,,janeiro/2027
+São José do Rio Preto,Vila Boa Esperança,terreno,venda,760.3,537.2,946.4,7,,janeiro/2027
+São José do Rio Preto,Vila Clementina,terreno,venda,833.3,532.0,853.2,5,,janeiro/2027
+São José do Rio Preto,Vila Esplanada,terreno,venda,1050.5,688.7,1252.5,5,,janeiro/2027
+São José do Rio Preto,Vila Imperial,terreno,venda,1500.0,1443.8,1735.1,7,,janeiro/2027
+São José do Rio Preto,Vila Maceno,terreno,venda,1542.0,1328.0,1832.9,14,,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora do Bonfim,terreno,venda,2666.7,2083.3,3151.3,5,,janeiro/2027
+São José do Rio Preto,Vila Redentora,terreno,venda,1870.3,1603.6,2308.6,11,,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,terreno,venda,1704.5,1445.2,1889.3,7,,janeiro/2027
+São José do Rio Preto,Vila São Jorge,terreno,venda,815.0,722.6,1094.1,14,,janeiro/2027
+São José do Rio Preto,Vila Toninho,terreno,venda,869.4,595.5,1000.0,38,,janeiro/2027
+São José do Rio Preto,Vila Verde,terreno,venda,539.2,450.5,539.8,5,,janeiro/2027
+São José do Rio Preto,Villa Cassini,terreno,venda,841.1,791.3,1009.7,7,,janeiro/2027
+São José do Rio Preto,Village Damha Rio Preto II,terreno,venda,1125.9,1078.2,1165.3,12,,janeiro/2027
+São José do Rio Preto,Village Damha Rio Preto III,terreno,venda,1411.3,1285.9,1475.6,8,,janeiro/2027
+São José do Rio Preto,Village La Montagne,terreno,venda,1454.1,1391.6,1583.3,6,,janeiro/2027
+São José do Rio Preto,Village Normand,terreno,venda,1257.6,1166.2,1365.0,8,,janeiro/2027
+São José do Rio Preto,Village Provence,terreno,venda,1172.4,1115.2,1237.5,21,,janeiro/2027
+São José do Rio Preto,Alto Rio Preto,sala,aluguel,55.6,43.2,75.0,13,,janeiro/2027
+São José do Rio Preto,Boa Vista,sala,venda,3916.7,2941.5,4742.4,16,10.94,janeiro/2027
+São José do Rio Preto,Boa Vista,sala,aluguel,35.7,28.7,60.0,42,10.94,janeiro/2027
+São José do Rio Preto,Bom Jardim,sala,aluguel,50.0,40.0,70.0,6,,janeiro/2027
+São José do Rio Preto,Centro,sala,venda,4666.7,2866.7,6250.0,105,7.77,janeiro/2027
+São José do Rio Preto,Centro,sala,aluguel,30.2,20.0,46.5,117,7.77,janeiro/2027
+São José do Rio Preto,Conjunto Habitacional São Deocleciano,sala,aluguel,55.0,31.2,72.2,5,,janeiro/2027
+São José do Rio Preto,Georgina Business Park,sala,venda,16385.5,14467.9,17911.8,34,7.4,janeiro/2027
+São José do Rio Preto,Georgina Business Park,sala,aluguel,101.1,85.6,118.6,37,7.4,janeiro/2027
+São José do Rio Preto,Higienópolis,sala,aluguel,55.6,46.7,56.8,5,,janeiro/2027
+São José do Rio Preto,Iguatemi,sala,venda,18750.0,16000.0,21052.6,9,6.12,janeiro/2027
+São José do Rio Preto,Iguatemi,sala,aluguel,95.6,86.9,116.1,14,6.12,janeiro/2027
+São José do Rio Preto,Iguatemi Business,sala,venda,21081.1,20028.6,23333.3,5,5.53,janeiro/2027
+São José do Rio Preto,Iguatemi Business,sala,aluguel,97.1,92.2,102.9,19,5.53,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,sala,venda,17500.0,14410.4,17956.6,7,6.61,janeiro/2027
+São José do Rio Preto,Jardim Aclimação,sala,aluguel,96.4,88.9,100.0,9,6.61,janeiro/2027
+São José do Rio Preto,Jardim Francisco Fernandes,sala,aluguel,92.0,77.0,97.2,6,,janeiro/2027
+São José do Rio Preto,Jardim Ouro Verde,sala,aluguel,44.0,40.0,56.0,5,,janeiro/2027
+São José do Rio Preto,Jardim Palmeiras,sala,venda,15137.8,14898.0,16042.8,5,7.29,janeiro/2027
+São José do Rio Preto,Jardim Palmeiras,sala,aluguel,92.0,77.8,96.6,5,7.29,janeiro/2027
+São José do Rio Preto,Jardim Paulista,sala,aluguel,81.6,64.8,90.0,9,,janeiro/2027
+São José do Rio Preto,Jardim Pinheiros,sala,aluguel,113.7,104.0,121.2,5,,janeiro/2027
+São José do Rio Preto,Jardim Primavera,sala,aluguel,26.1,23.1,28.6,6,,janeiro/2027
+São José do Rio Preto,Jardim Redentor,sala,venda,11496.7,10985.6,12975.0,14,8.29,janeiro/2027
+São José do Rio Preto,Jardim Redentor,sala,aluguel,79.4,63.9,91.7,19,8.29,janeiro/2027
+São José do Rio Preto,Jardim Santa Catarina,sala,aluguel,52.2,39.2,62.5,6,,janeiro/2027
+São José do Rio Preto,Jardim Seyon,sala,aluguel,34.7,21.2,44.9,6,,janeiro/2027
+São José do Rio Preto,Jardim Tarraf II,sala,aluguel,91.2,82.4,107.4,6,,janeiro/2027
+São José do Rio Preto,Jardim Urano,sala,aluguel,62.5,31.6,70.0,7,,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,sala,venda,16458.3,15182.5,17897.7,12,7.29,janeiro/2027
+São José do Rio Preto,Jardim Vivendas,sala,aluguel,100.0,70.1,113.5,19,7.29,janeiro/2027
+São José do Rio Preto,Jardim Walkíria,sala,aluguel,65.0,55.0,78.4,5,,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,sala,aluguel,46.3,39.5,50.3,7,,janeiro/2027
+São José do Rio Preto,Navarro Building,sala,venda,14503.4,12564.1,16190.5,5,7.17,janeiro/2027
+São José do Rio Preto,Navarro Building,sala,aluguel,86.6,76.5,97.4,8,7.17,janeiro/2027
+São José do Rio Preto,Nova Redentora,sala,venda,14011.8,13750.0,15455.0,5,6.67,janeiro/2027
+São José do Rio Preto,Nova Redentora,sala,aluguel,77.9,70.0,113.2,14,6.67,janeiro/2027
+São José do Rio Preto,Parque das Amoras II,sala,aluguel,31.5,25.7,35.7,8,,janeiro/2027
+São José do Rio Preto,Parque Estoril,sala,venda,5054.5,4486.1,7214.5,16,11.49,janeiro/2027
+São José do Rio Preto,Parque Estoril,sala,aluguel,48.4,41.9,54.0,13,11.49,janeiro/2027
+São José do Rio Preto,Parque Industrial,sala,aluguel,43.1,33.2,60.8,40,,janeiro/2027
+São José do Rio Preto,Parque Residencial da Fraternidade,sala,venda,3750.0,2750.0,4000.0,5,,janeiro/2027
+São José do Rio Preto,Parque Residencial Damha,sala,aluguel,93.4,76.4,102.4,8,,janeiro/2027
+São José do Rio Preto,Parque São Miguel,sala,venda,13900.0,13125.0,16437.9,5,,janeiro/2027
+São José do Rio Preto,Parque Vila Nobre,sala,aluguel,44.1,41.8,45.1,6,,janeiro/2027
+São José do Rio Preto,Pinheiros,sala,aluguel,65.8,45.6,79.2,11,,janeiro/2027
+São José do Rio Preto,Residencial Setsul II,sala,aluguel,43.6,37.0,47.6,5,,janeiro/2027
+São José do Rio Preto,Santos Dumont,sala,aluguel,79.5,44.6,96.1,19,,janeiro/2027
+São José do Rio Preto,Setsul,sala,aluguel,57.8,41.4,64.1,14,,janeiro/2027
+São José do Rio Preto,Vila Aurora,sala,venda,6000.0,4452.0,6564.7,7,6.22,janeiro/2027
+São José do Rio Preto,Vila Aurora,sala,aluguel,31.1,26.6,42.6,8,6.22,janeiro/2027
+São José do Rio Preto,Vila Ercília,sala,aluguel,40.1,34.1,45.1,8,,janeiro/2027
+São José do Rio Preto,Vila Fioresi,sala,aluguel,28.0,23.5,33.3,5,,janeiro/2027
+São José do Rio Preto,Vila Imperial,sala,venda,5838.9,4951.5,6660.0,12,11.04,janeiro/2027
+São José do Rio Preto,Vila Imperial,sala,aluguel,53.7,34.3,65.0,12,11.04,janeiro/2027
+São José do Rio Preto,Vila Maceno,sala,aluguel,44.0,33.8,51.0,11,,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora Aparecida,sala,aluguel,50.0,48.1,53.3,7,,janeiro/2027
+São José do Rio Preto,Vila Nossa Senhora da Paz,sala,aluguel,53.3,32.3,57.5,5,,janeiro/2027
+São José do Rio Preto,Vila Redentora,sala,venda,7971.4,2953.5,10897.6,9,6.28,janeiro/2027
+São José do Rio Preto,Vila Redentora,sala,aluguel,41.7,36.2,60.0,25,6.28,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,sala,venda,8333.3,4117.6,9074.9,17,6.42,janeiro/2027
+São José do Rio Preto,Vila Santa Cruz,sala,aluguel,44.6,27.9,50.8,24,6.42,janeiro/2027
+São José do Rio Preto,Vila Santo Antônio,sala,aluguel,55.7,40.8,65.2,10,,janeiro/2027
+São José do Rio Preto,Vila São José,sala,venda,13396.7,11134.6,14712.0,22,7.43,janeiro/2027
+São José do Rio Preto,Vila São José,sala,aluguel,83.0,72.7,103.0,29,7.43,janeiro/2027
+São José do Rio Preto,Vila Sinibaldi,sala,venda,10969.8,10067.6,11989.1,10,6.43,janeiro/2027
+São José do Rio Preto,Vila Sinibaldi,sala,aluguel,58.8,50.0,69.2,14,6.43,janeiro/2027
+São José do Rio Preto,Villa Cassini,sala,aluguel,51.5,38.9,53.0,5,,janeiro/2027
+São José do Rio Preto,Boa Vista,galpao,venda,2777.8,2016.7,3599.6,7,,janeiro/2027
+São José do Rio Preto,Centenário da Emancipação,galpao,venda,2583.3,1881.1,3008.2,7,,janeiro/2027
+São José do Rio Preto,Centro,galpao,venda,5146.7,4009.4,5968.8,8,5.83,janeiro/2027
+São José do Rio Preto,Centro,galpao,aluguel,25.0,20.0,29.1,9,5.83,janeiro/2027
+São José do Rio Preto,Centro Empresarial Br-153,galpao,aluguel,26.2,25.0,28.6,13,,janeiro/2027
+São José do Rio Preto,Centro Empresarial Coplan,galpao,venda,4500.0,3926.7,5841.9,5,,janeiro/2027
+São José do Rio Preto,Chácara Recreio Parque do Sabiá (Zona Rural),galpao,aluguel,12.3,9.5,15.0,13,,janeiro/2027
+São José do Rio Preto,Distrito Industrial,galpao,venda,2500.0,1532.6,3006.4,10,6.38,janeiro/2027
+São José do Rio Preto,Distrito Industrial,galpao,aluguel,13.3,7.5,16.6,12,6.38,janeiro/2027
+São José do Rio Preto,Distrito Industrial Doutor Carlos Arnaldo e Silva,galpao,venda,3212.0,3045.5,5038.5,14,7.47,janeiro/2027
+São José do Rio Preto,Distrito Industrial Doutor Carlos Arnaldo e Silva,galpao,aluguel,20.0,15.9,22.8,39,7.47,janeiro/2027
+São José do Rio Preto,Distrito Industrial Waldemar de Oliveira Verdi,galpao,aluguel,15.4,7.2,16.9,8,,janeiro/2027
+São José do Rio Preto,Eldorado,galpao,venda,3612.7,3490.9,3756.3,6,6.05,janeiro/2027
+São José do Rio Preto,Eldorado,galpao,aluguel,18.2,13.4,18.2,5,6.05,janeiro/2027
+São José do Rio Preto,Estância Alto Giro (Zona Rural),galpao,aluguel,13.9,12.3,15.3,5,,janeiro/2027
+São José do Rio Preto,Jardim Alto Alegre,galpao,aluguel,28.7,20.0,37.5,5,,janeiro/2027
+São José do Rio Preto,Jardim Marajó,galpao,venda,4590.2,4245.0,5691.1,5,,janeiro/2027
+São José do Rio Preto,Jardim Primavera,galpao,aluguel,22.5,14.6,25.5,8,,janeiro/2027
+São José do Rio Preto,Jardim São Marco,galpao,aluguel,17.5,15.1,20.6,5,,janeiro/2027
+São José do Rio Preto,Jardim Yolanda,galpao,aluguel,35.7,25.3,42.6,7,,janeiro/2027
+São José do Rio Preto,Maisparque Rio Preto,galpao,venda,4521.0,4075.2,4737.3,6,7.19,janeiro/2027
+São José do Rio Preto,Maisparque Rio Preto,galpao,aluguel,27.1,25.5,28.1,8,7.19,janeiro/2027
+São José do Rio Preto,Mini Distrito Adail Vetorasso,galpao,venda,2963.0,2541.7,3500.0,17,7.05,janeiro/2027
+São José do Rio Preto,Mini Distrito Adail Vetorasso,galpao,aluguel,17.4,15.5,18.5,7,7.05,janeiro/2027
+São José do Rio Preto,Parque Industrial,galpao,venda,4132.2,2780.0,4949.5,13,5.23,janeiro/2027
+São José do Rio Preto,Parque Industrial,galpao,aluguel,18.0,9.4,24.9,6,5.23,janeiro/2027
+São José do Rio Preto,Parque Industrial Tancredo Neves,galpao,aluguel,21.1,15.0,27.5,13,,janeiro/2027
+São José do Rio Preto,Residencial e Empresarial Ascolo Martin,galpao,venda,4475.0,3843.8,5328.6,8,7.83,janeiro/2027
+São José do Rio Preto,Residencial e Empresarial Ascolo Martin,galpao,aluguel,29.2,27.3,30.0,5,7.83,janeiro/2027
+São José do Rio Preto,Residencial Floresta Park (Zona Rural),galpao,venda,1240.0,941.6,4833.3,5,,janeiro/2027
+São José do Rio Preto,Vila Ercília,galpao,aluguel,21.0,5.3,21.3,5,,janeiro/2027
+São José do Rio Preto,Vila Maceno,galpao,aluguel,15.0,12.0,18.6,9,,janeiro/2027
+São José do Rio Preto,Vila Toninho,galpao,venda,3456.5,3312.8,3750.0,7,6.74,janeiro/2027
+São José do Rio Preto,Vila Toninho,galpao,aluguel,19.4,11.5,29.4,14,6.74,janeiro/2027

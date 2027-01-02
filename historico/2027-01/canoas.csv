@@ -1,0 +1,143 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Canoas,Bela Vista,casa,venda,6180.6,4965.5,7375.4,163,,janeiro/2027
+Canoas,Brigadeira,casa,venda,4982.8,3921.1,5576.9,21,,janeiro/2027
+Canoas,Central Park,casa,venda,3702.1,3227.0,4307.0,12,,janeiro/2027
+Canoas,Centro,casa,venda,4408.3,3428.6,5578.4,190,7.02,janeiro/2027
+Canoas,Centro,casa,aluguel,25.8,21.0,33.8,46,7.02,janeiro/2027
+Canoas,Cidade Nova,casa,venda,5496.8,4490.9,6718.6,32,,janeiro/2027
+Canoas,Cinco Colônias,casa,venda,3908.6,3307.7,5307.0,23,,janeiro/2027
+Canoas,Estância Velha,casa,venda,4743.4,3336.5,6526.2,514,7.44,janeiro/2027
+Canoas,Estância Velha,casa,aluguel,29.4,22.1,37.7,60,7.44,janeiro/2027
+Canoas,Fátima,casa,venda,4166.7,3193.8,5208.3,193,5.96,janeiro/2027
+Canoas,Fátima,casa,aluguel,20.7,18.0,23.3,25,5.96,janeiro/2027
+Canoas,Guajuviras,casa,venda,2650.0,1904.8,3726.7,115,,janeiro/2027
+Canoas,Harmonia,casa,venda,3728.8,2641.1,4918.3,364,6.89,janeiro/2027
+Canoas,Harmonia,casa,aluguel,21.4,15.2,25.7,69,6.89,janeiro/2027
+Canoas,Hércules,casa,venda,4914.3,3879.6,6154.3,8,,janeiro/2027
+Canoas,Igara,casa,venda,5304.1,3850.1,6703.7,570,6.54,janeiro/2027
+Canoas,Igara,casa,aluguel,28.9,23.0,37.4,88,6.54,janeiro/2027
+Canoas,"Igara I, II, III",casa,venda,6548.2,5280.8,7645.8,11,,janeiro/2027
+Canoas,Igara III,casa,venda,6742.9,6279.6,6930.8,16,,janeiro/2027
+Canoas,Jardim do Lago,casa,venda,5560.0,5079.4,6842.1,21,,janeiro/2027
+Canoas,Loteamento Bela Vista,casa,venda,5625.0,4350.4,7326.1,8,,janeiro/2027
+Canoas,Marechal Rondon,casa,venda,6375.0,4436.8,8676.5,369,6.68,janeiro/2027
+Canoas,Marechal Rondon,casa,aluguel,35.5,26.3,42.4,32,6.68,janeiro/2027
+Canoas,Mathias Velho,casa,venda,2985.0,2000.0,4024.2,174,7.84,janeiro/2027
+Canoas,Mathias Velho,casa,aluguel,19.5,16.9,28.8,20,7.84,janeiro/2027
+Canoas,Mato Grande,casa,venda,3624.2,2908.6,4281.5,144,8.15,janeiro/2027
+Canoas,Mato Grande,casa,aluguel,24.6,16.8,32.3,16,8.15,janeiro/2027
+Canoas,Moinhos de Vento,casa,venda,6114.3,4913.8,7897.8,291,7.36,janeiro/2027
+Canoas,Moinhos de Vento,casa,aluguel,37.5,27.7,43.0,23,7.36,janeiro/2027
+Canoas,Mont Serrat,casa,venda,6569.2,5676.4,7655.9,116,,janeiro/2027
+Canoas,Morada das Acácias,casa,venda,5196.6,4331.6,5751.4,16,,janeiro/2027
+Canoas,Niterói,casa,venda,3935.7,2803.3,5207.9,266,5.92,janeiro/2027
+Canoas,Niterói,casa,aluguel,19.4,16.7,24.3,27,5.92,janeiro/2027
+Canoas,Nossa Senhora das Graças,casa,venda,4411.8,3333.3,5625.0,317,8.0,janeiro/2027
+Canoas,Nossa Senhora das Graças,casa,aluguel,29.4,22.4,38.3,42,8.0,janeiro/2027
+Canoas,Olaria,casa,venda,4069.4,2989.1,5329.9,233,7.61,janeiro/2027
+Canoas,Olaria,casa,aluguel,25.8,17.8,38.3,22,7.61,janeiro/2027
+Canoas,Parque Universitário,casa,venda,5046.9,3756.9,6042.8,6,,janeiro/2027
+Canoas,Pitangueiras,casa,venda,3517.3,3295.5,4425.4,11,,janeiro/2027
+Canoas,Quintas do Palermo,casa,venda,6496.1,5799.8,7131.2,10,,janeiro/2027
+Canoas,Residencial dos Jardins,casa,venda,6251.7,5618.4,6586.8,9,,janeiro/2027
+Canoas,Rio Branco,casa,venda,3396.2,2729.5,4326.1,213,7.07,janeiro/2027
+Canoas,Rio Branco,casa,aluguel,20.0,16.2,25.8,31,7.07,janeiro/2027
+Canoas,São José,casa,venda,4748.8,3544.3,5939.4,418,5.84,janeiro/2027
+Canoas,São José,casa,aluguel,23.1,18.4,29.0,36,5.84,janeiro/2027
+Canoas,São Luis,casa,venda,3812.5,3000.0,4642.9,73,7.24,janeiro/2027
+Canoas,São Luis,casa,aluguel,23.0,21.5,33.3,5,7.24,janeiro/2027
+Canoas,Bairro Centro,apartamento,venda,7337.3,6233.7,10165.5,15,,janeiro/2027
+Canoas,Bairro Marechal Rondon,apartamento,venda,9369.2,7564.0,10865.1,6,,janeiro/2027
+Canoas,Bairro Nossa Senhora das Graças,apartamento,venda,9476.8,7088.8,10115.8,6,,janeiro/2027
+Canoas,Centro,apartamento,venda,5412.9,4054.5,7518.3,828,6.7,janeiro/2027
+Canoas,Centro,apartamento,aluguel,30.2,23.2,37.9,172,6.7,janeiro/2027
+Canoas,Estância Velha,apartamento,venda,4212.6,3252.0,5449.1,174,7.81,janeiro/2027
+Canoas,Estância Velha,apartamento,aluguel,27.4,23.0,34.6,50,7.81,janeiro/2027
+Canoas,Fátima,apartamento,venda,4070.4,3157.9,5263.2,177,8.55,janeiro/2027
+Canoas,Fátima,apartamento,aluguel,29.0,22.2,35.4,63,8.55,janeiro/2027
+Canoas,Guajuviras,apartamento,venda,2782.0,2122.6,3333.8,64,9.06,janeiro/2027
+Canoas,Guajuviras,apartamento,aluguel,21.0,16.0,24.1,12,9.06,janeiro/2027
+Canoas,Harmonia,apartamento,venda,4556.6,3826.8,5151.5,40,5.85,janeiro/2027
+Canoas,Harmonia,apartamento,aluguel,22.2,17.5,25.7,24,5.85,janeiro/2027
+Canoas,Igara,apartamento,venda,4529.7,3500.0,5869.6,257,8.21,janeiro/2027
+Canoas,Igara,apartamento,aluguel,31.0,23.7,40.6,85,8.21,janeiro/2027
+Canoas,"Igara I, II, III",apartamento,venda,5740.6,4707.9,5946.6,12,,janeiro/2027
+Canoas,Igara III,apartamento,venda,5999.3,5667.7,6479.7,9,,janeiro/2027
+Canoas,Marechal Rondon,apartamento,venda,6071.4,4545.5,8428.6,553,7.51,janeiro/2027
+Canoas,Marechal Rondon,apartamento,aluguel,38.0,28.4,51.9,146,7.51,janeiro/2027
+Canoas,Mathias Velho,apartamento,venda,3359.3,2803.6,4201.1,16,7.25,janeiro/2027
+Canoas,Mathias Velho,apartamento,aluguel,20.3,15.6,24.1,15,7.25,janeiro/2027
+Canoas,Mato Grande,apartamento,venda,3804.9,3076.9,4687.5,153,7.38,janeiro/2027
+Canoas,Mato Grande,apartamento,aluguel,23.4,18.8,28.9,50,7.38,janeiro/2027
+Canoas,Moinhos de Vento,apartamento,venda,7857.1,5607.3,10129.9,51,6.74,janeiro/2027
+Canoas,Moinhos de Vento,apartamento,aluguel,44.1,35.6,48.2,8,6.74,janeiro/2027
+Canoas,Niterói,apartamento,venda,4884.2,3907.2,5970.8,102,6.14,janeiro/2027
+Canoas,Niterói,apartamento,aluguel,25.0,20.7,28.8,16,6.14,janeiro/2027
+Canoas,Nossa Senhora das Graças,apartamento,venda,5559.6,4116.2,7748.1,353,6.58,janeiro/2027
+Canoas,Nossa Senhora das Graças,apartamento,aluguel,30.5,25.9,40.8,55,6.58,janeiro/2027
+Canoas,Olaria,apartamento,venda,3792.9,3066.3,4669.7,120,8.42,janeiro/2027
+Canoas,Olaria,apartamento,aluguel,26.6,21.2,32.3,41,8.42,janeiro/2027
+Canoas,Rio Branco,apartamento,venda,2908.1,2304.5,4020.4,72,8.17,janeiro/2027
+Canoas,Rio Branco,apartamento,aluguel,19.8,16.1,24.4,34,8.17,janeiro/2027
+Canoas,São José,apartamento,venda,4251.2,3289.2,5705.2,124,9.4,janeiro/2027
+Canoas,São José,apartamento,aluguel,33.3,24.2,41.8,54,9.4,janeiro/2027
+Canoas,São Luis,apartamento,venda,4637.7,3714.3,4766.0,7,,janeiro/2027
+Canoas,Bela Vista,terreno,venda,1794.5,1656.6,2063.4,28,,janeiro/2027
+Canoas,Brigadeira,terreno,venda,735.2,650.0,850.3,33,,janeiro/2027
+Canoas,Centro,terreno,venda,1377.0,1049.6,1702.1,77,,janeiro/2027
+Canoas,Cidade Nova,terreno,venda,1611.1,1333.3,1729.2,7,,janeiro/2027
+Canoas,Estância Velha,terreno,venda,1079.3,748.2,1634.2,134,,janeiro/2027
+Canoas,Fátima,terreno,venda,915.0,666.7,1295.5,65,,janeiro/2027
+Canoas,Guajuviras,terreno,venda,927.0,759.8,1267.0,20,,janeiro/2027
+Canoas,Harmonia,terreno,venda,728.1,535.1,903.0,51,,janeiro/2027
+Canoas,Igara,terreno,venda,1243.4,1055.9,1828.2,137,,janeiro/2027
+Canoas,Industrial,terreno,venda,442.2,344.4,642.7,12,,janeiro/2027
+Canoas,Marechal Rondon,terreno,venda,2406.6,1911.3,2942.4,190,,janeiro/2027
+Canoas,Mathias Velho,terreno,venda,825.0,644.4,1400.0,69,,janeiro/2027
+Canoas,Mato Grande,terreno,venda,748.4,585.6,1026.3,19,,janeiro/2027
+Canoas,Moinhos de Vento,terreno,venda,2108.3,1850.0,2717.0,24,,janeiro/2027
+Canoas,Mont Serrat,terreno,venda,1961.5,1763.7,2028.8,27,,janeiro/2027
+Canoas,Niterói,terreno,venda,828.6,640.5,1095.0,81,,janeiro/2027
+Canoas,Nossa Senhora das Graças,terreno,venda,1009.2,833.3,1636.4,117,,janeiro/2027
+Canoas,Olaria,terreno,venda,680.4,466.7,981.8,99,,janeiro/2027
+Canoas,Quintas do Palermo,terreno,venda,1778.2,1750.0,1850.0,5,,janeiro/2027
+Canoas,Rio Branco,terreno,venda,762.5,669.8,1078.4,53,,janeiro/2027
+Canoas,São José,terreno,venda,1156.2,864.2,1536.5,92,,janeiro/2027
+Canoas,São Luis,terreno,venda,595.2,325.7,954.7,47,,janeiro/2027
+Canoas,Centro,sala,venda,5145.6,3545.5,7992.5,211,8.49,janeiro/2027
+Canoas,Centro,sala,aluguel,36.4,25.0,52.6,177,8.49,janeiro/2027
+Canoas,Estância Velha,sala,venda,5625.0,5454.5,8571.4,5,6.93,janeiro/2027
+Canoas,Estância Velha,sala,aluguel,32.5,24.9,52.9,48,6.93,janeiro/2027
+Canoas,Guajuviras,sala,aluguel,28.9,27.8,35.0,5,,janeiro/2027
+Canoas,Harmonia,sala,aluguel,31.6,26.6,36.8,18,,janeiro/2027
+Canoas,Igara,sala,aluguel,39.1,31.1,52.1,42,,janeiro/2027
+Canoas,Marechal Rondon,sala,venda,8548.4,6203.2,11851.2,99,7.33,janeiro/2027
+Canoas,Marechal Rondon,sala,aluguel,52.2,34.6,69.3,119,7.33,janeiro/2027
+Canoas,Mathias Velho,sala,aluguel,27.8,20.0,37.5,43,,janeiro/2027
+Canoas,Mato Grande,sala,aluguel,26.3,22.1,28.0,13,,janeiro/2027
+Canoas,Niterói,sala,venda,4187.5,2979.2,4783.3,8,11.26,janeiro/2027
+Canoas,Niterói,sala,aluguel,39.3,28.0,46.8,47,11.26,janeiro/2027
+Canoas,Nossa Senhora das Graças,sala,aluguel,46.7,35.8,53.5,28,,janeiro/2027
+Canoas,Olaria,sala,aluguel,35.5,24.1,38.7,6,,janeiro/2027
+Canoas,Rio Branco,sala,aluguel,28.6,21.7,32.8,7,,janeiro/2027
+Canoas,São José,sala,aluguel,22.0,20.1,29.5,5,,janeiro/2027
+Canoas,Brigadeira,galpao,aluguel,20.9,19.4,24.0,5,,janeiro/2027
+Canoas,Centro,galpao,venda,2300.0,1924.7,4632.0,11,7.72,janeiro/2027
+Canoas,Centro,galpao,aluguel,14.8,13.2,22.8,7,7.72,janeiro/2027
+Canoas,Estância Velha,galpao,venda,1911.2,1521.0,2277.8,10,7.6,janeiro/2027
+Canoas,Estância Velha,galpao,aluguel,12.1,9.3,15.8,10,7.6,janeiro/2027
+Canoas,Fátima,galpao,venda,1837.1,1229.3,2312.5,8,13.06,janeiro/2027
+Canoas,Fátima,galpao,aluguel,20.0,16.1,29.5,7,13.06,janeiro/2027
+Canoas,Igara,galpao,aluguel,18.3,13.7,28.8,11,,janeiro/2027
+Canoas,Marechal Rondon,galpao,venda,2833.3,2267.4,4120.0,5,,janeiro/2027
+Canoas,Mathias Velho,galpao,venda,2181.8,1583.1,3547.8,11,8.09,janeiro/2027
+Canoas,Mathias Velho,galpao,aluguel,14.7,11.2,22.0,10,8.09,janeiro/2027
+Canoas,Niterói,galpao,venda,2890.0,1721.8,3284.4,21,9.09,janeiro/2027
+Canoas,Niterói,galpao,aluguel,21.9,15.3,25.3,24,9.09,janeiro/2027
+Canoas,Nossa Senhora das Graças,galpao,venda,2590.9,2272.7,3800.0,9,12.46,janeiro/2027
+Canoas,Nossa Senhora das Graças,galpao,aluguel,26.9,25.3,34.0,6,12.46,janeiro/2027
+Canoas,Olaria,galpao,venda,2887.8,1751.1,3125.7,7,,janeiro/2027
+Canoas,Rio Branco,galpao,venda,2430.5,1386.4,2847.6,12,6.67,janeiro/2027
+Canoas,Rio Branco,galpao,aluguel,13.5,11.1,17.4,11,6.67,janeiro/2027
+Canoas,São José,galpao,aluguel,21.4,14.8,26.4,9,,janeiro/2027
+Canoas,São Luis,galpao,aluguel,23.6,17.1,25.0,26,,janeiro/2027

@@ -1,0 +1,159 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+Itajaí,Balneário Santa Clara,apartamento,venda,20000.0,14971.5,24872.0,109,5.56,janeiro/2027
+Itajaí,Balneário Santa Clara,apartamento,aluguel,92.6,70.0,120.4,60,5.56,janeiro/2027
+Itajaí,Barra do Rio,apartamento,venda,8200.3,7143.3,9528.8,16,7.39,janeiro/2027
+Itajaí,Barra do Rio,apartamento,aluguel,50.5,43.3,56.1,12,7.39,janeiro/2027
+Itajaí,Cabeçudas,apartamento,venda,20238.3,16019.4,29989.4,149,4.35,janeiro/2027
+Itajaí,Cabeçudas,apartamento,aluguel,73.3,54.5,98.8,43,4.35,janeiro/2027
+Itajaí,Canhanduba,apartamento,venda,7069.8,6616.4,7242.7,8,,janeiro/2027
+Itajaí,Carvalho,apartamento,venda,7735.8,7049.4,9632.7,27,7.21,janeiro/2027
+Itajaí,Carvalho,apartamento,aluguel,46.5,43.4,53.2,16,7.21,janeiro/2027
+Itajaí,Centro,apartamento,venda,11743.3,8785.8,15551.2,619,5.37,janeiro/2027
+Itajaí,Centro,apartamento,aluguel,52.6,41.7,65.6,181,5.37,janeiro/2027
+Itajaí,Cidade Nova,apartamento,venda,7237.2,6478.8,8248.1,48,7.94,janeiro/2027
+Itajaí,Cidade Nova,apartamento,aluguel,47.9,45.0,51.4,24,7.94,janeiro/2027
+Itajaí,Cordeiros,apartamento,venda,7482.1,6352.9,8964.4,172,7.38,janeiro/2027
+Itajaí,Cordeiros,apartamento,aluguel,46.0,40.0,56.0,53,7.38,janeiro/2027
+Itajaí,Costa Cavalcante,apartamento,venda,7136.9,6303.1,9629.4,8,,janeiro/2027
+Itajaí,Costa Cavalcanti,apartamento,venda,6739.2,6274.1,7472.3,7,,janeiro/2027
+Itajaí,Dom Bosco,apartamento,venda,10071.7,8143.8,11919.4,138,6.08,janeiro/2027
+Itajaí,Dom Bosco,apartamento,aluguel,51.0,43.8,62.9,32,6.08,janeiro/2027
+Itajaí,Espinheiros,apartamento,venda,6346.2,5368.3,7315.5,51,7.9,janeiro/2027
+Itajaí,Espinheiros,apartamento,aluguel,41.8,35.6,50.0,33,7.9,janeiro/2027
+Itajaí,Fazenda,apartamento,venda,14191.2,10882.1,17937.2,726,5.09,janeiro/2027
+Itajaí,Fazenda,apartamento,aluguel,60.2,47.0,72.5,147,5.09,janeiro/2027
+Itajaí,Fazendinha,apartamento,venda,12109.5,9996.0,15330.3,164,7.79,janeiro/2027
+Itajaí,Fazendinha,apartamento,aluguel,78.6,55.4,94.1,41,7.79,janeiro/2027
+Itajaí,Fiúza Lima,apartamento,venda,10055.5,8325.6,12701.8,18,4.69,janeiro/2027
+Itajaí,Fiúza Lima,apartamento,aluguel,39.3,38.8,44.3,5,4.69,janeiro/2027
+Itajaí,Itaipava,apartamento,venda,6607.1,5824.9,7669.1,51,7.66,janeiro/2027
+Itajaí,Itaipava,apartamento,aluguel,42.2,35.4,49.5,26,7.66,janeiro/2027
+Itajaí,Murta,apartamento,venda,7028.5,6106.9,7895.0,52,7.7,janeiro/2027
+Itajaí,Murta,apartamento,aluguel,45.1,42.5,50.4,15,7.7,janeiro/2027
+Itajaí,Nossa Senhora de Guadalupe,apartamento,venda,10833.3,8320.5,11858.3,5,,janeiro/2027
+Itajaí,Praia Brava,apartamento,venda,21824.5,15909.1,28300.3,841,4.55,janeiro/2027
+Itajaí,Praia Brava,apartamento,aluguel,82.7,62.5,110.2,281,4.55,janeiro/2027
+Itajaí,Ressacada,apartamento,venda,10000.0,7995.8,11924.3,136,6.29,janeiro/2027
+Itajaí,Ressacada,apartamento,aluguel,52.4,44.4,57.4,47,6.29,janeiro/2027
+Itajaí,Rio do Meio,apartamento,venda,7181.3,6159.4,9238.4,15,,janeiro/2027
+Itajaí,Santa Clara,apartamento,venda,18374.2,10452.2,19566.3,15,,janeiro/2027
+Itajaí,Santa Regina,apartamento,venda,5322.6,4751.3,6603.8,25,9.67,janeiro/2027
+Itajaí,Santa Regina,apartamento,aluguel,42.9,37.4,49.7,17,9.67,janeiro/2027
+Itajaí,São João,apartamento,venda,9165.7,7289.1,11273.8,182,6.27,janeiro/2027
+Itajaí,São João,apartamento,aluguel,47.9,39.1,59.6,78,6.27,janeiro/2027
+Itajaí,São Judas,apartamento,venda,9744.4,7675.0,11451.1,156,6.56,janeiro/2027
+Itajaí,São Judas,apartamento,aluguel,53.3,45.5,60.4,44,6.56,janeiro/2027
+Itajaí,São Vicente,apartamento,venda,8209.5,6734.5,9816.7,140,7.16,janeiro/2027
+Itajaí,São Vicente,apartamento,aluguel,49.0,41.7,57.7,64,7.16,janeiro/2027
+Itajaí,Vila Operária,apartamento,venda,10461.5,8715.6,12500.0,189,5.56,janeiro/2027
+Itajaí,Vila Operária,apartamento,aluguel,48.5,41.9,58.3,44,5.56,janeiro/2027
+Itajaí,Barra do Rio,casa,venda,6160.1,3947.4,8315.5,52,8.4,janeiro/2027
+Itajaí,Barra do Rio,casa,aluguel,43.1,31.5,47.3,8,8.4,janeiro/2027
+Itajaí,Brilhante I,casa,venda,5578.4,4500.0,5714.3,5,,janeiro/2027
+Itajaí,Cabeçudas,casa,venda,14583.3,12086.4,16939.9,43,4.94,janeiro/2027
+Itajaí,Cabeçudas,casa,aluguel,60.0,52.5,74.5,12,4.94,janeiro/2027
+Itajaí,Carvalho,casa,venda,5685.6,4913.7,7522.8,6,,janeiro/2027
+Itajaí,Centro,casa,venda,8639.5,6526.6,11632.0,147,6.06,janeiro/2027
+Itajaí,Centro,casa,aluguel,43.6,33.7,53.5,39,6.06,janeiro/2027
+Itajaí,Cidade Nova,casa,venda,4861.1,3228.2,6993.8,94,9.53,janeiro/2027
+Itajaí,Cidade Nova,casa,aluguel,38.6,37.9,42.9,5,9.53,janeiro/2027
+Itajaí,Cordeiros,casa,venda,5714.3,3750.0,7958.4,213,8.59,janeiro/2027
+Itajaí,Cordeiros,casa,aluguel,40.9,33.6,50.0,24,8.59,janeiro/2027
+Itajaí,Costa Cavalcanti,casa,venda,9253.7,7986.4,13043.5,5,,janeiro/2027
+Itajaí,Dom Bosco,casa,venda,7817.7,5923.8,9717.0,190,5.63,janeiro/2027
+Itajaí,Dom Bosco,casa,aluguel,36.7,25.6,46.7,21,5.63,janeiro/2027
+Itajaí,Espinheiros,casa,venda,5389.9,4004.3,7050.0,130,6.95,janeiro/2027
+Itajaí,Espinheiros,casa,aluguel,31.2,25.2,43.4,15,6.95,janeiro/2027
+Itajaí,Fazenda,casa,venda,8847.4,5970.6,11714.3,160,5.19,janeiro/2027
+Itajaí,Fazenda,casa,aluguel,38.3,34.6,43.5,18,5.19,janeiro/2027
+Itajaí,Fazendinha,casa,venda,8642.6,5889.6,10671.4,50,,janeiro/2027
+Itajaí,Itaipava,casa,venda,6818.2,4583.3,8404.2,49,,janeiro/2027
+Itajaí,Limoeiro,casa,venda,4232.6,2802.4,5355.6,11,,janeiro/2027
+Itajaí,Murta,casa,venda,5613.1,3975.8,6982.1,94,,janeiro/2027
+Itajaí,Paciência,casa,venda,4705.9,4055.2,5491.1,7,9.03,janeiro/2027
+Itajaí,Paciência,casa,aluguel,35.4,29.8,37.4,7,9.03,janeiro/2027
+Itajaí,Portal 2,casa,venda,4615.4,4250.0,5694.4,5,,janeiro/2027
+Itajaí,Praia Brava,casa,venda,17605.6,10833.3,22493.4,47,6.52,janeiro/2027
+Itajaí,Praia Brava,casa,aluguel,95.7,63.5,121.0,10,6.52,janeiro/2027
+Itajaí,Quilometro 12,casa,venda,11478.9,6675.0,12760.4,8,,janeiro/2027
+Itajaí,Ressacada,casa,venda,9316.8,7836.8,10540.2,111,4.73,janeiro/2027
+Itajaí,Ressacada,casa,aluguel,36.7,33.0,51.5,7,4.73,janeiro/2027
+Itajaí,Rio do Meio,casa,venda,7638.9,6527.0,14460.6,27,,janeiro/2027
+Itajaí,Santa Regina,casa,venda,5500.0,3749.4,7218.9,107,8.27,janeiro/2027
+Itajaí,Santa Regina,casa,aluguel,37.9,28.0,44.0,13,8.27,janeiro/2027
+Itajaí,São João,casa,venda,7494.4,5131.9,8852.6,214,6.24,janeiro/2027
+Itajaí,São João,casa,aluguel,39.0,29.2,51.8,29,6.24,janeiro/2027
+Itajaí,São Judas,casa,venda,7491.3,5246.4,9483.5,130,7.83,janeiro/2027
+Itajaí,São Judas,casa,aluguel,48.9,40.8,60.2,20,7.83,janeiro/2027
+Itajaí,São Vicente,casa,venda,5511.6,3607.4,7979.3,270,7.71,janeiro/2027
+Itajaí,São Vicente,casa,aluguel,35.4,26.8,48.1,33,7.71,janeiro/2027
+Itajaí,Vila Operária,casa,venda,8000.0,6301.9,10928.6,39,5.73,janeiro/2027
+Itajaí,Vila Operária,casa,aluguel,38.2,30.7,43.6,11,5.73,janeiro/2027
+Itajaí,Baia,terreno,venda,925.0,441.4,1016.7,6,,janeiro/2027
+Itajaí,Balneário Santa Clara,terreno,venda,3606.4,3605.4,3606.4,5,,janeiro/2027
+Itajaí,Barra do Rio,terreno,venda,2091.7,1722.5,2529.8,14,,janeiro/2027
+Itajaí,Brilhante I,terreno,venda,831.7,98.1,1117.9,5,,janeiro/2027
+Itajaí,Cabeçudas,terreno,venda,2708.3,1657.5,3703.7,17,,janeiro/2027
+Itajaí,Campeche,terreno,venda,506.3,114.2,714.3,5,,janeiro/2027
+Itajaí,Canhanduba,terreno,venda,1633.3,1600.0,1889.3,6,,janeiro/2027
+Itajaí,Carvalho,terreno,venda,1890.3,1640.3,2246.5,10,,janeiro/2027
+Itajaí,Centro,terreno,venda,4190.3,3150.2,6038.9,30,,janeiro/2027
+Itajaí,Cidade Nova,terreno,venda,2000.0,1558.9,2330.3,27,,janeiro/2027
+Itajaí,Cordeiros,terreno,venda,1867.1,1511.9,2169.4,30,,janeiro/2027
+Itajaí,Dom Bosco,terreno,venda,2529.6,2200.0,3000.0,17,,janeiro/2027
+Itajaí,Espinheiros,terreno,venda,1262.4,868.9,1500.0,78,,janeiro/2027
+Itajaí,Fazenda,terreno,venda,2757.7,896.5,4531.9,32,,janeiro/2027
+Itajaí,Fazendinha,terreno,venda,2546.4,1635.2,3925.4,22,,janeiro/2027
+Itajaí,Itaipava,terreno,venda,1265.5,583.8,1615.7,52,,janeiro/2027
+Itajaí,Limoeiro,terreno,venda,620.2,530.6,955.2,14,,janeiro/2027
+Itajaí,Murta,terreno,venda,1484.8,1355.6,1650.0,9,,janeiro/2027
+Itajaí,Paciência,terreno,venda,500.0,459.5,715.5,10,,janeiro/2027
+Itajaí,Praia Brava,terreno,venda,4199.0,3927.2,5903.9,16,,janeiro/2027
+Itajaí,Quilometro 12,terreno,venda,1666.7,1297.7,1813.2,8,,janeiro/2027
+Itajaí,Ressacada,terreno,venda,2216.8,740.8,2969.2,22,,janeiro/2027
+Itajaí,Rio do Meio,terreno,venda,1707.3,1454.3,2835.5,123,,janeiro/2027
+Itajaí,Salseiros,terreno,venda,1592.5,1084.6,1843.7,18,,janeiro/2027
+Itajaí,Santa Regina,terreno,venda,1567.4,1200.0,1890.2,14,,janeiro/2027
+Itajaí,São João,terreno,venda,2614.9,2248.8,3394.3,50,,janeiro/2027
+Itajaí,São Judas,terreno,venda,2708.8,2311.9,3080.1,18,,janeiro/2027
+Itajaí,São Roque,terreno,venda,1650.0,1600.0,1651.5,9,,janeiro/2027
+Itajaí,São Vicente,terreno,venda,2381.0,2123.4,2774.5,47,,janeiro/2027
+Itajaí,Vila Operária,terreno,venda,3226.4,2931.4,4139.9,12,,janeiro/2027
+Itajaí,Balneário Santa Clara,sala,aluguel,115.2,107.1,131.4,5,,janeiro/2027
+Itajaí,Centro,sala,venda,11267.6,8000.0,14569.2,85,7.99,janeiro/2027
+Itajaí,Centro,sala,aluguel,75.0,56.7,96.7,149,7.99,janeiro/2027
+Itajaí,Cordeiros,sala,aluguel,58.3,38.0,90.4,27,,janeiro/2027
+Itajaí,Dom Bosco,sala,aluguel,49.2,38.5,60.2,11,,janeiro/2027
+Itajaí,Espinheiros,sala,aluguel,50.0,47.1,50.0,5,,janeiro/2027
+Itajaí,Fazenda,sala,venda,11357.2,7954.5,17632.3,13,8.27,janeiro/2027
+Itajaí,Fazenda,sala,aluguel,78.3,56.9,88.9,10,8.27,janeiro/2027
+Itajaí,Fazendinha,sala,aluguel,120.0,87.5,158.0,13,,janeiro/2027
+Itajaí,Praia Brava,sala,venda,21739.1,17516.7,31296.3,11,8.02,janeiro/2027
+Itajaí,Praia Brava,sala,aluguel,145.3,122.2,174.0,22,8.02,janeiro/2027
+Itajaí,São João,sala,aluguel,58.1,44.0,76.4,24,,janeiro/2027
+Itajaí,São Judas,sala,aluguel,70.0,60.0,82.1,21,,janeiro/2027
+Itajaí,São Vicente,sala,aluguel,53.1,46.9,85.1,31,,janeiro/2027
+Itajaí,Vila Operária,sala,aluguel,51.9,46.2,74.7,14,,janeiro/2027
+Itajaí,Barra do Rio,galpao,aluguel,32.3,14.0,35.4,9,,janeiro/2027
+Itajaí,Brilhante I,galpao,aluguel,25.0,20.9,28.0,8,,janeiro/2027
+Itajaí,Canhanduba,galpao,venda,6001.2,5367.8,6259.3,7,5.24,janeiro/2027
+Itajaí,Canhanduba,galpao,aluguel,26.2,23.3,28.6,10,5.24,janeiro/2027
+Itajaí,Cidade Nova,galpao,aluguel,27.8,21.7,30.1,6,,janeiro/2027
+Itajaí,Cordeiros,galpao,venda,5491.9,4004.9,6004.4,6,6.34,janeiro/2027
+Itajaí,Cordeiros,galpao,aluguel,29.0,26.7,35.0,29,6.34,janeiro/2027
+Itajaí,Dom Bosco,galpao,aluguel,33.3,32.3,34.0,5,,janeiro/2027
+Itajaí,Espinheiros,galpao,aluguel,24.1,11.2,27.6,24,,janeiro/2027
+Itajaí,Fazendinha,galpao,aluguel,54.5,44.4,60.0,5,,janeiro/2027
+Itajaí,Itaipava,galpao,venda,4300.0,4000.0,5163.6,14,7.45,janeiro/2027
+Itajaí,Itaipava,galpao,aluguel,26.7,23.2,30.0,41,7.45,janeiro/2027
+Itajaí,Quilometro 12,galpao,aluguel,28.0,25.0,30.0,21,,janeiro/2027
+Itajaí,Ressacada,galpao,aluguel,35.6,29.4,46.3,9,,janeiro/2027
+Itajaí,Rio do Meio,galpao,aluguel,24.7,22.4,25.6,6,,janeiro/2027
+Itajaí,Salseiros,galpao,venda,5999.9,5982.2,6200.0,8,5.6,janeiro/2027
+Itajaí,Salseiros,galpao,aluguel,28.0,13.1,31.0,31,5.6,janeiro/2027
+Itajaí,São João,galpao,venda,4934.2,4442.2,6081.6,13,5.79,janeiro/2027
+Itajaí,São João,galpao,aluguel,23.8,20.8,32.6,17,5.79,janeiro/2027
+Itajaí,São Judas,galpao,venda,6020.9,4280.5,6972.9,7,,janeiro/2027
+Itajaí,São Roque,galpao,aluguel,27.0,26.0,29.5,14,,janeiro/2027
+Itajaí,São Vicente,galpao,venda,4048.5,2489.3,4942.4,6,8.57,janeiro/2027
+Itajaí,São Vicente,galpao,aluguel,28.9,25.3,34.2,22,8.57,janeiro/2027

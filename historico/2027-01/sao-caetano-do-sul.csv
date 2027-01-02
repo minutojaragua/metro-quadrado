@@ -1,0 +1,40 @@
+cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
+São Caetano do Sul,Barcelona,apartamento,venda,11428.6,9239.1,13407.7,67,5.11,janeiro/2027
+São Caetano do Sul,Barcelona,apartamento,aluguel,48.7,42.2,51.6,5,5.11,janeiro/2027
+São Caetano do Sul,Boa Vista,apartamento,venda,10406.2,7175.9,11369.8,23,5.57,janeiro/2027
+São Caetano do Sul,Boa Vista,apartamento,aluguel,48.3,46.4,62.2,5,5.57,janeiro/2027
+São Caetano do Sul,Centro,apartamento,venda,11193.6,9997.9,12060.3,31,,janeiro/2027
+São Caetano do Sul,Cerâmica,apartamento,venda,10568.9,8809.3,17393.1,22,,janeiro/2027
+São Caetano do Sul,Fundação,apartamento,venda,10439.5,9262.8,13078.0,23,,janeiro/2027
+São Caetano do Sul,Jardim São Caetano,apartamento,venda,12878.8,10612.6,14728.9,19,,janeiro/2027
+São Caetano do Sul,Mauá,apartamento,venda,10381.8,9639.7,11344.9,12,,janeiro/2027
+São Caetano do Sul,Nova Gerti,apartamento,venda,6430.3,5756.8,7746.3,8,,janeiro/2027
+São Caetano do Sul,Olímpico,apartamento,venda,10625.0,6857.1,12543.2,13,,janeiro/2027
+São Caetano do Sul,Osvaldo Cruz,apartamento,venda,9583.3,7236.8,12131.1,21,,janeiro/2027
+São Caetano do Sul,Santa Maria,apartamento,venda,7941.2,6131.8,9782.5,43,,janeiro/2027
+São Caetano do Sul,Santa Paula,apartamento,venda,10169.5,7500.0,12808.2,93,7.65,janeiro/2027
+São Caetano do Sul,Santa Paula,apartamento,aluguel,64.8,50.6,81.7,8,7.65,janeiro/2027
+São Caetano do Sul,Santo Antônio,apartamento,venda,7868.9,6373.7,12110.6,43,7.69,janeiro/2027
+São Caetano do Sul,Santo Antônio,apartamento,aluguel,50.4,38.7,69.3,7,7.69,janeiro/2027
+São Caetano do Sul,São José,apartamento,aluguel,77.3,75.0,77.5,5,,janeiro/2027
+São Caetano do Sul,Barcelona,casa,venda,7352.9,5480.5,8251.2,19,,janeiro/2027
+São Caetano do Sul,Boa Vista,casa,venda,6297.9,5588.2,6362.2,9,,janeiro/2027
+São Caetano do Sul,Cerâmica,casa,venda,6282.7,3928.6,8181.8,21,,janeiro/2027
+São Caetano do Sul,Jardim São Caetano,casa,venda,7662.2,5227.9,10247.2,34,,janeiro/2027
+São Caetano do Sul,Mauá,casa,venda,5338.3,4317.1,7946.6,7,,janeiro/2027
+São Caetano do Sul,Nova Gerti,casa,venda,5305.0,4077.3,6313.8,6,,janeiro/2027
+São Caetano do Sul,Olímpico,casa,venda,6378.4,5343.9,8369.8,15,7.56,janeiro/2027
+São Caetano do Sul,Olímpico,casa,aluguel,40.2,32.8,44.1,5,7.56,janeiro/2027
+São Caetano do Sul,Osvaldo Cruz,casa,venda,5111.1,4095.2,5779.5,19,,janeiro/2027
+São Caetano do Sul,Santa Maria,casa,venda,5517.8,4974.1,6727.1,27,,janeiro/2027
+São Caetano do Sul,Santa Paula,casa,venda,6480.4,5266.1,8913.7,22,,janeiro/2027
+São Caetano do Sul,Santo Antônio,casa,venda,9481.6,7857.1,11666.7,9,,janeiro/2027
+São Caetano do Sul,São José,casa,venda,6538.5,6465.5,8008.7,5,,janeiro/2027
+São Caetano do Sul,Barcelona,terreno,venda,3716.5,2755.6,5501.0,8,,janeiro/2027
+São Caetano do Sul,Boa Vista,terreno,venda,2830.0,2600.0,3533.3,5,,janeiro/2027
+São Caetano do Sul,Santa Maria,terreno,venda,2750.0,2564.7,2980.7,7,,janeiro/2027
+São Caetano do Sul,Santa Paula,terreno,venda,5161.3,4416.1,5750.0,8,,janeiro/2027
+São Caetano do Sul,Centro,sala,venda,6309.5,5503.2,7321.4,11,12.12,janeiro/2027
+São Caetano do Sul,Centro,sala,aluguel,63.7,48.6,67.9,7,12.12,janeiro/2027
+São Caetano do Sul,Fundação,galpao,aluguel,28.0,28.0,31.5,7,,janeiro/2027
+São Caetano do Sul,Santa Paula,galpao,aluguel,35.4,31.6,37.5,5,,janeiro/2027

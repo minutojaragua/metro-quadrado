@@ -1,76 +1,80 @@
 cidade,bairro,tipo,modo,mediana_rs_m2,p25,p75,n_anuncios,yield_anual_pct,coleta
-Cachoeirinha,Campo Belo,casa,venda,5272.7,4892.0,5617.6,6,,dezembro/2026
-Cachoeirinha,Central Park,casa,venda,7013.7,6211.4,7889.8,100,9.82,dezembro/2026
-Cachoeirinha,Central Park,casa,aluguel,57.4,46.9,61.3,8,9.82,dezembro/2026
-Cachoeirinha,Central Parque,casa,venda,6469.4,5836.7,7551.9,19,,dezembro/2026
-Cachoeirinha,Chácara das Rosas,casa,venda,4588.2,3750.0,6015.9,9,,dezembro/2026
-Cachoeirinha,City Park,casa,venda,10501.6,9875.3,11883.1,10,,dezembro/2026
-Cachoeirinha,Distrito Industrial,casa,venda,7790.5,5932.8,9993.0,78,8.87,dezembro/2026
-Cachoeirinha,Distrito Industrial,casa,aluguel,57.6,38.7,65.8,10,8.87,dezembro/2026
-Cachoeirinha,Fazenda Esperança,casa,venda,4681.8,4064.3,5462.9,8,,dezembro/2026
-Cachoeirinha,Jardim Betânia,casa,venda,4311.3,3438.7,4958.5,22,,dezembro/2026
-Cachoeirinha,Jardim do Bosque,casa,venda,4270.0,2574.5,5201.5,24,,dezembro/2026
-Cachoeirinha,Meu Rincão,casa,venda,5227.3,4240.7,5795.5,9,,dezembro/2026
-Cachoeirinha,Morada do Bosque,casa,venda,3742.9,3190.4,4124.7,14,8.98,dezembro/2026
-Cachoeirinha,Morada do Bosque,casa,aluguel,28.0,21.3,30.0,5,8.98,dezembro/2026
-Cachoeirinha,Nova Cachoeirinha,casa,venda,4252.5,3190.1,4489.3,6,,dezembro/2026
-Cachoeirinha,Parque da Matriz,casa,venda,4600.0,3373.5,5707.1,113,7.36,dezembro/2026
-Cachoeirinha,Parque da Matriz,casa,aluguel,28.2,20.1,33.9,14,7.36,dezembro/2026
-Cachoeirinha,Parque Espírito Santo,casa,venda,5108.7,3815.7,5702.2,8,,dezembro/2026
-Cachoeirinha,Parque Granja Esperança,casa,venda,3676.9,3056.7,4381.2,27,,dezembro/2026
-Cachoeirinha,Parque Marechal Rondon,casa,venda,4318.2,4176.2,5128.2,13,,dezembro/2026
-Cachoeirinha,Residencial Meu Rincão,casa,venda,5045.4,4886.7,5627.0,5,,dezembro/2026
-Cachoeirinha,Sítio Ipiranga,casa,venda,5558.1,5139.3,6041.8,7,,dezembro/2026
-Cachoeirinha,Sítio Túnel Verde,casa,venda,6295.2,5780.9,7396.5,20,,dezembro/2026
-Cachoeirinha,Vale do Sol,casa,venda,5457.9,4640.9,5991.7,32,,dezembro/2026
-Cachoeirinha,Vila Bom Princípio,casa,venda,4945.5,2748.7,6376.4,12,,dezembro/2026
-Cachoeirinha,Vila Cachoeirinha,casa,venda,3470.7,2677.1,3973.2,10,,dezembro/2026
-Cachoeirinha,Vila Carlos Antônio Wilkens,casa,venda,4271.7,2879.9,5009.9,6,,dezembro/2026
-Cachoeirinha,Vila Eunice Velha,casa,venda,3118.6,2484.4,4515.1,10,,dezembro/2026
-Cachoeirinha,Vila Fátima,casa,venda,4199.2,2728.4,5668.6,16,,dezembro/2026
-Cachoeirinha,Vila Monte Carlo,casa,venda,3257.5,2437.5,4379.4,14,,dezembro/2026
-Cachoeirinha,Vila Parque Brasília,casa,venda,4385.3,3299.3,5406.7,10,,dezembro/2026
-Cachoeirinha,Vila Princesa Izabel,casa,venda,3044.9,2536.1,3863.6,9,,dezembro/2026
-Cachoeirinha,Vila Regina,casa,venda,5945.7,4998.6,6308.5,5,,dezembro/2026
-Cachoeirinha,Vila Silveira Martins,casa,venda,4379.4,3691.2,5169.7,8,,dezembro/2026
-Cachoeirinha,Vila Vista Alegre,casa,venda,3742.1,2824.6,5314.6,42,7.82,dezembro/2026
-Cachoeirinha,Vila Vista Alegre,casa,aluguel,24.4,20.9,28.5,5,7.82,dezembro/2026
-Cachoeirinha,Central Park,apartamento,venda,6082.9,5940.6,6292.2,14,,dezembro/2026
-Cachoeirinha,City,apartamento,venda,4936.7,4807.7,5178.0,5,,dezembro/2026
-Cachoeirinha,Cohab,apartamento,venda,4983.3,4078.3,5678.7,7,,dezembro/2026
-Cachoeirinha,Jardim Betânia,apartamento,venda,3773.1,3125.0,4416.7,17,,dezembro/2026
-Cachoeirinha,Jardim do Bosque,apartamento,venda,3316.7,2964.3,4127.4,11,,dezembro/2026
-Cachoeirinha,Nova Cachoeirinha,apartamento,venda,4234.0,4078.3,4561.2,9,,dezembro/2026
-Cachoeirinha,Parque da Matriz,apartamento,venda,4473.2,3900.3,4993.0,10,,dezembro/2026
-Cachoeirinha,Parque Marechal Rondon,apartamento,venda,3591.7,3185.5,3916.4,14,,dezembro/2026
-Cachoeirinha,Vila,apartamento,venda,4177.2,3746.8,4995.3,10,,dezembro/2026
-Cachoeirinha,Vila Bom Princípio,apartamento,venda,4856.3,4335.9,5208.3,8,,dezembro/2026
-Cachoeirinha,Vila Cachoeirinha,apartamento,venda,3975.0,3214.3,4824.6,65,6.7,dezembro/2026
-Cachoeirinha,Vila Cachoeirinha,apartamento,aluguel,22.2,21.1,24.5,5,6.7,dezembro/2026
-Cachoeirinha,Vila City,apartamento,venda,4233.1,3900.6,4770.3,8,,dezembro/2026
-Cachoeirinha,Vila Eunice Nova,apartamento,venda,4469.9,3809.5,8010.4,25,,dezembro/2026
-Cachoeirinha,Vila Eunice Velha,apartamento,venda,4807.7,3533.3,8049.7,21,,dezembro/2026
-Cachoeirinha,Vila Fátima,apartamento,venda,4101.6,3981.5,4827.6,5,,dezembro/2026
-Cachoeirinha,Vila Imbuhy,apartamento,venda,3513.6,2709.1,4142.1,14,,dezembro/2026
-Cachoeirinha,Vila Imbui,apartamento,venda,3983.3,3136.7,4959.3,16,,dezembro/2026
-Cachoeirinha,Vila Jardim América,apartamento,venda,4818.2,4446.3,6136.4,9,,dezembro/2026
-Cachoeirinha,Vila Monte Carlo,apartamento,venda,4781.1,4107.7,5938.5,24,6.98,dezembro/2026
-Cachoeirinha,Vila Monte Carlo,apartamento,aluguel,27.8,26.0,30.8,5,6.98,dezembro/2026
-Cachoeirinha,Vila Ponta Porã,apartamento,venda,3243.0,1915.4,3590.0,8,,dezembro/2026
-Cachoeirinha,Vila Princesa Izabel,apartamento,venda,4003.8,3668.4,5423.0,12,,dezembro/2026
-Cachoeirinha,Vila Santo Ângelo,apartamento,venda,3125.0,2758.6,4083.3,5,,dezembro/2026
-Cachoeirinha,Vila Silveira Martins,apartamento,venda,4753.8,4501.4,5269.2,6,,dezembro/2026
-Cachoeirinha,Vila Veranópolis,apartamento,venda,4448.1,3478.4,4609.1,6,,dezembro/2026
-Cachoeirinha,Vila Vista Alegre,apartamento,venda,4265.5,3682.8,4584.1,24,6.27,dezembro/2026
-Cachoeirinha,Vila Vista Alegre,apartamento,aluguel,22.3,17.7,23.3,7,6.27,dezembro/2026
-Cachoeirinha,Central Park,terreno,venda,1367.2,1107.8,1759.7,14,,dezembro/2026
-Cachoeirinha,Distrito Industrial,terreno,venda,1327.3,941.9,1525.0,12,,dezembro/2026
-Cachoeirinha,Parque da Matriz,terreno,venda,1264.1,1137.0,1378.2,10,,dezembro/2026
-Cachoeirinha,Parque Espírito Santo,terreno,venda,799.3,713.0,912.5,9,,dezembro/2026
-Cachoeirinha,Residencial Meu Rincão,terreno,venda,988.5,926.7,1173.4,5,,dezembro/2026
-Cachoeirinha,Vale do Sol,terreno,venda,1013.6,996.2,1175.0,5,,dezembro/2026
-Cachoeirinha,Vila Cachoeirinha,terreno,venda,800.0,739.1,1187.7,5,,dezembro/2026
-Cachoeirinha,Vila Monte Carlo,terreno,venda,888.9,810.0,1430.0,7,,dezembro/2026
-Cachoeirinha,Vila Princesa Izabel,terreno,venda,800.0,700.0,848.5,5,,dezembro/2026
-Cachoeirinha,Vila Vista Alegre,terreno,venda,934.3,663.5,1120.4,12,,dezembro/2026
-Cachoeirinha,Vila Santo Ângelo,sala,aluguel,28.0,26.0,36.9,5,,dezembro/2026
+Cachoeirinha,Campo Belo,casa,venda,5284.1,4708.6,5717.8,8,,janeiro/2027
+Cachoeirinha,Central Park,casa,venda,6860.5,5842.0,7726.8,107,9.43,janeiro/2027
+Cachoeirinha,Central Park,casa,aluguel,53.9,46.9,59.4,8,9.43,janeiro/2027
+Cachoeirinha,Central Parque,casa,venda,6054.1,5557.2,7642.8,19,,janeiro/2027
+Cachoeirinha,Chácara das Rosas,casa,venda,4693.9,3750.0,6015.9,9,,janeiro/2027
+Cachoeirinha,City Park,casa,venda,10289.3,9752.3,11815.9,11,,janeiro/2027
+Cachoeirinha,Distrito Industrial,casa,venda,7681.8,6038.5,9642.9,85,9.0,janeiro/2027
+Cachoeirinha,Distrito Industrial,casa,aluguel,57.6,38.7,65.8,10,9.0,janeiro/2027
+Cachoeirinha,Fazenda Esperança,casa,venda,4659.6,3357.1,5454.5,9,,janeiro/2027
+Cachoeirinha,Jardim Betânia,casa,venda,4311.3,3353.4,4987.5,24,,janeiro/2027
+Cachoeirinha,Jardim do Bosque,casa,venda,4270.0,2527.3,5164.4,26,,janeiro/2027
+Cachoeirinha,Meu Rincão,casa,venda,4829.5,3945.2,5806.4,8,,janeiro/2027
+Cachoeirinha,Morada do Bosque,casa,venda,3487.2,2812.5,4140.5,16,,janeiro/2027
+Cachoeirinha,Nova Cachoeirinha,casa,venda,4375.0,3503.4,4981.1,7,,janeiro/2027
+Cachoeirinha,Parque da Matriz,casa,venda,4164.1,3143.1,5536.6,134,7.64,janeiro/2027
+Cachoeirinha,Parque da Matriz,casa,aluguel,26.5,19.9,31.3,15,7.64,janeiro/2027
+Cachoeirinha,Parque Espírito Santo,casa,venda,4187.6,2700.0,5595.5,9,,janeiro/2027
+Cachoeirinha,Parque Granja Esperança,casa,venda,3576.2,2604.5,4346.9,26,,janeiro/2027
+Cachoeirinha,Parque Marechal Rondon,casa,venda,4259.1,3678.2,5019.6,14,,janeiro/2027
+Cachoeirinha,Sítio Ipiranga,casa,venda,5654.2,5299.1,6187.6,6,,janeiro/2027
+Cachoeirinha,Sítio Túnel Verde,casa,venda,6581.6,5941.8,7665.5,18,,janeiro/2027
+Cachoeirinha,Vale do Sol,casa,venda,5505.1,4755.2,5979.0,34,,janeiro/2027
+Cachoeirinha,Vila Bom Princípio,casa,venda,5307.7,2944.4,6687.5,13,,janeiro/2027
+Cachoeirinha,Vila Cachoeirinha,casa,venda,3129.4,2496.4,3892.6,13,,janeiro/2027
+Cachoeirinha,Vila Carlos Antônio Wilkens,casa,venda,3980.0,2361.8,4861.1,7,,janeiro/2027
+Cachoeirinha,Vila Eunice Velha,casa,venda,3118.6,2484.4,4515.1,10,,janeiro/2027
+Cachoeirinha,Vila Fátima,casa,venda,4083.3,2850.0,5530.3,17,,janeiro/2027
+Cachoeirinha,Vila Imbuhy,casa,venda,3788.2,2472.5,4247.3,8,,janeiro/2027
+Cachoeirinha,Vila Imbui,casa,venda,2000.0,1535.9,3658.5,5,,janeiro/2027
+Cachoeirinha,Vila Jardim América,casa,venda,2687.5,2500.0,2730.0,5,,janeiro/2027
+Cachoeirinha,Vila Monte Carlo,casa,venda,3257.5,2291.7,4539.0,16,,janeiro/2027
+Cachoeirinha,Vila Parque Brasília,casa,venda,4385.3,3299.3,5406.7,10,,janeiro/2027
+Cachoeirinha,Vila Princesa Izabel,casa,venda,2718.0,1950.0,3309.7,12,,janeiro/2027
+Cachoeirinha,Vila Silveira Martins,casa,venda,3999.0,3065.0,4950.4,10,,janeiro/2027
+Cachoeirinha,Vila Vista Alegre,casa,venda,3715.7,2678.5,4873.0,52,7.88,janeiro/2027
+Cachoeirinha,Vila Vista Alegre,casa,aluguel,24.4,20.9,28.5,5,7.88,janeiro/2027
+Cachoeirinha,Central Park,apartamento,venda,6082.9,5940.6,6292.2,14,,janeiro/2027
+Cachoeirinha,City,apartamento,venda,4936.7,4807.7,5178.0,5,,janeiro/2027
+Cachoeirinha,Cohab,apartamento,venda,4078.3,3695.8,5258.7,8,,janeiro/2027
+Cachoeirinha,Jardim Betânia,apartamento,venda,3773.1,3125.0,4416.7,17,,janeiro/2027
+Cachoeirinha,Jardim do Bosque,apartamento,venda,3214.6,2958.3,3941.0,12,,janeiro/2027
+Cachoeirinha,Nova Cachoeirinha,apartamento,venda,4246.1,4081.5,4533.4,10,,janeiro/2027
+Cachoeirinha,Parque da Matriz,apartamento,venda,4345.2,3617.0,4747.0,10,,janeiro/2027
+Cachoeirinha,Parque Marechal Rondon,apartamento,venda,3502.8,2727.8,3912.9,14,,janeiro/2027
+Cachoeirinha,Ponta Porã,apartamento,venda,3684.2,3103.4,4210.5,5,,janeiro/2027
+Cachoeirinha,Vila,apartamento,venda,4177.2,3746.8,4995.3,10,,janeiro/2027
+Cachoeirinha,Vila Bom Princípio,apartamento,venda,4935.9,4461.0,5347.2,10,,janeiro/2027
+Cachoeirinha,Vila Cachoeirinha,apartamento,venda,3999.4,3254.1,4826.5,72,6.66,janeiro/2027
+Cachoeirinha,Vila Cachoeirinha,apartamento,aluguel,22.2,21.1,22.5,5,6.66,janeiro/2027
+Cachoeirinha,Vila City,apartamento,venda,4102.6,3786.1,4697.1,7,,janeiro/2027
+Cachoeirinha,Vila Eunice Nova,apartamento,venda,4469.9,3711.0,7777.4,31,,janeiro/2027
+Cachoeirinha,Vila Eunice Velha,apartamento,venda,4519.2,3611.5,6654.9,22,,janeiro/2027
+Cachoeirinha,Vila Fátima,apartamento,venda,4101.6,3981.5,4827.6,5,,janeiro/2027
+Cachoeirinha,Vila Imbuhy,apartamento,venda,3466.7,2461.0,4084.1,15,,janeiro/2027
+Cachoeirinha,Vila Imbui,apartamento,venda,3983.3,3136.7,4959.3,16,,janeiro/2027
+Cachoeirinha,Vila Jardim América,apartamento,venda,4527.3,4338.7,5684.9,13,,janeiro/2027
+Cachoeirinha,Vila Monte Carlo,apartamento,venda,4639.2,4097.4,5944.8,31,7.19,janeiro/2027
+Cachoeirinha,Vila Monte Carlo,apartamento,aluguel,27.8,26.0,30.8,5,7.19,janeiro/2027
+Cachoeirinha,Vila Ponta Porã,apartamento,venda,3158.2,1891.6,3456.8,10,,janeiro/2027
+Cachoeirinha,Vila Princesa Izabel,apartamento,venda,4003.8,3668.4,5423.0,12,,janeiro/2027
+Cachoeirinha,Vila Santo Ângelo,apartamento,venda,3604.2,2850.2,4682.6,6,,janeiro/2027
+Cachoeirinha,Vila Silveira Martins,apartamento,venda,4584.6,4473.7,5384.6,9,,janeiro/2027
+Cachoeirinha,Vila Veranópolis,apartamento,venda,4413.4,3166.7,4651.2,5,,janeiro/2027
+Cachoeirinha,Vila Vista Alegre,apartamento,venda,4307.5,3698.6,4583.3,25,5.74,janeiro/2027
+Cachoeirinha,Vila Vista Alegre,apartamento,aluguel,20.6,16.2,23.1,8,5.74,janeiro/2027
+Cachoeirinha,Central Park,terreno,venda,1445.0,1123.3,1733.5,16,,janeiro/2027
+Cachoeirinha,Distrito Industrial,terreno,venda,1450.0,993.4,1542.1,17,,janeiro/2027
+Cachoeirinha,Jardim Betânia,terreno,venda,635.0,468.6,802.8,7,,janeiro/2027
+Cachoeirinha,Parque da Matriz,terreno,venda,1107.1,950.0,1359.1,17,,janeiro/2027
+Cachoeirinha,Parque Espírito Santo,terreno,venda,799.3,713.0,912.5,9,,janeiro/2027
+Cachoeirinha,Residencial Meu Rincão,terreno,venda,988.5,926.7,1173.4,5,,janeiro/2027
+Cachoeirinha,Vale do Sol,terreno,venda,1175.0,996.2,1218.8,5,,janeiro/2027
+Cachoeirinha,Vila Bom Princípio,terreno,venda,757.7,750.0,1076.4,5,,janeiro/2027
+Cachoeirinha,Vila Cachoeirinha,terreno,venda,1066.7,769.6,1238.1,7,,janeiro/2027
+Cachoeirinha,Vila Jardim América,terreno,venda,770.0,734.5,798.8,6,,janeiro/2027
+Cachoeirinha,Vila Monte Carlo,terreno,venda,857.3,779.0,1211.0,10,,janeiro/2027
+Cachoeirinha,Vila Princesa Izabel,terreno,venda,800.0,700.0,848.5,5,,janeiro/2027
+Cachoeirinha,Vila Vista Alegre,terreno,venda,902.9,663.5,1061.7,16,,janeiro/2027
+Cachoeirinha,Vila Santo Ângelo,sala,aluguel,28.0,27.2,36.9,5,,janeiro/2027
